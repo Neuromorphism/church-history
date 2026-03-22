@@ -1,0 +1,15 @@
+[tradition]
+id = "oriental-orthodox"
+name = "Oriental Orthodox Churches"
+short_name = "Oriental Orthodox"
+color = "#92400e"
+start_year = 33
+description = "A family of ancient churches (Armenian, Coptic, Ethiopian, Eritrean, Syriac, Indian) that rejected the Chalcedonian definition, affirming miaphysite Christology. Among the oldest continuous Christian communities."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "miaphysite"

@@ -1,0 +1,35 @@
+[tradition]
+id = "pentecostal"
+name = "Pentecostal/Charismatic Churches"
+short_name = "Pentecostal"
+color = "#dc2626"
+start_year = 1906
+description = "Emerging from the Azusa Street Revival, Pentecostalism emphasizes baptism in the Holy Spirit, speaking in tongues, divine healing, and experiential worship. The fastest-growing Christian movement globally."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "roman-catholic"
+
+[[choices]]
+split = "english-reformation"
+path = "anglican"
+
+[[choices]]
+split = "methodist"
+path = "methodist"
+
+[[choices]]
+split = "pentecostal"
+path = "pentecostal-charismatic"

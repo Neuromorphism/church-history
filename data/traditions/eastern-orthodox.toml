@@ -1,0 +1,19 @@
+[tradition]
+id = "eastern-orthodox"
+name = "Eastern Orthodox Church"
+short_name = "Orthodox"
+color = "#d97706"
+start_year = 33
+description = "A communion of autocephalous churches tracing their faith to the apostles and the seven ecumenical councils. Emphasizes theosis, liturgical worship, and conciliar governance."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "eastern"

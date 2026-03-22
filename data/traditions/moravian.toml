@@ -1,0 +1,43 @@
+[tradition]
+id = "moravian"
+name = "Moravian Church"
+short_name = "Moravian"
+color = "#047857"
+start_year = 1457
+description = "Descending from the Hussite movement and the Unity of Brethren (Unitas Fratrum), renewed under Count Zinzendorf at Herrnhut in 1727. Pioneered Protestant missions and ecumenical spirituality."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "denominational"

@@ -1,0 +1,15 @@
+[tradition]
+id = "syriac"
+name = "Syriac Orthodox Church"
+short_name = "Syriac"
+color = "#ca8a04"
+start_year = 37
+description = "An ancient church centered in the Syriac-speaking world, tracing its origins to Antioch. An Oriental Orthodox church preserving the Syriac liturgical tradition and patristic heritage."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "miaphysite"

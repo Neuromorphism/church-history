@@ -1,0 +1,347 @@
+# Test dataset - will be replaced by comprehensive church-history.toml
+
+[[events]]
+id = "crucifixion-resurrection"
+year = 30
+year_end = 30
+title = "Crucifixion and Resurrection of Jesus Christ"
+summary = "The crucifixion, death, and resurrection of Jesus of Nazareth, the foundational events of Christianity."
+description = "According to the New Testament accounts, Jesus of Nazareth was crucified under the Roman prefect Pontius Pilate around 30 AD. Christians believe he rose from the dead three days later.\n\nThis event is considered the cornerstone of Christian faith across all traditions. The resurrection became the central proclamation of the earliest Christian preaching."
+era = "apostolic"
+category = "theology"
+importance = 5
+location = "Jerusalem"
+region = "Middle East"
+related = ["pentecost"]
+tags = ["jesus", "resurrection", "crucifixion", "salvation"]
+figures = ["Jesus Christ", "Pontius Pilate", "Mary Magdalene"]
+
+[events.perspectives]
+neutral = "Historically, the crucifixion of Jesus is well-attested. The resurrection claim became the basis of the Christian movement."
+protestant = "The atoning death and bodily resurrection of Christ is the heart of the Gospel - salvation by grace through faith in Christ's finished work."
+catholic = "Christ's sacrifice on the cross is re-presented in every celebration of the Eucharist. The resurrection confirms his divinity."
+orthodox = "The resurrection is celebrated as Pascha, the central feast of the liturgical year. Christ's victory over death transforms all of creation."
+
+[[events]]
+id = "pentecost"
+year = 30
+title = "Day of Pentecost"
+summary = "The Holy Spirit descends on the apostles in Jerusalem, marking the birth of the Christian Church."
+description = "Fifty days after the resurrection, the book of Acts records that the Holy Spirit descended upon the gathered disciples in Jerusalem. They began speaking in tongues, and Peter preached to the assembled crowd.\n\nAbout three thousand people were baptized that day. This event is traditionally considered the birthday of the Church."
+era = "apostolic"
+category = "movements"
+importance = 5
+location = "Jerusalem"
+region = "Middle East"
+related = ["crucifixion-resurrection"]
+tags = ["holy-spirit", "apostles", "jerusalem", "church-founding"]
+figures = ["Peter", "John", "Mary"]
+
+[events.perspectives]
+neutral = "The Pentecost narrative in Acts describes the founding moment of the Christian community as a distinct religious movement."
+
+[[events]]
+id = "council-of-nicaea"
+year = 325
+title = "First Council of Nicaea"
+summary = "The first ecumenical council, convened by Emperor Constantine, defined the orthodox position on the divinity of Christ against Arianism."
+description = "Emperor Constantine convened the First Council of Nicaea in 325 AD, gathering approximately 318 bishops from across the Roman Empire. The primary issue was the Arian controversy - whether Christ was of the same substance as the Father or a created being.\n\nThe council produced the Nicene Creed, affirming that the Son is 'of one substance' (homoousios) with the Father. It also addressed the date of Easter and various disciplinary matters.\n\nThis was the first ecumenical council recognized by all major Christian traditions and established the pattern for resolving theological disputes through conciliar authority."
+era = "nicene"
+category = "councils"
+importance = 5
+location = "Nicaea"
+region = "Asia Minor"
+related = ["council-of-chalcedon"]
+tags = ["ecumenical-council", "trinity", "arianism", "creed"]
+figures = ["Constantine I", "Athanasius", "Arius", "Alexander of Alexandria"]
+
+[events.perspectives]
+neutral = "The Council of Nicaea was a landmark in the development of Christian orthodoxy and in the relationship between church and state."
+protestant = "Protestants generally affirm Nicaea's trinitarian theology while noting the dangers of imperial involvement in church matters."
+catholic = "The first of 21 ecumenical councils recognized by the Catholic Church, demonstrating the Church's authority to define doctrine."
+orthodox = "The first of seven ecumenical councils, the foundational expression of the Church's conciliar authority in defining the faith."
+
+[[events]]
+id = "great-schism"
+year = 1054
+title = "The Great Schism"
+summary = "The formal split between the Eastern Orthodox and Roman Catholic churches, dividing Christianity into East and West."
+description = "In 1054, mutual excommunications between Patriarch Michael Cerularius of Constantinople and Cardinal Humbert, representing Pope Leo IX, formalized the growing rift between Eastern and Western Christianity.\n\nThe causes were complex and long-developing: disagreements over papal authority, the filioque clause in the Nicene Creed, liturgical practices, and cultural differences between Latin West and Greek East.\n\nWhile often dated to 1054, the schism was actually a gradual process spanning centuries. The mutual excommunications were not lifted until 1965."
+era = "high-medieval"
+category = "schisms"
+importance = 5
+location = "Constantinople"
+region = "Eastern Mediterranean"
+related = ["council-of-nicaea"]
+tags = ["schism", "east-west", "papacy", "filioque"]
+figures = ["Michael Cerularius", "Pope Leo IX", "Cardinal Humbert"]
+
+[events.perspectives]
+neutral = "The schism resulted from centuries of growing theological, political, and cultural divergence between Latin and Greek Christianity."
+protestant = "The schism reveals the dangers of centralized ecclesiastical authority and the inevitable corruption of institutional religion."
+catholic = "The schism was a tragic separation caused largely by the East's rejection of papal primacy, which Christ established through Peter."
+orthodox = "Rome innovated by adding the filioque to the creed and claiming universal jurisdiction. The Orthodox Church preserved the original faith."
+
+[[events]]
+id = "ninety-five-theses"
+year = 1517
+title = "Martin Luther's 95 Theses"
+summary = "Martin Luther posts his 95 Theses against indulgences, sparking the Protestant Reformation."
+description = "On October 31, 1517, Martin Luther, an Augustinian monk and professor at the University of Wittenberg, posted his Ninety-Five Theses on the door of the Castle Church. The theses challenged the sale of indulgences and raised fundamental questions about papal authority and the nature of repentance.\n\nWhile Luther initially sought reform within the Catholic Church rather than separation, the theses quickly spread throughout Germany via the printing press, igniting a religious revolution.\n\nThe Reformation that followed would permanently reshape Western Christianity, leading to the emergence of Protestant churches and the Catholic Counter-Reformation."
+era = "reformation"
+category = "movements"
+importance = 5
+location = "Wittenberg"
+region = "Germany"
+related = ["council-of-trent"]
+tags = ["reformation", "indulgences", "protestantism", "sola-fide"]
+figures = ["Martin Luther"]
+
+[events.perspectives]
+neutral = "Luther's theses catalyzed a movement that permanently divided Western Christianity and reshaped European politics and culture."
+protestant = "Luther's courageous stand recovered the biblical gospel of justification by faith alone, rescuing the church from centuries of corruption."
+catholic = "While some of Luther's initial concerns about abuses were valid, his theology led to tragic division and the loss of Christian unity."
+
+[[events]]
+id = "council-of-trent"
+year = 1545
+year_end = 1563
+title = "Council of Trent"
+summary = "The Catholic Church's major reform council, responding to the Protestant Reformation and clarifying Catholic doctrine."
+description = "The Council of Trent met in three periods between 1545 and 1563, representing the Catholic Church's comprehensive response to the Protestant Reformation. It addressed both doctrinal questions and matters of church discipline and reform.\n\nOn doctrine, Trent affirmed tradition alongside Scripture as sources of authority, defined the seven sacraments, clarified the doctrine of justification (rejecting sola fide), and affirmed transubstantiation.\n\nOn reform, the council addressed clergy education, eliminated many abuses, and strengthened episcopal authority. The council shaped Catholic identity for the next four centuries."
+era = "reformation"
+category = "councils"
+importance = 5
+location = "Trent"
+region = "Northern Italy"
+related = ["ninety-five-theses"]
+tags = ["counter-reformation", "catholic-reform", "sacraments", "justification"]
+figures = ["Pope Paul III", "Pope Pius IV"]
+
+[events.perspectives]
+neutral = "Trent was the definitive Catholic response to Protestantism, hardening confessional boundaries while implementing genuine reforms."
+protestant = "Trent formally rejected the biblical doctrines of sola scriptura and sola fide, cementing the errors the Reformation sought to correct."
+catholic = "Trent was a triumph of the Holy Spirit's guidance, clarifying Catholic teaching and reforming the Church from within."
+
+[[events]]
+id = "vatican-ii"
+year = 1962
+year_end = 1965
+title = "Second Vatican Council"
+summary = "The most significant Catholic council of the modern era, bringing sweeping reforms to liturgy, ecumenism, and the Church's relationship with the modern world."
+description = "Convened by Pope John XXIII and concluded under Pope Paul VI, the Second Vatican Council (1962-1965) brought together over 2,600 bishops. It was the most significant event in modern Catholic history.\n\nThe council introduced vernacular liturgy, affirmed religious liberty, opened dialogue with other Christian traditions and world religions, and reconsidered the Church's relationship with modernity.\n\nVatican II's documents reshaped Catholic worship, theology, and engagement with the world, though their interpretation remains debated between progressive and traditional Catholics."
+era = "contemporary"
+category = "councils"
+importance = 5
+location = "Vatican City"
+region = "Italy"
+related = ["council-of-trent"]
+tags = ["ecumenism", "liturgical-reform", "modernity", "aggiornamento"]
+figures = ["Pope John XXIII", "Pope Paul VI", "Karl Rahner", "Joseph Ratzinger"]
+
+[events.perspectives]
+neutral = "Vatican II was the Catholic Church's attempt to engage with modernity, producing both renewal and internal tension that continues today."
+protestant = "Vatican II was a welcome opening toward ecumenism and Bible reading, though fundamental doctrinal differences remain."
+catholic = "Vatican II was a work of the Holy Spirit, renewing the Church for the modern age while maintaining continuity with tradition."
+orthodox = "Vatican II's ecumenical openness was welcomed, but Orthodox remain cautious about Rome's claims of papal primacy and infallibility."
+
+# ============================================================================
+# SPLITS - Branch points where Christian traditions diverge
+# Each split has an id, year, title, description, parent (which stream it
+# subdivides), and paths (the resulting sub-streams).
+# ============================================================================
+
+[[splits]]
+id = "ephesus"
+year = 431
+title = "Council of Ephesus"
+description = "The third ecumenical council condemned Nestorianism. The Church of the East rejected the council's condemnation of Nestorius, leading to a permanent separation."
+parent = "root"
+
+[[splits.paths]]
+id = "ephesian"
+label = "Accepted Ephesus"
+
+[[splits.paths]]
+id = "non-ephesian"
+label = "Rejected Ephesus"
+
+[[splits]]
+id = "chalcedon"
+year = 451
+title = "Council of Chalcedon"
+description = "The fourth ecumenical council defined Christ as having two natures in one person. The Oriental Orthodox churches rejected this formulation, affirming miaphysite Christology (one united nature)."
+parent = "ephesian"
+
+[[splits.paths]]
+id = "chalcedonian"
+label = "Accepted Chalcedon"
+
+[[splits.paths]]
+id = "miaphysite"
+label = "Miaphysite"
+
+[[splits]]
+id = "east-west"
+year = 1054
+title = "Great Schism"
+description = "The gradual estrangement between Latin West and Greek East, formalized by mutual excommunications in 1054. Disputes over papal authority, the filioque clause, and liturgical practices."
+parent = "chalcedonian"
+
+[[splits.paths]]
+id = "western"
+label = "Western Church"
+
+[[splits.paths]]
+id = "eastern"
+label = "Eastern Church"
+
+[[splits]]
+id = "reformation"
+year = 1521
+title = "Protestant Reformation"
+description = "Martin Luther's break with Rome, formalized at the Diet of Worms (1521). Disputes over justification, papal authority, and the role of Scripture led to a permanent division in Western Christianity."
+parent = "western"
+
+[[splits.paths]]
+id = "roman-catholic"
+label = "Roman Catholic"
+
+[[splits.paths]]
+id = "protestant"
+label = "Protestant"
+
+[[splits]]
+id = "radical-reformation"
+year = 1525
+title = "Radical Reformation"
+description = "The Anabaptist movement broke from the magisterial reformers over infant baptism, church-state relations, and nonviolence. Beginning in Zurich with Conrad Grebel and Felix Manz."
+parent = "protestant"
+
+[[splits.paths]]
+id = "magisterial"
+label = "Magisterial Reform"
+
+[[splits.paths]]
+id = "radical"
+label = "Radical Reform"
+
+[[splits]]
+id = "english-reformation"
+year = 1534
+title = "English Reformation"
+description = "Henry VIII's Act of Supremacy separated the Church of England from papal authority. The English church developed a distinctive via media between Catholic and Protestant theology."
+parent = "roman-catholic"
+
+[[splits.paths]]
+id = "papal-catholic"
+label = "Papal Catholic"
+
+[[splits.paths]]
+id = "anglican"
+label = "Anglican"
+
+[[splits]]
+id = "reformed-lutheran"
+year = 1580
+title = "Lutheran-Reformed Division"
+description = "The Book of Concord (1580) solidified distinctly Lutheran confessional identity, separating from the Reformed tradition of Zwingli and Calvin over the Eucharist, Christology, and the role of law."
+parent = "magisterial"
+
+[[splits.paths]]
+id = "lutheran"
+label = "Lutheran"
+
+[[splits.paths]]
+id = "reformed"
+label = "Reformed"
+
+[[splits]]
+id = "baptist"
+year = 1609
+title = "Baptist Emergence"
+description = "John Smyth and Thomas Helwys founded the first Baptist congregation in Amsterdam, rejecting infant baptism in favor of believer's baptism and championing religious liberty."
+parent = "reformed"
+
+[[splits.paths]]
+id = "paedobaptist"
+label = "Paedobaptist Reformed"
+
+[[splits.paths]]
+id = "credobaptist"
+label = "Credobaptist"
+
+[[splits]]
+id = "quaker"
+year = 1652
+title = "Quaker Movement"
+description = "George Fox began preaching the doctrine of the Inner Light, rejecting formal clergy, sacraments, and liturgy. The Religious Society of Friends represented a radical departure from mainstream Protestantism."
+parent = "paedobaptist"
+
+[[splits.paths]]
+id = "mainstream-paedobaptist"
+label = "Liturgical Reformed"
+
+[[splits.paths]]
+id = "quaker"
+label = "Quaker"
+
+[[splits]]
+id = "methodist"
+year = 1784
+title = "Methodist Separation"
+description = "John Wesley's revival movement within Anglicanism became a separate denomination after Wesley ordained ministers for America in 1784. Emphasized personal holiness, evangelical fervor, and social concern."
+parent = "anglican"
+
+[[splits.paths]]
+id = "continuing-anglican"
+label = "Continuing Anglican"
+
+[[splits.paths]]
+id = "methodist"
+label = "Methodist"
+
+[[splits]]
+id = "restorationist"
+year = 1801
+title = "Restoration Movement"
+description = "The Stone-Campbell movement sought to restore New Testament Christianity, rejecting denominational creeds and structures. The Cane Ridge Revival (1801) catalyzed this American frontier movement."
+parent = "mainstream-paedobaptist"
+
+[[splits.paths]]
+id = "denominational"
+label = "Denominational"
+
+[[splits.paths]]
+id = "restorationist"
+label = "Restorationist"
+
+[[splits]]
+id = "adventist"
+year = 1844
+title = "Adventist Movement"
+description = "The Millerite movement and the Great Disappointment of 1844 led to the formation of Adventist churches emphasizing the imminent Second Coming, Sabbath observance, and health reform."
+parent = "credobaptist"
+
+[[splits.paths]]
+id = "mainstream-baptist"
+label = "Mainstream Baptist"
+
+[[splits.paths]]
+id = "adventist"
+label = "Adventist"
+
+[[splits]]
+id = "pentecostal"
+year = 1906
+title = "Pentecostal Movement"
+description = "The Azusa Street Revival in Los Angeles (1906) launched the modern Pentecostal movement, emphasizing baptism in the Holy Spirit, speaking in tongues, and divine healing."
+parent = "methodist"
+
+[[splits.paths]]
+id = "mainline-methodist"
+label = "Mainline Methodist"
+
+[[splits.paths]]
+id = "pentecostal-charismatic"
+label = "Pentecostal/Charismatic"

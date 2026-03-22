@@ -1,0 +1,43 @@
+[tradition]
+id = "african-initiated"
+name = "African Initiated Churches"
+short_name = "African Initiated"
+color = "#15803d"
+start_year = 1884
+description = "Indigenous African churches founded by Africans, combining Christian faith with African cultural expressions. Includes Ethiopian-type, Zionist, and prophetic movements across sub-Saharan Africa."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "denominational"

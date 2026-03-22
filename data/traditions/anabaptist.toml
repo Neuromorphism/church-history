@@ -1,0 +1,27 @@
+[tradition]
+id = "anabaptist"
+name = "Anabaptist/Mennonite Churches"
+short_name = "Anabaptist"
+color = "#065f46"
+start_year = 1525
+description = "The Radical Reformation tradition emphasizing believer's baptism, nonviolence, separation of church and state, and community discipleship. Includes Mennonites, Amish, and Hutterites."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "radical"

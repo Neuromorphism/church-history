@@ -1,0 +1,43 @@
+[tradition]
+id = "restoration"
+name = "Restoration Movement"
+short_name = "Restorationist"
+color = "#0891b2"
+start_year = 1801
+description = "The Stone-Campbell movement seeking to restore New Testament Christianity by rejecting denominational creeds and structures. Includes Churches of Christ, Christian Churches, and Disciples of Christ."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "restorationist"

@@ -1,0 +1,15 @@
+[tradition]
+id = "ethiopian"
+name = "Ethiopian Orthodox Tewahedo Church"
+short_name = "Ethiopian"
+color = "#b45309"
+start_year = 330
+description = "One of the oldest Christian nations, with roots in the conversion of the Aksumite kingdom. An Oriental Orthodox church with a distinctive canon of Scripture, liturgical calendar, and Jewish-influenced practices."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "miaphysite"

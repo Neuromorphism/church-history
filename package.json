@@ -1,0 +1,30 @@
+{
+	"name": "church-history-timeline",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"data": "node scripts/toml-to-json.js",
+		"dev": "npm run data && vite dev",
+		"build": "npm run data && vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^7.0.0",
+		"@sveltejs/kit": "^2.50.2",
+		"@sveltejs/vite-plugin-svelte": "^6.2.4",
+		"svelte": "^5.51.0",
+		"svelte-check": "^4.4.2",
+		"typescript": "^5.9.3",
+		"vite": "^7.3.1"
+	},
+	"dependencies": {
+		"@sveltejs/adapter-static": "^3.0.10",
+		"@types/d3": "^7.4.3",
+		"d3": "^7.9.0",
+		"toml": "^3.0.0"
+	}
+}

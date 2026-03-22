@@ -1,0 +1,31 @@
+[tradition]
+id = "anglican"
+name = "Anglican Communion"
+short_name = "Anglican"
+color = "#7c3aed"
+start_year = 1534
+description = "The via media between Catholic and Protestant traditions, originating from the English Reformation. Organized in the Anglican Communion of national churches, united by common prayer and episcopal governance."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "roman-catholic"
+
+[[choices]]
+split = "english-reformation"
+path = "anglican"
+
+[[choices]]
+split = "methodist"
+path = "continuing-anglican"

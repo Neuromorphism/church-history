@@ -1,0 +1,15 @@
+[tradition]
+id = "thomas-christian"
+name = "Thomas Christians"
+short_name = "Thomas Christian"
+color = "#b91c1c"
+start_year = 52
+description = "The ancient Christian community of India, traditionally founded by the Apostle Thomas in 52 AD. Developed independently from both Western and Eastern Christianity, later influenced by Syriac and Portuguese contact."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "miaphysite"

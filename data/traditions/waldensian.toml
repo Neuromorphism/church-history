@@ -1,0 +1,43 @@
+[tradition]
+id = "waldensian"
+name = "Waldensian Church"
+short_name = "Waldensian"
+color = "#059669"
+start_year = 1173
+description = "Founded by Peter Waldo in Lyon, the Waldensians were a pre-Reformation movement emphasizing poverty, lay preaching, and vernacular Scripture. Survived persecution to join the Reformed tradition in the 16th century."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "denominational"

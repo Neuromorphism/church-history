@@ -1,0 +1,39 @@
+[tradition]
+id = "baptist"
+name = "Baptist Churches"
+short_name = "Baptist"
+color = "#1e40af"
+start_year = 1609
+description = "Churches emphasizing believer's baptism by immersion, congregational governance, religious liberty, and the authority of Scripture. The largest Protestant family globally."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "credobaptist"
+
+[[choices]]
+split = "adventist"
+path = "mainstream-baptist"

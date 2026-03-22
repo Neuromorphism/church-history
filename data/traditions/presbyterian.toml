@@ -1,0 +1,43 @@
+[tradition]
+id = "presbyterian"
+name = "Presbyterian Churches"
+short_name = "Presbyterian"
+color = "#3b82f6"
+start_year = 1560
+description = "Reformed churches governed by presbyteries (councils of elders) rather than bishops. Shaped by John Knox in Scotland, organized around the Westminster Standards."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "denominational"

@@ -1,0 +1,27 @@
+[tradition]
+id = "catholic"
+name = "Roman Catholic Church"
+short_name = "Catholic"
+color = "#dc2626"
+start_year = 33
+description = "The largest Christian church, tracing its authority through apostolic succession to Saint Peter. Centered on papal primacy, the seven sacraments, and Sacred Tradition alongside Scripture."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "roman-catholic"
+
+[[choices]]
+split = "english-reformation"
+path = "papal-catholic"

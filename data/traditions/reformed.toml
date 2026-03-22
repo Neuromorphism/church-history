@@ -1,0 +1,43 @@
+[tradition]
+id = "reformed"
+name = "Reformed/Calvinist Churches"
+short_name = "Reformed"
+color = "#1d4ed8"
+start_year = 1523
+description = "Rooted in the theology of Huldrych Zwingli and John Calvin, emphasizing God's sovereignty, predestination, and covenant theology. Organized around confessions like the Heidelberg Catechism and Westminster Standards."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "denominational"

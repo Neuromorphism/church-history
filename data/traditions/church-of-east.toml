@@ -1,0 +1,11 @@
+[tradition]
+id = "church-of-east"
+name = "Church of the East"
+short_name = "Church of East"
+color = "#7c2d12"
+start_year = 33
+description = "The Assyrian Church of the East, historically known as the Nestorian Church. Once the most geographically widespread Christian church, reaching China and India along the Silk Road."
+
+[[choices]]
+split = "ephesus"
+path = "non-ephesian"

@@ -1,0 +1,35 @@
+[tradition]
+id = "methodist"
+name = "Methodist Churches"
+short_name = "Methodist"
+color = "#4f46e5"
+start_year = 1784
+description = "Founded on John Wesley's emphasis on personal holiness, evangelism, and social justice. Emerged from within Anglicanism, combining evangelical fervor with structured spiritual discipline."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "roman-catholic"
+
+[[choices]]
+split = "english-reformation"
+path = "anglican"
+
+[[choices]]
+split = "methodist"
+path = "methodist"
+
+[[choices]]
+split = "pentecostal"
+path = "mainline-methodist"

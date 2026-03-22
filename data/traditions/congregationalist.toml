@@ -1,0 +1,43 @@
+[tradition]
+id = "congregationalist"
+name = "Congregationalist Churches"
+short_name = "Congregationalist"
+color = "#60a5fa"
+start_year = 1582
+description = "Churches in the Reformed tradition emphasizing the autonomy of each local congregation. Emerged from English Separatism and Puritanism, influential in early New England."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "paedobaptist"
+
+[[choices]]
+split = "quaker"
+path = "mainstream-paedobaptist"
+
+[[choices]]
+split = "restorationist"
+path = "denominational"

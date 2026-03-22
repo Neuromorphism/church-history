@@ -1,0 +1,15 @@
+[tradition]
+id = "coptic"
+name = "Coptic Orthodox Church"
+short_name = "Coptic"
+color = "#a16207"
+start_year = 42
+description = "The ancient church of Egypt, traditionally founded by Saint Mark the Evangelist. One of the Oriental Orthodox churches, preserving Coptic liturgical language and monastic traditions."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "miaphysite"

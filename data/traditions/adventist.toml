@@ -1,0 +1,39 @@
+[tradition]
+id = "adventist"
+name = "Adventist Churches"
+short_name = "Adventist"
+color = "#0369a1"
+start_year = 1863
+description = "Growing from the Millerite movement, Adventists emphasize the imminent Second Coming of Christ, Sabbath observance, health reform, and prophetic interpretation. The Seventh-day Adventist Church is the largest body."
+
+[[choices]]
+split = "ephesus"
+path = "ephesian"
+
+[[choices]]
+split = "chalcedon"
+path = "chalcedonian"
+
+[[choices]]
+split = "east-west"
+path = "western"
+
+[[choices]]
+split = "reformation"
+path = "protestant"
+
+[[choices]]
+split = "radical-reformation"
+path = "magisterial"
+
+[[choices]]
+split = "reformed-lutheran"
+path = "reformed"
+
+[[choices]]
+split = "baptist"
+path = "credobaptist"
+
+[[choices]]
+split = "adventist"
+path = "adventist"
