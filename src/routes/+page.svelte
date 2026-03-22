@@ -10,8 +10,8 @@
 	import MiniMap from '$lib/components/MiniMap.svelte';
 	import StreamView from '$lib/components/StreamView.svelte';
 
-	let loading = true;
-	let error = '';
+	let loading = $state(true);
+	let error = $state('');
 
 	onMount(async () => {
 		try {

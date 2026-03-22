@@ -5,8 +5,8 @@
 	import type { ChurchEvent, Era } from '$lib/types';
 
 	let container: HTMLDivElement;
-	let width = 1200;
-	let height = 600;
+	let width = $state(1200);
+	let height = $state(600);
 	let isDragging = false;
 	let dragStartX = 0;
 	let dragStartViewStart = 0;

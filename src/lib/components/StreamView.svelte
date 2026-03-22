@@ -11,8 +11,8 @@
 	import type { Split, Tradition } from '$lib/types';
 
 	let container: HTMLDivElement;
-	let width = 1200;
-	let height = 200;
+	let width = $state(1200);
+	let height = $state(200);
 
 	let sortedSplits = $derived([...$splits].sort((a, b) => a.year - b.year));
 
