@@ -255,7 +255,7 @@ function buildSemanticClusters(
 			return {
 				id: `semantic-${centroidIndex + 1}`,
 				label: dominantTopicLabel || dominantLineage,
-				note: `${dominantLineage} traditions with similar split-topic pressure and doctrine coverage.`,
+				note: `Mostly ${dominantLineage.toLowerCase()} lineage.`,
 				traditionIds,
 				dominantTopicIds
 			} satisfies MainVisualizationClusterGroup;
