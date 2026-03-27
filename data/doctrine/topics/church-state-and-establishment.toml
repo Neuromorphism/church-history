@@ -1,0 +1,11 @@
+[topic]
+id = "church-state-and-establishment"
+title = "Church, State, and Establishment"
+cluster = "church-state"
+priority_band = "wave-3"
+state = "active"
+core_question = "How should the Church relate to civil power, national identity, legal establishment, coercion, and plural public life?"
+why_it_matters = "Many traditions differ less on abstract doctrine here than on centuries of institutional memory and political theology."
+dominant_viewpoint_family_ids = ["integral-or-established-church", "national-church-symphonia", "plural-public-engagement", "free-church-separation"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/church-state-and-establishment.md"

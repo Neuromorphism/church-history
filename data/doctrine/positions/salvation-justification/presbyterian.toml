@@ -1,0 +1,18 @@
+[position]
+id = "salvation-justification-presbyterian"
+topic_id = "salvation-justification"
+tradition_id = "presbyterian"
+authority_profile_id = "presbyterian"
+status = "confessional"
+family_ids = ["forensic-justification-by-faith"]
+basis_source_ids = ["presbyterian-westminster-confession", "presbyterian-book-of-order"]
+cross_source_ids = ["scripture-romans-3", "scripture-ephesians-2"]
+short_summary = "Presbyterian Churches is represented here as a tradition that generally explains justification as God declaring sinners righteous through faith in Christ apart from merit."
+medium_summary = "For Presbyterian Churches, the atlas uses a synthesis that generally explains justification as God declaring sinners righteous through faith in Christ apart from merit. Sanctification remains necessary and serious, but it is not collapsed into the justifying act itself. The atlas tags this chiefly as Forensic Justification by Faith. Justification is God's declarative act received through faith, distinct from but inseparable from the believer's sanctification."
+body_path = "briefs/positions/salvation-justification/presbyterian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Transformation follows, but does not ground, justification"
+summary = "These traditions usually guard a sharper distinction between justification and sanctification even when they preach holiness strongly."

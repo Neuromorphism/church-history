@@ -1,0 +1,18 @@
+[position]
+id = "salvation-justification-quaker"
+topic_id = "salvation-justification"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["holiness-new-life-emphasis"]
+basis_source_ids = ["quaker-faith-and-practice"]
+cross_source_ids = ["scripture-romans-3", "scripture-ephesians-2"]
+short_summary = "Religious Society of Friends is represented here as a tradition that usually frames salvation as inward transformation under the present rule of Christ rather than through a fixed scholastic formula."
+medium_summary = "For Religious Society of Friends, the atlas uses a synthesis that usually frames salvation as inward transformation under the present rule of Christ rather than through a fixed scholastic formula. The accent falls on real holiness, obedience to divine leading, and the formation of a truthful and peaceable people. The atlas tags this chiefly as Holiness / New Life Emphasis. Justification, new birth, sanctification, assurance, and holy living are tightly linked in the believer's ongoing discipleship."
+body_path = "briefs/positions/salvation-justification/quaker.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Light and life language dominate"
+summary = "Friends often prefer spiritual and ethical transformation language over sharper confessional debates about imputation."

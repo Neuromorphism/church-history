@@ -1,0 +1,25 @@
+topic_id = "ministry-ordination-and-women-in-office"
+
+[[families]]
+id = "male-priesthood-and-episcopacy"
+label = "Male Priesthood and Episcopacy"
+summary = "Ordained sacramental and episcopal office is reserved to men, often on theological grounds tied to apostolic succession and priestly representation."
+covers_most_responses = true
+
+[[families]]
+id = "male-eldership-pastoral-office"
+label = "Male Eldership and Pastoral Office"
+summary = "Preaching and governing office are reserved to qualified men, usually without a sacramental priesthood framework."
+covers_most_responses = true
+
+[[families]]
+id = "mixed-local-discernment"
+label = "Mixed or Local Discernment"
+summary = "The tradition contains real internal variation, with office practice often determined by province, synod, network, or local church discernment."
+covers_most_responses = true
+
+[[families]]
+id = "women-in-equal-office"
+label = "Women in Equal Office"
+summary = "Women may preach, pastor, preside, and be ordained on the same footing as men."
+covers_most_responses = true

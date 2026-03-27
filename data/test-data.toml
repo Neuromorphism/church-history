@@ -15,6 +15,8 @@ region = "Middle East"
 related = ["pentecost"]
 tags = ["jesus", "resurrection", "crucifixion", "salvation"]
 figures = ["Jesus Christ", "Pontius Pilate", "Mary Magdalene"]
+stream_path = "root"
+annotation_side = "top"
 
 [events.perspectives]
 neutral = "Historically, the crucifixion of Jesus is well-attested. The resurrection claim became the basis of the Christian movement."
@@ -36,6 +38,8 @@ region = "Middle East"
 related = ["crucifixion-resurrection"]
 tags = ["holy-spirit", "apostles", "jerusalem", "church-founding"]
 figures = ["Peter", "John", "Mary"]
+stream_path = "root"
+annotation_side = "bottom"
 
 [events.perspectives]
 neutral = "The Pentecost narrative in Acts describes the founding moment of the Christian community as a distinct religious movement."
@@ -54,6 +58,8 @@ region = "Asia Minor"
 related = ["council-of-chalcedon"]
 tags = ["ecumenical-council", "trinity", "arianism", "creed"]
 figures = ["Constantine I", "Athanasius", "Arius", "Alexander of Alexandria"]
+stream_path = "root"
+annotation_side = "top"
 
 [events.perspectives]
 neutral = "The Council of Nicaea was a landmark in the development of Christian orthodoxy and in the relationship between church and state."
@@ -75,6 +81,8 @@ region = "Eastern Mediterranean"
 related = ["council-of-nicaea"]
 tags = ["schism", "east-west", "papacy", "filioque"]
 figures = ["Michael Cerularius", "Pope Leo IX", "Cardinal Humbert"]
+stream_path = "chalcedonian"
+annotation_side = "top"
 
 [events.perspectives]
 neutral = "The schism resulted from centuries of growing theological, political, and cultural divergence between Latin and Greek Christianity."
@@ -96,6 +104,8 @@ region = "Germany"
 related = ["council-of-trent"]
 tags = ["reformation", "indulgences", "protestantism", "sola-fide"]
 figures = ["Martin Luther"]
+stream_path = "western"
+annotation_side = "bottom"
 
 [events.perspectives]
 neutral = "Luther's theses catalyzed a movement that permanently divided Western Christianity and reshaped European politics and culture."
@@ -117,6 +127,8 @@ region = "Northern Italy"
 related = ["ninety-five-theses"]
 tags = ["counter-reformation", "catholic-reform", "sacraments", "justification"]
 figures = ["Pope Paul III", "Pope Pius IV"]
+stream_traditions = ["catholic"]
+annotation_side = "top"
 
 [events.perspectives]
 neutral = "Trent was the definitive Catholic response to Protestantism, hardening confessional boundaries while implementing genuine reforms."
@@ -138,6 +150,8 @@ region = "Italy"
 related = ["council-of-trent"]
 tags = ["ecumenism", "liturgical-reform", "modernity", "aggiornamento"]
 figures = ["Pope John XXIII", "Pope Paul VI", "Karl Rahner", "Joseph Ratzinger"]
+stream_traditions = ["catholic"]
+annotation_side = "bottom"
 
 [events.perspectives]
 neutral = "Vatican II was the Catholic Church's attempt to engage with modernity, producing both renewal and internal tension that continues today."
@@ -156,192 +170,257 @@ id = "ephesus"
 year = 431
 title = "Council of Ephesus"
 description = "The third ecumenical council condemned Nestorianism. The Church of the East rejected the council's condemnation of Nestorius, leading to a permanent separation."
+context = "After Christianity became an imperial religion, bishops argued over how to speak about Christ's divinity and humanity without dividing him into two persons."
+issue = "Whether Christ should be described in a way that strongly distinguished the human Jesus from the divine Word, and whether Mary should be honored as Theotokos, 'God-bearer.'"
+topics = ["christology"]
 parent = "root"
 
 [[splits.paths]]
 id = "ephesian"
 label = "Accepted Ephesus"
+decision = "Affirmed the unity of Christ's person and accepted the council's condemnation of Nestorius, including the use of Theotokos for Mary."
 
 [[splits.paths]]
 id = "non-ephesian"
 label = "Rejected Ephesus"
+decision = "Rejected the council's condemnation of Nestorius and preserved a Christological language that more sharply distinguished Christ's divine and human realities."
 
 [[splits]]
 id = "chalcedon"
 year = 451
 title = "Council of Chalcedon"
 description = "The fourth ecumenical council defined Christ as having two natures in one person. The Oriental Orthodox churches rejected this formulation, affirming miaphysite Christology (one united nature)."
+context = "The debate after Ephesus shifted from avoiding a divided Christ to explaining how Christ's humanity and divinity remain fully real after the incarnation."
+issue = "Whether orthodox Christology should say Christ exists in two natures after the incarnation, or in one united incarnate nature."
+topics = ["christology"]
 parent = "ephesian"
 
 [[splits.paths]]
 id = "chalcedonian"
 label = "Accepted Chalcedon"
+decision = "Accepted the dyophysite formula that Christ is one person in two natures, divine and human, without confusion or division."
 
 [[splits.paths]]
 id = "miaphysite"
 label = "Miaphysite"
+decision = "Rejected Chalcedon's wording and affirmed miaphysite language: one united incarnate nature of the Word after the union."
 
 [[splits]]
 id = "east-west"
 year = 1054
 title = "Great Schism"
 description = "The gradual estrangement between Latin West and Greek East, formalized by mutual excommunications in 1054. Disputes over papal authority, the filioque clause, and liturgical practices."
+context = "For centuries the Greek East and Latin West had grown apart through political rivalry, language differences, and competing claims about ecclesial authority."
+issue = "Whether the bishop of Rome possessed universal jurisdiction over the whole Church, and whether the filioque could be added to the creed."
+topics = ["authority", "creed", "worship"]
 parent = "chalcedonian"
 
 [[splits.paths]]
 id = "western"
 label = "Western Church"
+decision = "Accepted papal primacy in an expansive sense and retained the filioque in the Latin creed."
 
 [[splits.paths]]
 id = "eastern"
 label = "Eastern Church"
+decision = "Rejected universal papal jurisdiction and maintained the original creed without the filioque addition."
 
 [[splits]]
 id = "reformation"
 year = 1521
 title = "Protestant Reformation"
 description = "Martin Luther's break with Rome, formalized at the Diet of Worms (1521). Disputes over justification, papal authority, and the role of Scripture led to a permanent division in Western Christianity."
+context = "Late medieval calls for reform collided with indulgence controversies, humanist biblical scholarship, and growing criticism of ecclesiastical abuses."
+issue = "Whether the Church's authority rested in Scripture alone or in Scripture and tradition together, and whether sinners are justified by faith alone."
+topics = ["authority", "salvation"]
 parent = "western"
 
 [[splits.paths]]
 id = "roman-catholic"
 label = "Roman Catholic"
+decision = "Retained papal authority, sacramental mediation, and the authority of Scripture together with apostolic tradition."
 
 [[splits.paths]]
 id = "protestant"
 label = "Protestant"
+decision = "Rejected papal supremacy and affirmed sola scriptura and justification by faith apart from meritorious works."
 
 [[splits]]
 id = "radical-reformation"
 year = 1525
 title = "Radical Reformation"
 description = "The Anabaptist movement broke from the magisterial reformers over infant baptism, church-state relations, and nonviolence. Beginning in Zurich with Conrad Grebel and Felix Manz."
+context = "The first Protestant reformers still expected princes and city councils to cooperate with church reform, while more radical disciples pushed toward a gathered believers' church."
+issue = "Whether baptism should be administered to infants and whether the church should remain tied to the magistrate and coercive power."
+topics = ["sacraments", "church-state", "ecclesiology"]
 parent = "protestant"
 
 [[splits.paths]]
 id = "magisterial"
 label = "Magisterial Reform"
+decision = "Retained infant baptism and accepted a reformed church that still cooperated closely with civil authority."
 
 [[splits.paths]]
 id = "radical"
 label = "Radical Reform"
+decision = "Insisted on believer's baptism, a voluntary gathered church, and in many cases a strong commitment to nonviolence and separation from the state."
 
 [[splits]]
 id = "english-reformation"
 year = 1534
 title = "English Reformation"
 description = "Henry VIII's Act of Supremacy separated the Church of England from papal authority. The English church developed a distinctive via media between Catholic and Protestant theology."
+context = "Dynastic politics, royal control of the church, and later reform currents combined to create an English settlement distinct from both Rome and continental Protestantism."
+issue = "Whether the English church would remain under papal jurisdiction or recognize the English crown as supreme governor in ecclesiastical affairs."
+topics = ["authority", "church-state", "ecclesiology"]
 parent = "roman-catholic"
 
 [[splits.paths]]
 id = "papal-catholic"
 label = "Papal Catholic"
+decision = "Maintained communion with Rome, papal jurisdiction, and the broader doctrinal framework of Latin Catholicism."
 
 [[splits.paths]]
 id = "anglican"
 label = "Anglican"
+decision = "Accepted royal supremacy and developed a national church that retained episcopacy while moving toward an English via media."
 
 [[splits]]
 id = "reformed-lutheran"
 year = 1580
 title = "Lutheran-Reformed Division"
 description = "The Book of Concord (1580) solidified distinctly Lutheran confessional identity, separating from the Reformed tradition of Zwingli and Calvin over the Eucharist, Christology, and the role of law."
+context = "After the first generation of reformers, Protestant churches needed confessional boundaries as disagreements hardened among movements that had initially opposed Rome together."
+issue = "Whether Christ is bodily present in the Eucharist, how Christ's natures relate to the sacrament, and how law and gospel function in salvation."
+topics = ["sacraments", "christology", "salvation"]
 parent = "magisterial"
 
 [[splits.paths]]
 id = "lutheran"
 label = "Lutheran"
+decision = "Affirmed a real sacramental presence in the Lord's Supper and codified Lutheran confessional teaching in the Book of Concord."
 
 [[splits.paths]]
 id = "reformed"
 label = "Reformed"
+decision = "Rejected Lutheran sacramental language and emphasized a more spiritual understanding of Christ's presence and a distinct Reformed confessional framework."
 
 [[splits]]
 id = "baptist"
 year = 1609
 title = "Baptist Emergence"
 description = "John Smyth and Thomas Helwys founded the first Baptist congregation in Amsterdam, rejecting infant baptism in favor of believer's baptism and championing religious liberty."
+context = "English separatists and Reformed dissenters kept pressing the logic of church reform beyond established Protestant settlements."
+issue = "Whether baptism belongs to infants within the covenant community or only to professing believers, and what sort of church membership that implies."
+topics = ["sacraments", "ecclesiology"]
 parent = "reformed"
 
 [[splits.paths]]
 id = "paedobaptist"
 label = "Paedobaptist Reformed"
+decision = "Retained infant baptism and a covenantal understanding of the church that included believers and their children."
 
 [[splits.paths]]
 id = "credobaptist"
 label = "Credobaptist"
+decision = "Affirmed believer's baptism and a regenerate church membership composed of those who personally profess faith."
 
 [[splits]]
 id = "quaker"
 year = 1652
 title = "Quaker Movement"
 description = "George Fox began preaching the doctrine of the Inner Light, rejecting formal clergy, sacraments, and liturgy. The Religious Society of Friends represented a radical departure from mainstream Protestantism."
+context = "The upheavals of the English Civil War period opened space for experimental religious movements that challenged inherited structures of worship and authority."
+issue = "Whether outward sacraments, ordained clergy, and fixed liturgies are necessary, or whether the inward guidance of the Spirit is sufficient."
+topics = ["worship", "sacraments", "ecclesiology"]
 parent = "paedobaptist"
 
 [[splits.paths]]
 id = "mainstream-paedobaptist"
 label = "Liturgical Reformed"
+decision = "Retained outward sacraments, ordained ministry, and more conventional Reformed or Puritan forms of worship."
 
 [[splits.paths]]
 id = "quaker"
 label = "Quaker"
+decision = "Rejected outward sacraments and formal clergy, emphasizing the Inner Light and Spirit-led worship."
 
 [[splits]]
 id = "methodist"
 year = 1784
 title = "Methodist Separation"
 description = "John Wesley's revival movement within Anglicanism became a separate denomination after Wesley ordained ministers for America in 1784. Emphasized personal holiness, evangelical fervor, and social concern."
+context = "Evangelical revival within the Church of England produced organized societies that increasingly functioned like a church within the church."
+issue = "Whether the Wesleyan movement should remain inside Anglican structures or authorize its own ministers, connexions, and discipline."
+topics = ["ecclesiology", "worship"]
 parent = "anglican"
 
 [[splits.paths]]
 id = "continuing-anglican"
 label = "Continuing Anglican"
+decision = "Remained within historic Anglican polity, episcopal order, and the inherited structures of the Church of England and its descendants."
 
 [[splits.paths]]
 id = "methodist"
 label = "Methodist"
+decision = "Accepted Wesleyan organization and separate ordination, centering ministry on revival, holiness, and structured connexional oversight."
 
 [[splits]]
 id = "restorationist"
 year = 1801
 title = "Restoration Movement"
 description = "The Stone-Campbell movement sought to restore New Testament Christianity, rejecting denominational creeds and structures. The Cane Ridge Revival (1801) catalyzed this American frontier movement."
+context = "Revivalism on the American frontier encouraged anti-creedal and anti-denominational impulses among Protestants dissatisfied with inherited confessional divisions."
+issue = "Whether Christians should retain denominational confessions and structures or discard them in pursuit of a direct restoration of New Testament Christianity."
+topics = ["authority", "ecclesiology"]
 parent = "mainstream-paedobaptist"
 
 [[splits.paths]]
 id = "denominational"
 label = "Denominational"
+decision = "Retained established denominational identities, confessions, and inherited forms of church order."
 
 [[splits.paths]]
 id = "restorationist"
 label = "Restorationist"
+decision = "Rejected binding creeds and denominational names in favor of restoring the primitive apostolic church."
 
 [[splits]]
 id = "adventist"
 year = 1844
 title = "Adventist Movement"
 description = "The Millerite movement and the Great Disappointment of 1844 led to the formation of Adventist churches emphasizing the imminent Second Coming, Sabbath observance, and health reform."
+context = "Nineteenth-century revivalism and apocalyptic preaching created intense expectation around Christ's imminent return, especially in the Millerite movement."
+issue = "Whether the failed 1844 prediction should end the movement, or be reinterpreted into a continuing apocalyptic theology with distinctive doctrines."
+topics = ["eschatology", "worship"]
 parent = "credobaptist"
 
 [[splits.paths]]
 id = "mainstream-baptist"
 label = "Mainstream Baptist"
+decision = "Remained within more conventional Baptist theology and church life without adopting Adventist prophetic reinterpretations or Sabbath distinctives."
 
 [[splits.paths]]
 id = "adventist"
 label = "Adventist"
+decision = "Reinterpreted the 1844 disappointment and embraced an Adventist theology centered on the imminent Second Coming, Sabbath keeping, and reformist piety."
 
 [[splits]]
 id = "pentecostal"
 year = 1906
 title = "Pentecostal Movement"
 description = "The Azusa Street Revival in Los Angeles (1906) launched the modern Pentecostal movement, emphasizing baptism in the Holy Spirit, speaking in tongues, and divine healing."
+context = "Holiness movements had already cultivated expectations of a deeper post-conversion spiritual experience before Azusa Street popularized a global revival."
+issue = "Whether baptism in the Holy Spirit should be treated as a distinct experience marked by charismatic gifts such as tongues and healing."
+topics = ["spiritual-gifts", "worship"]
 parent = "methodist"
 
 [[splits.paths]]
 id = "mainline-methodist"
 label = "Mainline Methodist"
+decision = "Continued Wesleyan holiness theology without making tongues or charismatic manifestations the defining mark of Spirit baptism."
 
 [[splits.paths]]
 id = "pentecostal-charismatic"
 label = "Pentecostal/Charismatic"
+decision = "Affirmed a distinct baptism in the Holy Spirit and elevated charismatic gifts, especially tongues and healing, as central to church life."

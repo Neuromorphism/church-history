@@ -1,8 +1,33 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { filteredEvents, viewStart, viewEnd, selectedEvent, minImportance } from '$lib/stores';
-	import { ERA_INFO, CATEGORY_INFO } from '$lib/types';
-	import type { ChurchEvent, Era } from '$lib/types';
+	import {
+		detailTraditions,
+		developerLabelDensity,
+		developerSplitEmphasis,
+		developerVisualizationStyle,
+		filteredEvents,
+		minImportance,
+		selectedDetailTraditionKinds,
+		showDetailTraditions,
+		selectedDetailTradition,
+		selectedEvent,
+		selectedSplit,
+		selectedTradition,
+		splits,
+		streamTopology,
+		traditions,
+		viewEnd,
+		viewStart
+	} from '$lib/stores';
+	import { DEVELOPER_VISUALIZATION_INFO } from '$lib/types';
+	import type { ChurchEvent, Split } from '$lib/types';
+	import LineageLinesRenderer from '$lib/components/renderers/LineageLinesRenderer.svelte';
+	import PopulationStreamRenderer from '$lib/components/renderers/PopulationStreamRenderer.svelte';
+	import MinardAtlasRenderer from '$lib/components/renderers/MinardAtlasRenderer.svelte';
+	import IlluminatedManuscriptRenderer from '$lib/components/renderers/IlluminatedManuscriptRenderer.svelte';
+	import ConstellationMapRenderer from '$lib/components/renderers/ConstellationMapRenderer.svelte';
+	import { buildTimelineSemanticModel } from '$lib/timeline/model';
+	import { describeLinePath } from '$lib/timeline/geometry';
 
 	let container: HTMLDivElement;
 	let width = $state(1200);
@@ -12,123 +37,60 @@
 	let dragStartViewStart = 0;
 	let dragStartViewEnd = 0;
 
-	// Compute layout positions for events
-	interface LayoutEvent {
-		event: ChurchEvent;
-		x: number;
-		y: number;
-		row: number;
+	function clamp(value: number, min: number, max: number): number {
+		return Math.min(max, Math.max(min, value));
 	}
 
-	let yearRange = $derived($viewEnd - $viewStart);
-	let pixelsPerYear = $derived(width / yearRange);
-
-	let layoutEvents = $derived(computeLayout($filteredEvents, $viewStart, $viewEnd, width, height));
-
-	function computeLayout(
-		events: ChurchEvent[],
-		vStart: number,
-		vEnd: number,
-		w: number,
-		h: number
-	): LayoutEvent[] {
-		const visible = events.filter(
-			(e) => e.year >= vStart - 10 && e.year <= vEnd + 10
-		);
-
-		const ppY = w / (vEnd - vStart);
-		const rows: number[][] = []; // each row tracks end-x of last placed item
-
-		return visible.map((event) => {
-			const x = (event.year - vStart) * ppY;
-			const itemWidth = Math.max(80, event.title.length * 5);
-
-			let row = 0;
-			for (let i = 0; i < rows.length; i++) {
-				if (!rows[i].length || rows[i][rows[i].length - 1] < x - 8) {
-					row = i;
-					break;
-				}
-				row = i + 1;
-			}
-
-			if (!rows[row]) rows[row] = [];
-			rows[row].push(x + itemWidth);
-
-			return { event, x, y: 0, row };
-		});
+	function selectEvent(event: ChurchEvent) {
+		$selectedSplit = null;
+		$selectedEvent = $selectedEvent?.id === event.id ? null : event;
 	}
 
-	function yearToX(year: number): number {
-		return ((year - $viewStart) / yearRange) * width;
+	function selectSplit(split: Split) {
+		$selectedEvent = null;
+		$selectedSplit = $selectedSplit?.id === split.id ? null : split;
 	}
 
-	function getTickYears(): number[] {
-		const ticks: number[] = [];
-		let interval: number;
-
-		if (yearRange > 1500) interval = 200;
-		else if (yearRange > 800) interval = 100;
-		else if (yearRange > 300) interval = 50;
-		else if (yearRange > 100) interval = 25;
-		else if (yearRange > 50) interval = 10;
-		else interval = 5;
-
-		const start = Math.ceil($viewStart / interval) * interval;
-		for (let y = start; y <= $viewEnd; y += interval) {
-			ticks.push(y);
+	function selectDetail(detailId: string) {
+		const detail = $detailTraditions.find((entry) => entry.id === detailId) ?? null;
+		$selectedDetailTradition = $selectedDetailTradition?.id === detailId ? null : detail;
+		if (detail) {
+			$selectedTradition = detail.parent_tradition_id;
+			$selectedEvent = null;
+			$selectedSplit = null;
 		}
-		return ticks;
 	}
 
-	function getEraRegions(): { era: Era; x: number; w: number; color: string; label: string }[] {
-		return Object.entries(ERA_INFO)
-			.filter(([_, info]) => info.end > $viewStart && info.start < $viewEnd)
-			.map(([era, info]) => {
-				const clampedStart = Math.max(info.start, $viewStart);
-				const clampedEnd = Math.min(info.end, $viewEnd);
-				return {
-					era: era as Era,
-					x: yearToX(clampedStart),
-					w: yearToX(clampedEnd) - yearToX(clampedStart),
-					color: info.color,
-					label: info.label
-				};
-			});
-	}
-
-	function handleWheel(e: WheelEvent) {
-		e.preventDefault();
+	function handleWheel(event: WheelEvent) {
+		event.preventDefault();
 		const rect = container.getBoundingClientRect();
-		const mouseX = e.clientX - rect.left;
-		const mouseYear = $viewStart + (mouseX / width) * yearRange;
+		const mouseX = clamp(event.clientX - rect.left, 0, rect.width);
+		const mouseYear = $viewStart + (mouseX / rect.width) * ($viewEnd - $viewStart);
+		const zoomFactor = event.deltaY > 0 ? 1.15 : 0.87;
+		const newRange = clamp(($viewEnd - $viewStart) * zoomFactor, 30, 2100);
+		const ratio = mouseX / rect.width;
 
-		const zoomFactor = e.deltaY > 0 ? 1.15 : 0.87;
-		const newRange = Math.max(30, Math.min(2100, yearRange * zoomFactor));
-
-		const ratio = mouseX / width;
 		$viewStart = Math.max(-50, mouseYear - newRange * ratio);
 		$viewEnd = $viewStart + newRange;
 
-		// Auto-adjust importance filter based on zoom
 		if (newRange > 1200) $minImportance = 3;
 		else if (newRange > 500) $minImportance = 2;
 		else $minImportance = 1;
 	}
 
-	function handleMouseDown(e: MouseEvent) {
-		if (e.button !== 0) return;
+	function handleMouseDown(event: MouseEvent) {
+		if (event.button !== 0) return;
 		isDragging = true;
-		dragStartX = e.clientX;
+		dragStartX = event.clientX;
 		dragStartViewStart = $viewStart;
 		dragStartViewEnd = $viewEnd;
 		container.style.cursor = 'grabbing';
 	}
 
-	function handleMouseMove(e: MouseEvent) {
+	function handleMouseMove(event: MouseEvent) {
 		if (!isDragging) return;
-		const dx = e.clientX - dragStartX;
-		const yearDelta = (dx / width) * yearRange;
+		const dx = event.clientX - dragStartX;
+		const yearDelta = (dx / width) * ($viewEnd - $viewStart);
 		$viewStart = dragStartViewStart - yearDelta;
 		$viewEnd = dragStartViewEnd - yearDelta;
 	}
@@ -138,20 +100,6 @@
 		if (container) container.style.cursor = 'grab';
 	}
 
-	function selectEvent(event: ChurchEvent) {
-		$selectedEvent = $selectedEvent?.id === event.id ? null : event;
-	}
-
-	function getEventRadius(importance: number): number {
-		if (pixelsPerYear > 15) return 3 + importance * 3;
-		if (pixelsPerYear > 5) return 2 + importance * 2.5;
-		return 1 + importance * 2;
-	}
-
-	function getEventColor(event: ChurchEvent): string {
-		return ERA_INFO[event.era]?.color ?? '#888';
-	}
-
 	onMount(() => {
 		const observer = new ResizeObserver((entries) => {
 			for (const entry of entries) {
@@ -159,16 +107,43 @@
 				height = entry.contentRect.height;
 			}
 		});
+
 		observer.observe(container);
 		return () => observer.disconnect();
 	});
 
-	let ticks = $derived(getTickYears());
-	let eraRegions = $derived(getEraRegions());
+	let model = $derived(
+		buildTimelineSemanticModel(
+			$streamTopology,
+			$filteredEvents,
+			$splits,
+			$traditions,
+			$detailTraditions,
+			$showDetailTraditions,
+			$selectedDetailTraditionKinds,
+			$selectedTradition,
+			$selectedDetailTradition?.id ?? null,
+			$selectedEvent,
+			$selectedSplit,
+			$viewStart,
+			$viewEnd,
+			width,
+			height,
+			$developerLabelDensity,
+			$developerSplitEmphasis
+		)
+	);
+
+	let styleInfo = $derived(DEVELOPER_VISUALIZATION_INFO[$developerVisualizationStyle]);
 </script>
 
+<!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <div
 	class="timeline-container"
+	class:style-population={$developerVisualizationStyle === 'population-stream'}
+	class:style-minard={$developerVisualizationStyle === 'minard-atlas'}
+	class:style-illuminated={$developerVisualizationStyle === 'illuminated-manuscript'}
+	class:style-constellation={$developerVisualizationStyle === 'constellation-map'}
 	bind:this={container}
 	onwheel={handleWheel}
 	onmousedown={handleMouseDown}
@@ -176,190 +151,356 @@
 	onmouseup={handleMouseUp}
 	onmouseleave={handleMouseUp}
 	role="application"
-	aria-label="Interactive church history timeline"
+	aria-label="Interactive church history stream timeline"
 >
-	<svg {width} {height}>
-		<!-- Era background bands -->
-		{#each eraRegions as region}
-			<rect
-				x={region.x}
-				y={0}
-				width={region.w}
-				height={height}
-				fill={region.color}
-				opacity="0.06"
+	{#if $developerVisualizationStyle === 'population-stream'}
+		<PopulationStreamRenderer
+			{model}
+			{width}
+			{height}
+			splitEmphasis={$developerSplitEmphasis}
+			onSelectEvent={selectEvent}
+			onSelectSplit={selectSplit}
+		/>
+	{:else if $developerVisualizationStyle === 'minard-atlas'}
+		<MinardAtlasRenderer
+			{model}
+			{width}
+			{height}
+			splitEmphasis={$developerSplitEmphasis}
+			onSelectEvent={selectEvent}
+			onSelectSplit={selectSplit}
+		/>
+	{:else if $developerVisualizationStyle === 'illuminated-manuscript'}
+		<IlluminatedManuscriptRenderer
+			{model}
+			{width}
+			{height}
+			splitEmphasis={$developerSplitEmphasis}
+			onSelectEvent={selectEvent}
+			onSelectSplit={selectSplit}
+		/>
+	{:else if $developerVisualizationStyle === 'constellation-map'}
+		<ConstellationMapRenderer
+			{model}
+			{width}
+			{height}
+			splitEmphasis={$developerSplitEmphasis}
+			onSelectEvent={selectEvent}
+			onSelectSplit={selectSplit}
+		/>
+	{:else}
+		<LineageLinesRenderer
+			{model}
+			{width}
+			{height}
+			splitEmphasis={$developerSplitEmphasis}
+			onSelectEvent={selectEvent}
+			onSelectSplit={selectSplit}
+		/>
+	{/if}
+
+	<svg class="detail-overlay" viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
+		{#each model.detailTraditionStreams as stream}
+			<path
+				d={describeLinePath(stream.x1, stream.x2, stream.y, stream.parentY)}
+				class="detail-stream"
+				class:is-selected={stream.isSelected}
+				style="--detail-color: {stream.parentTraditionColor}"
 			/>
-			{#if region.w > 80}
+			{#if stream.hasEndpoint}
+				<circle
+					cx={stream.endpointX}
+					cy={stream.y}
+					r={stream.isSelected ? 5 : 3.6}
+					class="detail-endpoint"
+					style="--detail-color: {stream.parentTraditionColor}"
+				/>
+			{/if}
+			{#if stream.showLabel}
 				<text
-					x={region.x + region.w / 2}
-					y={height - 8}
-					text-anchor="middle"
-					class="era-bg-label"
-					fill={region.color}
-					opacity="0.3"
+					x={stream.labelX}
+					y={stream.y - 6}
+					text-anchor={stream.labelAnchor}
+					class="detail-stream-label"
 				>
-					{region.label}
+					{stream.detailTradition.short_name}
 				</text>
 			{/if}
 		{/each}
 
-		<!-- Year grid lines and labels -->
-		{#each ticks as year}
-			{@const x = yearToX(year)}
-			<line x1={x} y1={0} x2={x} y2={height} stroke="var(--color-border)" stroke-width="0.5" opacity="0.5" />
-			<text x={x} y={16} text-anchor="middle" class="tick-label">
-				{year < 0 ? `${Math.abs(year)} BC` : year === 0 ? '1 AD' : `${year}`}
-			</text>
-		{/each}
-
-		<!-- Central timeline axis -->
-		<line
-			x1={0} y1={height / 2}
-			x2={width} y2={height / 2}
-			stroke="var(--color-accent-dim)"
-			stroke-width="2"
-			opacity="0.4"
-		/>
-
-		<!-- Events -->
-		{#each layoutEvents as le}
-			{@const r = getEventRadius(le.event.importance)}
-			{@const isAbove = le.row % 2 === 0}
-			{@const yOffset = (Math.floor(le.row / 2) + 1) * (r * 2 + 22)}
-			{@const cy = isAbove ? height / 2 - yOffset : height / 2 + yOffset}
-			{@const isSelected = $selectedEvent?.id === le.event.id}
-			{@const color = getEventColor(le.event)}
-
-			<!-- Connector line from axis to dot -->
+		{#each model.detailTraditionMarkers as marker}
 			<line
-				x1={le.x} y1={height / 2}
-				x2={le.x} y2={cy}
-				stroke={color}
-				stroke-width={isSelected ? 2 : 1}
-				opacity={isSelected ? 0.8 : 0.3}
+				x1={marker.x}
+				y1={marker.baseY}
+				x2={marker.x}
+				y2={marker.y}
+				class="detail-stem"
+				style="--detail-color: {marker.parentTraditionColor}"
 			/>
-
-			<!-- Event dot -->
 			<circle
-				cx={le.x}
-				cy={cy}
-				r={isSelected ? r + 3 : r}
-				fill={color}
-				stroke={isSelected ? 'var(--color-accent)' : 'none'}
-				stroke-width={isSelected ? 2 : 0}
-				opacity={isSelected ? 1 : 0.85}
-				class="event-dot"
-				onclick={(e) => { e.stopPropagation(); selectEvent(le.event); }}
-				role="button"
-				tabindex="0"
-				onkeydown={(e) => e.key === 'Enter' && selectEvent(le.event)}
-			>
-				<title>{le.event.title} ({le.event.year})</title>
-			</circle>
-
-			<!-- Event label (shown when zoomed in enough or high importance) -->
-			{#if pixelsPerYear > 3 || le.event.importance >= 4}
-				<text
-					x={le.x}
-					y={isAbove ? cy - r - 4 : cy + r + 12}
-					text-anchor="middle"
-					class="event-label"
-					class:selected={isSelected}
-					fill={isSelected ? 'var(--color-accent)' : 'var(--color-text-secondary)'}
-					onclick={(e) => { e.stopPropagation(); selectEvent(le.event); }}
-					role="button"
-					tabindex="-1"
-				>
-					{#if pixelsPerYear > 8 || le.event.importance >= 5}
-						{le.event.title.length > 30 ? le.event.title.slice(0, 28) + '...' : le.event.title}
-					{:else}
-						{le.event.year}
-					{/if}
+				cx={marker.x}
+				cy={marker.y}
+				r={marker.isSelected ? 8 : 5.5}
+				class="detail-marker"
+				style="--detail-color: {marker.parentTraditionColor}"
+			/>
+			{#if marker.showLabel}
+				<text x={marker.x + 10} y={marker.y + 4} class="detail-label">
+					{marker.detailTradition.short_name}
 				</text>
 			{/if}
 		{/each}
 	</svg>
 
-	<!-- Zoom hint -->
-	<div class="zoom-hint">
-		<span>Scroll to zoom · Drag to pan · Click events for details</span>
-		<span class="year-range">{Math.round($viewStart)} – {Math.round($viewEnd)} AD</span>
+	<div class="detail-hit-layer">
+		{#each model.detailTraditionMarkers as marker}
+			<button
+				class="detail-hit"
+				style={`left:${marker.x - 12}px; top:${marker.y - 12}px;`}
+				onclick={() => selectDetail(marker.id)}
+				aria-label={`Highlight ${marker.detailTradition.name}`}
+			></button>
+		{/each}
 	</div>
+
+	<div class="chart-hud">
+		<span>Style: {styleInfo.label}</span>
+		<span class="hud-sep">·</span>
+		<span>Focus: {model.focusLabel}</span>
+		<span class="hud-sep">·</span>
+		<span>{Math.round($viewStart)} – {Math.round($viewEnd)} AD</span>
+	</div>
+
+	<div class="chart-tip">
+		<span>{styleInfo.note}</span>
+		<span class="hud-sep">·</span>
+		<span>
+			Scroll to zoom · Drag to pan · Use Focus or search to highlight a tradition · Zoom in for
+			jurisdictions and smaller denominations · Use Smaller Traditions and Kinds to tune the micro-streams
+		</span>
+	</div>
+
+	{#if $selectedDetailTradition}
+		<div class="detail-card">
+			<div class="detail-card-kicker">Smaller Tradition Detail</div>
+			<h4>{$selectedDetailTradition.name}</h4>
+			<p>
+				<strong>Kind:</strong>
+				{$selectedDetailTradition.kind.replace(/-/g, ' ')}
+			</p>
+			<p>
+				<strong>Span:</strong>
+				{$selectedDetailTradition.start_year}
+				-
+				{$selectedDetailTradition.end_year ?? 'present'}
+			</p>
+			<p>{$selectedDetailTradition.origin_story}</p>
+			<p>
+				<strong>Doctrinal difference:</strong>
+				{$selectedDetailTradition.doctrinal_difference_note}
+			</p>
+		</div>
+	{/if}
 </div>
 
 <style>
 	.timeline-container {
 		flex: 1;
+		position: relative;
 		overflow: hidden;
 		cursor: grab;
-		position: relative;
-		background: var(--color-bg);
 		user-select: none;
+		background:
+			radial-gradient(circle at top, color-mix(in srgb, var(--color-accent) 8%, transparent), transparent 48%),
+			linear-gradient(180deg, var(--color-bg) 0%, color-mix(in srgb, var(--color-bg) 90%, #030305) 100%);
 	}
 
-	svg {
-		display: block;
-		width: 100%;
-		height: 100%;
+	.timeline-container.style-population {
+		background:
+			radial-gradient(circle at 18% 12%, rgba(91, 192, 190, 0.12), transparent 28%),
+			radial-gradient(circle at 82% 16%, rgba(80, 120, 220, 0.1), transparent 32%),
+			linear-gradient(180deg, color-mix(in srgb, var(--color-bg) 92%, #0f172a) 0%, color-mix(in srgb, var(--color-bg) 84%, #022c22) 100%);
 	}
 
-	.tick-label {
+	.timeline-container.style-minard {
+		background: linear-gradient(180deg, #f4eddc 0%, #e9dcc1 100%);
+	}
+
+	.timeline-container.style-illuminated {
+		background:
+			radial-gradient(circle at 50% 0%, rgba(212, 168, 87, 0.16), transparent 34%),
+			linear-gradient(180deg, #fbf3de 0%, #efe0bb 100%);
+	}
+
+	.timeline-container.style-constellation {
+		background:
+			radial-gradient(circle at 15% 18%, rgba(56, 189, 248, 0.16), transparent 24%),
+			radial-gradient(circle at 78% 12%, rgba(129, 140, 248, 0.14), transparent 22%),
+			linear-gradient(180deg, #08111f 0%, #101a33 52%, #172036 100%);
+	}
+
+	.chart-hud,
+	.chart-tip {
+		position: absolute;
+		left: 14px;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		padding: 0.35rem 0.6rem;
+		border: 1px solid color-mix(in srgb, var(--color-border) 88%, transparent);
+		background: color-mix(in srgb, var(--color-bg-secondary) 84%, transparent);
+		backdrop-filter: blur(10px);
+		border-radius: 999px;
+		font-family: var(--font-ui);
+		font-size: 0.72rem;
+		color: var(--color-text-secondary);
+		pointer-events: none;
+	}
+
+	.detail-overlay,
+	.detail-hit-layer {
+		position: absolute;
+		inset: 0;
+	}
+
+	.detail-overlay {
+		pointer-events: none;
+	}
+
+	.detail-hit-layer {
+		pointer-events: none;
+	}
+
+	.detail-stem {
+		stroke: color-mix(in srgb, var(--detail-color) 55%, white);
+		stroke-width: 1.2;
+		opacity: 0.7;
+	}
+
+	.detail-stream {
+		fill: none;
+		stroke: color-mix(in srgb, var(--detail-color) 76%, white);
+		stroke-width: 3.2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+		opacity: 0.8;
+		filter: drop-shadow(0 0 4px color-mix(in srgb, var(--detail-color) 18%, transparent));
+	}
+
+	.detail-stream.is-selected {
+		stroke-width: 4.6;
+		opacity: 0.96;
+	}
+
+	.detail-marker {
+		fill: color-mix(in srgb, var(--detail-color) 22%, var(--color-bg-secondary));
+		stroke: color-mix(in srgb, var(--detail-color) 88%, white);
+		stroke-width: 1.4;
+	}
+
+	.detail-endpoint {
+		fill: color-mix(in srgb, var(--detail-color) 88%, white);
+		stroke: color-mix(in srgb, var(--detail-color) 24%, white);
+		stroke-width: 1.1;
+	}
+
+	.detail-label {
 		font-family: var(--font-ui);
 		font-size: 11px;
-		fill: var(--color-text-muted);
+		fill: var(--color-text);
 	}
 
-	.era-bg-label {
-		font-family: var(--font-display);
-		font-size: 13px;
-		text-transform: uppercase;
-		letter-spacing: 0.1em;
-	}
-
-	.event-dot {
-		cursor: pointer;
-		transition: r 0.15s, opacity 0.15s;
-	}
-
-	.event-dot:hover {
-		opacity: 1;
-	}
-
-	.event-label {
+	.detail-stream-label {
 		font-family: var(--font-ui);
 		font-size: 10px;
-		pointer-events: all;
-		cursor: pointer;
-		transition: fill 0.15s;
-	}
-
-	.event-label.selected {
 		font-weight: 600;
-		font-size: 11px;
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		fill: var(--color-text);
 	}
 
-	.event-label:hover {
-		fill: var(--color-accent) !important;
-	}
-
-	.zoom-hint {
+	.detail-hit {
 		position: absolute;
-		bottom: 8px;
-		left: 50%;
-		transform: translateX(-50%);
-		display: flex;
-		gap: 2rem;
-		font-family: var(--font-ui);
-		font-size: 0.7rem;
-		color: var(--color-text-muted);
-		background: color-mix(in srgb, var(--color-bg) 80%, transparent);
-		padding: 4px 12px;
-		border-radius: 4px;
-		backdrop-filter: blur(4px);
+		width: 24px;
+		height: 24px;
+		border-radius: 999px;
+		pointer-events: auto;
 	}
 
-	.year-range {
-		color: var(--color-accent-dim);
-		font-weight: 500;
+	.detail-card {
+		position: absolute;
+		right: 14px;
+		top: 14px;
+		max-width: 320px;
+		padding: 0.85rem 0.95rem;
+		border-radius: 14px;
+		border: 1px solid color-mix(in srgb, var(--color-border) 88%, transparent);
+		background: color-mix(in srgb, var(--color-bg-secondary) 88%, transparent);
+		backdrop-filter: blur(10px);
+		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+	}
+
+	.detail-card-kicker {
+		font-family: var(--font-ui);
+		font-size: 0.68rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: var(--color-accent);
+		margin-bottom: 0.2rem;
+	}
+
+	.detail-card h4 {
+		font-size: 0.98rem;
+		margin-bottom: 0.35rem;
+	}
+
+	.detail-card p {
+		font-size: 0.84rem;
+		line-height: 1.6;
+		color: var(--color-text-secondary);
+		margin-top: 0.35rem;
+	}
+
+	.chart-hud {
+		top: 12px;
+	}
+
+	.chart-tip {
+		bottom: 12px;
+	}
+
+	.timeline-container.style-minard .chart-hud,
+	.timeline-container.style-minard .chart-tip,
+	.timeline-container.style-illuminated .chart-hud,
+	.timeline-container.style-illuminated .chart-tip {
+		background: color-mix(in srgb, #fff8e6 84%, transparent);
+		border-color: rgba(109, 88, 66, 0.18);
+		color: rgba(78, 58, 36, 0.88);
+	}
+
+	.timeline-container.style-constellation .chart-hud,
+	.timeline-container.style-constellation .chart-tip {
+		background: rgba(8, 17, 31, 0.62);
+		border-color: rgba(147, 197, 253, 0.24);
+		color: rgba(226, 232, 240, 0.92);
+	}
+
+	.hud-sep {
+		color: var(--color-text-muted);
+	}
+
+	@media (max-width: 900px) {
+		.chart-hud,
+		.chart-tip {
+			left: 10px;
+			right: 10px;
+			display: block;
+			border-radius: 10px;
+		}
+
+		.chart-tip {
+			display: none;
+		}
 	}
 </style>

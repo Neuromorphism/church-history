@@ -1,0 +1,11 @@
+[topic]
+id = "trinity-creeds-and-councils"
+title = "Trinity, Creeds, and Conciliar Formulas"
+cluster = "creed"
+priority_band = "wave-2"
+state = "active"
+core_question = "Which creeds and councils bind the church, and how should classic formulas such as the filioque or conciliar definitions be received?"
+why_it_matters = "Traditions often agree that God is Trinity while still dividing over creed reception, conciliar authority, and how later formulas relate to earlier consensus."
+dominant_viewpoint_family_ids = ["western-nicene-filioque", "eastern-nicene-without-filioque", "creeds-subordinate-to-scripture"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/trinity-creeds-and-councils.md"

@@ -1,0 +1,9 @@
+[source]
+id = "moravian-book-of-order"
+title = "Book of Order of the Moravian Church, Southern Province"
+tradition_id = "moravian"
+type = "church-order"
+authority_level = "provincial-order"
+url = "https://savannahmoravian.org/files/2018-Book-of-Order-of-Order.pdf"
+citation_hint = "Book of Order"
+notes = "Representative Moravian church-order text explaining bishops, ministry, and synodical governance."

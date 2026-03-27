@@ -1,0 +1,17 @@
+[position]
+id = "church-order-congregationalist"
+topic_id = "church-order"
+tradition_id = "congregationalist"
+authority_profile_id = "congregationalist"
+status = "confessional"
+family_ids = ["congregational-free-church"]
+basis_source_ids = ["congregationalist-savoy-declaration", "congregationalist-cccc-statement"]
+cross_source_ids = []
+short_summary = "Congregationalists treat the gathered local church under Christ as the ordinary center of governance, membership, and discipline."
+medium_summary = "Congregational church order locates ordinary authority in the local congregation. Councils, conferences, and fellowships may advise or coordinate, but they do not stand over the congregation as a binding bishopric or presbytery."
+body_path = "briefs/positions/church-order/congregationalist.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Voluntary associations still matter"
+summary = "Congregational polity is not anti-cooperation; it simply treats supra-local bodies as voluntary and non-coercive."

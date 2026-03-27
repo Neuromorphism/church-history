@@ -1,0 +1,17 @@
+[position]
+id = "church-order-syriac"
+topic_id = "church-order"
+tradition_id = "syriac"
+authority_profile_id = "syriac"
+status = "official"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["syriac-orthodox-patriarchate"]
+cross_source_ids = []
+short_summary = "The Syriac Orthodox Church is governed through bishops, patriarchal order, holy synods, and sacramental life rather than congregational independence."
+medium_summary = "Syriac Orthodox church order is episcopal, patriarchal, and liturgical. Authority is exercised through bishops and synods inside a sacramental church whose unity is not reduced to the autonomy of each congregation."
+body_path = "briefs/positions/church-order/syriac.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Patriarchal center with local bishops"
+summary = "Public teaching and church order are held through the patriarch and synod, but always in the concrete life of local bishops and parishes."

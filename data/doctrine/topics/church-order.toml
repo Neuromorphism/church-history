@@ -1,0 +1,10 @@
+[topic]
+id = "church-order"
+title = "Church, Ministry, and Governance"
+cluster = "ecclesiology"
+priority_band = "top-90-percent"
+core_question = "How is the Church ordered, who governs it, and what form of ministry is treated as normative?"
+why_it_matters = "This topic shapes how Christians experience authority, sacraments, discipline, clergy, and mission at the local level."
+dominant_viewpoint_family_ids = ["episcopal-magisterial", "synodal-patriarchal", "episcopal-communion", "presbyterial-connectional", "congregational-free-church"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/church-order.md"

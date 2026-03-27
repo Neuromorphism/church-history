@@ -1,0 +1,56 @@
+[context]
+id = "oriental-orthodox-context"
+tradition_id = "oriental-orthodox"
+origin_label = "Ancient non-Chalcedonian communion of patriarchal churches"
+origin_region_id = "middle-east"
+origin_note = "Oriental Orthodoxy names the family of ancient churches that remained outside Chalcedonian communion while preserving apostolic liturgy, episcopal order, and miaphysite Christological language."
+continuity_label = "Claims direct continuity with the apostolic and patristic church through liturgy, bishops, and the non-Chalcedonian fathers."
+continuity_strength = 0.9
+institution_type = "Communion of ancient episcopal churches ordered through patriarchs, bishops, and holy synods"
+worship_style = "Highly liturgical, sacramental, and ascetical"
+descriptor_tags = ["ancient", "miaphysite", "episcopal", "liturgical", "patristic", "non-chalcedonian"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.36
+note = "Diaspora communities are important, but not the tradition's center of gravity."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.16
+note = "There is some diaspora presence, but not a dominant one."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.34
+note = "Europe matters mostly through diaspora and ecumenical visibility."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 1.0
+note = "The Syriac, Armenian, and broader ancestral heartlands sit here."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.92
+note = "Coptic and Ethiopian/Eritrean life make Africa central to Oriental Orthodox identity."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.82
+note = "The Malankara churches make India one of the tradition's major living centers."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.08
+note = "Very limited direct presence."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.1
+note = "Some diaspora, but not a major center."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.14
+note = "Diaspora presence exists but remains comparatively small."

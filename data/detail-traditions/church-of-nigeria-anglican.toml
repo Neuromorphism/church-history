@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "church-of-nigeria-anglican"
+name = "Church of Nigeria (Anglican Communion)"
+short_name = "Church of Nigeria"
+parent_tradition_id = "anglican"
+start_year = 1979
+kind = "province"
+description = "One of the largest Anglican provinces in the world, with major influence on contemporary global Anglican identity and realignment."
+origin_story = "The Church of Nigeria emerged as a self-governing Anglican province in the late twentieth century and became one of the demographic centers of modern Anglicanism."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions within Anglicanism are mainly provincial history, church discipline, and global leadership posture rather than a different Anglican creed."
+aliases = ["anglican church of nigeria", "church of nigeria"]
+regions = ["africa", "nigeria", "global anglicanism"]
+

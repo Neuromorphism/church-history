@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "antiochian-orthodox"
+name = "Antiochian Orthodox Churches"
+short_name = "Antiochian"
+parent_tradition_id = "eastern-orthodox"
+start_year = 451
+kind = "jurisdiction"
+description = "The Arabic and Levantine Orthodox tradition descending from the ancient see of Antioch."
+origin_story = "Antiochian Orthodoxy preserves one of the oldest patriarchal centers of Christianity and reflects the continuity of Orthodox life in the Levant."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "The variations are mostly regional custom, language, and church governance inside the same Eastern Orthodox communion."
+aliases = ["antiochian orthodox", "patriarchate of antioch"]
+regions = ["levant", "syria", "lebanon", "diaspora"]

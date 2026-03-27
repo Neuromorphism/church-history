@@ -1,0 +1,18 @@
+[position]
+id = "predestination-election-and-free-will-methodist"
+topic_id = "predestination-election-and-free-will"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["arminian-prevenient-grace"]
+basis_source_ids = ["methodist-articles-of-religion", "methodist-holy-mystery"]
+cross_source_ids = ["scripture-romans-9", "scripture-ephesians-1"]
+short_summary = "Methodist Churches is represented here as a tradition that normally affirms prevenient grace that genuinely enables human response without eliminating the reality of resistance or apostasy."
+medium_summary = "For Methodist Churches, the atlas uses a synthesis that normally affirms prevenient grace that genuinely enables human response without eliminating the reality of resistance or apostasy. The language of election is retained, but usually in a way that protects moral responsibility and universal gospel call. The atlas tags this chiefly as Arminian Prevenient Grace. Grace precedes and enables human response, but does not destroy the meaningful reality of free cooperation or resistance."
+body_path = "briefs/positions/predestination-election-and-free-will/methodist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Grace comes first, but not coercively"
+summary = "Arminian and Wesleyan traditions try to keep both divine priority and meaningful human response in view."

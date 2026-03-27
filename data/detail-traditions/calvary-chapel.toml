@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "calvary-chapel"
+name = "Calvary Chapel"
+short_name = "Calvary Chapel"
+parent_tradition_id = "congregationalist"
+start_year = 1965
+kind = "network"
+description = "A global family of low-church, expositional, non-denominational congregations shaped by the Jesus Movement, verse-by-verse preaching, and a relaxed evangelical style."
+origin_story = "Calvary Chapel grew from Chuck Smith's ministry at Calvary Chapel Costa Mesa in 1965 and became one of the most influential West Coast evangelical movements of the late twentieth century."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctives are mostly style, church culture, continuation-friendly practice, and relational network identity rather than a wholly separate doctrinal confession."
+aliases = ["calvary chapel costa mesa", "cca", "calvary chapel association", "chuck smith"]
+regions = ["united states", "west coast", "global"]
+

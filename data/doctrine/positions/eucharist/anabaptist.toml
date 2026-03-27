@@ -1,0 +1,21 @@
+[position]
+id = "eucharist-anabaptist"
+topic_id = "eucharist"
+tradition_id = "anabaptist"
+authority_profile_id = "anabaptist"
+status = "confessional"
+family_ids = ["memorialist"]
+basis_source_ids = ["anabaptist-mennonite-usa-confession", "scripture-1-corinthians-11"]
+cross_source_ids = ["scripture-john-6"]
+short_summary = "Anabaptists usually treat the Lord's Supper as a communal memorial meal of obedience, proclamation, and covenant fellowship rather than as a change in the elements."
+medium_summary = "The Anabaptist mainstream does not frame the Supper in sacrificial or transubstantiation terms. It is a commanded meal of remembrance and communal participation in Christ, carried out by the gathered church and closely tied to discipleship, reconciliation, and visible covenant life."
+body_path = "briefs/positions/eucharist/anabaptist.md"
+hot_nuance_ids = ["symbol-vs-ordinance"]
+
+[[internal_nuances]]
+label = "Memorial with weight"
+summary = "The meal is usually called memorial rather than real presence, but not in a thin or casual sense."
+
+[[internal_nuances]]
+label = "Communal reconciliation matters"
+summary = "Because the Supper belongs to the gathered church, reconciliation and disciplined fellowship often matter more than metaphysical explanation."

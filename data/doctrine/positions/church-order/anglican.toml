@@ -1,0 +1,17 @@
+[position]
+id = "church-order-anglican"
+topic_id = "church-order"
+tradition_id = "anglican"
+authority_profile_id = "anglican"
+status = "confessional"
+family_ids = ["episcopal-communion"]
+basis_source_ids = ["thirty-nine-articles", "chicago-lambeth-quadrilateral"]
+cross_source_ids = []
+short_summary = "Anglicanism normally treats episcopal order and common prayer as the ordinary shape of the Church while allowing wide provincial variation."
+medium_summary = "Anglican church order is characteristically episcopal, liturgical, and communion-based. Bishops, priests, and deacons matter, but Anglican life is not governed through one universal magisterial center in the way Catholicism is."
+body_path = "briefs/positions/church-order/anglican.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Communion without one global magisterium"
+summary = "Anglican debate often turns on how much doctrinal and disciplinary diversity a communion can bear while still remaining recognizably Anglican."

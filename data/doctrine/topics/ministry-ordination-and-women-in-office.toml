@@ -1,0 +1,11 @@
+[topic]
+id = "ministry-ordination-and-women-in-office"
+title = "Ministry, Ordination, and Women in Office"
+cluster = "ecclesiology"
+priority_band = "wave-2"
+state = "active"
+core_question = "Who may preach, preside, pastor, or be ordained, and how are office, gifting, succession, and sex distinctions related?"
+why_it_matters = "This topic joins doctrine, church order, sacramental validity, and modern denominational fracture in a single contested field."
+dominant_viewpoint_family_ids = ["male-priesthood-and-episcopacy", "male-eldership-pastoral-office", "mixed-local-discernment", "women-in-equal-office"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/ministry-ordination-and-women-in-office.md"

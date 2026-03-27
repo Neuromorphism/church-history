@@ -1,0 +1,9 @@
+[source]
+id = "presbyterian-westminster-confession"
+title = "Westminster Confession of Faith"
+tradition_id = "presbyterian"
+type = "confession"
+authority_level = "historic-confession"
+url = "https://www.pcaac.org/bco/westminster-confession/"
+citation_hint = "Westminster Confession"
+notes = "Classic Presbyterian doctrinal standard, received across many Presbyterian bodies."

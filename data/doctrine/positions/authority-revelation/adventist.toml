@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-adventist"
+topic_id = "authority-revelation"
+tradition_id = "adventist"
+authority_profile_id = "adventist"
+status = "official"
+family_ids = ["scripture-remnant-prophetic"]
+basis_source_ids = ["adventist-fundamental-beliefs"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Adventists formally teach that Scripture is the supreme doctrinal norm, with the church's confessional beliefs summarizing that biblical reading rather than adding a second source of revelation."
+medium_summary = "Seventh-day Adventist doctrine speaks very strongly about biblical primacy. At the same time, Adventists do not present themselves as radically ahistorical; they read Scripture through an established confessional community and through a prophetic self-understanding that is explicitly treated as subordinate to the canon."
+body_path = "briefs/positions/authority-revelation/adventist.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Prophetic gift without a second canon"
+summary = "Adventists make room for Ellen White's prophetic ministry while insisting that the Bible alone remains the final doctrinal rule."

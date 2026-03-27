@@ -1,0 +1,56 @@
+[context]
+id = "african-initiated-context"
+tradition_id = "african-initiated"
+origin_label = "Indigenous African church family arising from mission encounters, prophetic renewal, and local ecclesial self-governance"
+origin_region_id = "africa"
+origin_note = "African-initiated churches arose as African Christians founded churches under African leadership, often in response to missionary control, healing movements, prophetic callings, and the need to embody Christianity in African social and ritual worlds."
+continuity_label = "Claims continuity through faithful Christian witness under African leadership rather than through one single inherited institutional chain."
+continuity_strength = 0.63
+institution_type = "Diverse family of indigenous churches ranging from episcopal and prophet-led communions to looser revival and healing movements"
+worship_style = "Prayer-intensive, healing-oriented, symbolically rich, and culturally indigenized, with strong communal participation"
+descriptor_tags = ["indigenous", "prophetic", "healing", "african-led", "contextual"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.18
+note = "Diaspora communities exist in the United States, but they are not the primary center."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.12
+note = "There are parallels with other indigenous renewal movements, but Latin America is not the organizing region for AIC identity."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.22
+note = "Diaspora churches and postcolonial ties connect some AICs to Europe without relocating the center of gravity."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.08
+note = "Middle Eastern influence is indirect and historical rather than organizational."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 1.0
+note = "Africa is the unquestioned center of origin, identity, and ongoing development for African-initiated churches."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.1
+note = "There are some parallels with indigenous church movements elsewhere, but India is peripheral to AIC identity."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.06
+note = "Korea is not a meaningful center for AIC identity."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.08
+note = "East Asia is peripheral in the current atlas for this tradition."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.1
+note = "AIC diaspora exists in Oceania but does not define the tradition."

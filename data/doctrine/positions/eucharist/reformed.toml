@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-reformed"
+topic_id = "eucharist"
+tradition_id = "reformed"
+authority_profile_id = "reformed"
+status = "confessional"
+family_ids = ["spiritual-real-presence"]
+basis_source_ids = ["reformed-belgic-confession", "reformed-heidelberg-catechism"]
+cross_source_ids = ["scripture-1-corinthians-11", "scripture-john-6"]
+short_summary = "Reformed doctrine rejects transubstantiation and teaches that believers truly commune with Christ in the Supper by the Spirit through faith."
+medium_summary = "Reformed churches normally refuse both bare memorialism and any account of bodily enclosure in the elements. They speak instead of real spiritual communion with the ascended Christ, received sacramentally by faith through the Holy Spirit."
+body_path = "briefs/positions/eucharist/reformed.md"
+hot_nuance_ids = ["spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Ascension and sacrament belong together"
+summary = "Classic Reformed accounts often stress that Christ's body remains in heaven even while believers truly partake of him in the sacrament."

@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "assemblies-of-god"
+name = "Assemblies of God"
+short_name = "Assemblies of God"
+parent_tradition_id = "pentecostal"
+start_year = 1914
+kind = "denomination"
+description = "One of the largest Pentecostal fellowships in the world, emphasizing Spirit baptism, missions, church planting, and evangelical cooperation."
+origin_story = "The Assemblies of God organized in 1914 and became one of the most influential classical Pentecostal bodies globally."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions inside Pentecostalism are mostly institutional, missional, and doctrinally clarifying rather than a different Pentecostal core."
+aliases = ["ag", "assemblies of god usa", "assemblies of god church"]
+regions = ["united states", "global missions"]
+

@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "saddleback-church"
+name = "Saddleback Church"
+short_name = "Saddleback"
+parent_tradition_id = "baptist"
+start_year = 1980
+kind = "church"
+description = "A California megachurch that helped popularize seeker-sensitive strategy, purpose-driven ministry, and large-scale Baptist evangelical church growth."
+origin_story = "Saddleback began in Southern California in 1980 and became one of the most influential churches in modern American evangelical ministry practice."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctives are strategic and pastoral rather than sacramental or creedal; it remains broadly Baptist and evangelical while innovating on church growth and ministry structure."
+aliases = ["saddleback", "rick warren", "purpose driven"]
+regions = ["united states", "southern california", "global influence"]

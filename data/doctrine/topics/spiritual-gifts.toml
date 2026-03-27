@@ -1,0 +1,11 @@
+[topic]
+id = "spiritual-gifts"
+title = "Charisms, Prophecy, and Spiritual Gifts"
+cluster = "spiritual-gifts"
+priority_band = "next-wave"
+state = "active"
+core_question = "How should the church expect, test, regulate, and prioritize charismatic gifts such as prophecy, tongues, healing, and discernment?"
+why_it_matters = "Modern church division often tracks not only doctrine in the abstract but the expected lived activity of the Holy Spirit in worship and ministry."
+dominant_viewpoint_family_ids = ["cessationist", "cautious-continuationist", "continuationist-charismatic", "restorationist-prophetic"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/spiritual-gifts.md"

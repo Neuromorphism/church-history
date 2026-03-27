@@ -1,0 +1,9 @@
+[source]
+id = "catechism-catholic-church"
+title = "Catechism of the Catholic Church"
+tradition_id = "catholic"
+type = "catechism"
+authority_level = "magisterial-synthesis"
+url = "https://www.vatican.va/archive/ccc/index.htm"
+citation_hint = "CCC"
+notes = "A central synthesis source for Catholic doctrine."

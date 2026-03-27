@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-adventist"
+topic_id = "eucharist"
+tradition_id = "adventist"
+authority_profile_id = "adventist"
+status = "official"
+family_ids = ["memorialist"]
+basis_source_ids = ["adventist-lords-supper", "adventist-fundamental-beliefs"]
+cross_source_ids = ["scripture-1-corinthians-11"]
+short_summary = "Adventists treat the Lord's Supper as a memorial ordinance marked by open communion, foot washing, and refusal to attribute a change to the elements."
+medium_summary = "Adventist teaching rejects sacramental change language and frames communion as remembrance of Christ's death, proclamation of hope, and renewal of discipleship. The ordinance of humility before the Supper and the open invitation to baptized believers are central features of Adventist practice."
+body_path = "briefs/positions/eucharist/adventist.md"
+hot_nuance_ids = ["symbol-vs-ordinance"]
+
+[[internal_nuances]]
+label = "Memorialism with strong covenant practice"
+summary = "Adventists use memorialist language, but the rite still carries serious covenantal and ecclesial weight through self-examination, foot washing, and communal renewal."

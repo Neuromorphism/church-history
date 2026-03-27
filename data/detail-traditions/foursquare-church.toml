@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "foursquare"
+name = "The Foursquare Church"
+short_name = "Foursquare"
+parent_tradition_id = "pentecostal"
+start_year = 1923
+kind = "denomination"
+description = "A large global Pentecostal movement known for flexible church structures, evangelism, and strong missionary reach."
+origin_story = "The Foursquare movement grew out of Aimee Semple McPherson's ministry and became one of the most globally expansive Pentecostal denominations."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences within Pentecostalism are mostly organizational style, heritage, and leadership culture rather than a separate doctrine of the Spirit."
+aliases = ["foursquare church", "church of the foursquare gospel"]
+regions = ["united states", "global"]
+

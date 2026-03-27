@@ -1,0 +1,56 @@
+[context]
+id = "lutheran-context"
+tradition_id = "lutheran"
+origin_label = "Wittenberg Reformation and its confessional heirs"
+origin_region_id = "europe"
+origin_note = "Lutheran identity flows from the evangelical reform movement centered on Wittenberg and codified in the Book of Concord, then spread through territorial churches, immigrant bodies, and global missions."
+continuity_label = "Sees itself as a reformation of the catholic church by the Gospel rather than a wholly new church."
+continuity_strength = 0.86
+institution_type = "Confessional churches ordered through synods, territorial churches, or episcopal structures"
+worship_style = "Liturgical and sacramental, with strong catechetical and confessional instincts"
+descriptor_tags = ["lutheran", "confessional", "sacramental", "liturgical", "catechetical"]
+
+[[geography_weights]]
+region_id = "europe"
+weight = 1.0
+note = "Germany and Scandinavia remain the historic center of Lutheran identity."
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.86
+note = "Immigrant and denominational Lutheranism have major U.S. presence."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.22
+note = "Present, though less dominant than in Europe or North America."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.12
+note = "Limited but real mission and diaspora presence."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.58
+note = "Lutheran churches have substantial weight in parts of Africa."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.18
+note = "Missionary presence exists but is not the central axis of Lutheran identity."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.16
+note = "Present but secondary compared with Presbyterian and Pentecostal currents."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.2
+note = "Missionary and minority-church presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.32
+note = "Historic immigrant and mission patterns give Lutheranism a visible presence."

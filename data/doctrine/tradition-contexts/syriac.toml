@@ -1,0 +1,56 @@
+[context]
+id = "syriac-context"
+tradition_id = "syriac"
+origin_label = "West-Syriac patriarchal church centered on Antioch and its diaspora"
+origin_region_id = "middle-east"
+origin_note = "The Syriac Orthodox Church preserves the West-Syriac liturgical and theological inheritance associated with Antioch, Mesopotamia, and later global diaspora communities."
+continuity_label = "Claims apostolic continuity through Antiochene succession, Syriac liturgy, and the non-Chalcedonian fathers."
+continuity_strength = 0.91
+institution_type = "Patriarchal episcopal church with strong liturgical and monastic continuity"
+worship_style = "West-Syriac, sacramental, chant-rich, and strongly liturgical"
+descriptor_tags = ["antiochene", "west-syriac", "patriarchal", "liturgical", "miaphysite"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.34
+note = "Diaspora parishes matter, but they are not the source region."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.12
+note = "Limited presence."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.28
+note = "European diaspora communities matter, especially for displaced populations."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 1.0
+note = "The historic Syriac heartland is concentrated here."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.18
+note = "Some presence, but not at the scale of the Middle East or India."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.74
+note = "The Malankara Syriac connection gives India major continuing importance."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.04
+note = "Negligible direct presence."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.06
+note = "Very small presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.16
+note = "Diaspora presence exists, but modestly."

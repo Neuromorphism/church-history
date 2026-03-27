@@ -1,0 +1,17 @@
+[position]
+id = "church-order-coptic"
+topic_id = "church-order"
+tradition_id = "coptic"
+authority_profile_id = "coptic"
+status = "official"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["coptic-orthodox-metropolis"]
+cross_source_ids = []
+short_summary = "The Coptic Orthodox Church is ordered through bishops, the pope of Alexandria, holy synod, and the sacramental life of the church."
+medium_summary = "Coptic church order is episcopal and sacramental, not congregational. Bishops, synod, and the Alexandrian patriarchal office visibly order the church's worship, doctrine, and pastoral life."
+body_path = "briefs/positions/church-order/coptic.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Monastic and synodal life"
+summary = "Coptic church order is doctrinally episcopal, but its practical culture is also shaped by monks, fathers, and longstanding devotional patterns."

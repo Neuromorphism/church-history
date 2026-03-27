@@ -1,0 +1,18 @@
+[position]
+id = "spiritual-gifts-congregationalist"
+topic_id = "spiritual-gifts"
+tradition_id = "congregationalist"
+authority_profile_id = "congregationalist"
+status = "common-consensus"
+family_ids = ["cessationist"]
+basis_source_ids = ["congregationalist-savoy-declaration", "congregationalist-cccc-statement"]
+cross_source_ids = ["scripture-1-corinthians-12", "scripture-1-thessalonians-5"]
+short_summary = "Congregationalist Churches is represented here as a tradition that usually treats extraordinary revelatory gifts as non-normative for the ordinary settled life of the Church."
+medium_summary = "For Congregationalist Churches, the atlas uses a synthesis that usually treats extraordinary revelatory gifts as non-normative for the ordinary settled life of the Church. The Holy Spirit remains active in sanctification and mission, but prophecy and tongues are often handled with strong reserve or treated as apostolic-era signs. The atlas tags this chiefly as Cessationist. The extraordinary revelatory gifts are no longer expected in the same church-ordering way they functioned in the apostolic era."
+body_path = "briefs/positions/spiritual-gifts/congregationalist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "The Spirit is not denied"
+summary = "Cessationist traditions do not deny the Spirit’s present work; they limit what counts as ongoing revelatory gifts."

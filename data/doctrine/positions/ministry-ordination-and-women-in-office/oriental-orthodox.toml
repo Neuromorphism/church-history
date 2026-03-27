@@ -1,0 +1,18 @@
+[position]
+id = "ministry-ordination-and-women-in-office-oriental-orthodox"
+topic_id = "ministry-ordination-and-women-in-office"
+tradition_id = "oriental-orthodox"
+authority_profile_id = "oriental-orthodox"
+status = "common-consensus"
+family_ids = ["male-priesthood-and-episcopacy"]
+basis_source_ids = ["coptic-orthodox-metropolis"]
+cross_source_ids = ["scripture-ephesians-4", "scripture-1-timothy-2"]
+short_summary = "Oriental Orthodox Churches is represented here as a tradition that reserves sacramental or episcopal office to men and ties ministry strongly to received ecclesial order."
+medium_summary = "For Oriental Orthodox Churches, the atlas uses a synthesis that reserves sacramental or episcopal office to men and ties ministry strongly to received ecclesial order. The debate is not framed merely as local policy but as part of how apostolic ministry and priestly representation are understood. The atlas tags this chiefly as Male Priesthood and Episcopacy. Ordained sacramental and episcopal office is reserved to men, often on theological grounds tied to apostolic succession and priestly representation."
+body_path = "briefs/positions/ministry-ordination-and-women-in-office/oriental-orthodox.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Office is theological, not merely functional"
+summary = "These traditions usually ground limits on ordination in sacramental or apostolic logic rather than in expedience alone."

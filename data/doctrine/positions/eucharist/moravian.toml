@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-moravian"
+topic_id = "eucharist"
+tradition_id = "moravian"
+authority_profile_id = "moravian"
+status = "common-consensus"
+family_ids = ["spiritual-real-presence"]
+basis_source_ids = ["moravian-ground-of-unity"]
+cross_source_ids = ["scripture-1-corinthians-11", "scripture-john-6"]
+short_summary = "Moravianism treats Holy Communion as a real means of grace in which Christ truly meets and nourishes his people."
+medium_summary = "Moravians do not usually major on philosophical explanation of how Christ is present. They insist the sacrament is more than memorial and that Christ genuinely gives grace to his people in the Supper."
+body_path = "briefs/positions/eucharist/moravian.md"
+hot_nuance_ids = ["spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Devotional realism, not heavy metaphysics"
+summary = "Moravian language about the Supper tends to be warm, pastoral, and Christ-centered rather than scholastically technical."

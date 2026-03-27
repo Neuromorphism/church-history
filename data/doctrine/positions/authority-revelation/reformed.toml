@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-reformed"
+topic_id = "authority-revelation"
+tradition_id = "reformed"
+authority_profile_id = "reformed"
+status = "confessional"
+family_ids = ["sola-scriptura", "scripture-with-historic-formularies"]
+basis_source_ids = ["reformed-belgic-confession", "reformed-heidelberg-catechism"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Reformed doctrine teaches Scripture as the supreme norm and receives confessions and catechisms as faithful summaries of biblical teaching."
+medium_summary = "Reformed churches do not treat confessions as a second revelation-stream, but neither do they treat them as disposable. Confessions and catechisms are subordinate standards that publicly bind and teach the church because they summarize Scripture."
+body_path = "briefs/positions/authority-revelation/reformed.md"
+hot_nuance_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Confessional breadth within one rule"
+summary = "Reformed churches may privilege different historic standards, but they share the conviction that Scripture remains the supreme authority."

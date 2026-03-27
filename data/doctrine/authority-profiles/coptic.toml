@@ -1,0 +1,34 @@
+[profile]
+id = "coptic"
+tradition_id = "coptic"
+name = "Coptic Orthodox Authority Profile"
+summary = "Coptic Orthodox doctrine is received from Scripture within the church's Holy Tradition, especially through liturgy, fathers, monastic inheritance, and the synodal life of the church."
+primary_norm = "Scripture within Holy Tradition as embodied in liturgy, fathers, bishops, and the worshipping life of the church."
+cross_over_policy = "Biblical citations are expected, but the Coptic church's received liturgical and patristic interpretation governs the doctrinal summary."
+official_status_ladder = ["holy-synod", "received-liturgy", "patristic-consensus", "catechetical-consensus"]
+primary_source_order = ["scripture", "liturgy", "holy-synod", "father", "catechetical-overview"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Normative, but read through the church's sacramental and patristic life."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "The church's worship is treated as a major witness to doctrine."
+
+[[source_preferences]]
+type = "holy-synod"
+weight = "secondary"
+notes = "Synodal teaching clarifies received doctrine in public form."
+
+[[source_preferences]]
+type = "father"
+weight = "secondary"
+notes = "The Alexandrian and wider patristic tradition strongly informs doctrinal expression."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for modern public explanation, but not controlling."

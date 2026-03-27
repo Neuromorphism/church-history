@@ -1,0 +1,18 @@
+[position]
+id = "baptism-catholic"
+topic_id = "baptism"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["baptismal-regeneration"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-matthew-28", "scripture-acts-2"]
+short_summary = "Roman Catholic Church is represented here as a tradition that ordinarily treats baptism as regenerative sacramental incorporation and administers it to infants as well as adult converts."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that ordinarily treats baptism as regenerative sacramental incorporation and administers it to infants as well as adult converts. The rite is tied to remission of sin, union with Christ, and entry into the Church rather than to public testimony alone. The atlas tags this chiefly as Baptismal Regeneration. God truly gives or seals regenerating grace in baptism, even though traditions differ on how to describe that grace and its later fruit."
+body_path = "briefs/positions/baptism/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Sacrament and faith belong together"
+summary = "Catholic teaching does not reduce baptism to private decision, but it also expects later catechesis and lived faith."

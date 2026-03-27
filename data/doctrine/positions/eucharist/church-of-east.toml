@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-church-of-east"
+topic_id = "eucharist"
+tradition_id = "church-of-east"
+authority_profile_id = "church-of-east"
+status = "common-consensus"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["church-of-east-assyrian-church-official"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "The Church of the East treats the Holy Qurbana as the true sacramental body and blood of Christ given in the church's liturgy."
+medium_summary = "Church of the East Christians do not treat the Eucharist as bare memorial. They affirm a true sacramental mystery in which Christ's body and blood are really given, while typically speaking in liturgical and devotional language rather than scholastic formulas."
+body_path = "briefs/positions/eucharist/church-of-east.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "East Syriac sacramental language"
+summary = "The tradition's Eucharistic speech is strongly real-presence and liturgical, but not usually framed through Latin metaphysical categories."

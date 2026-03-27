@@ -1,0 +1,34 @@
+[profile]
+id = "eastern-orthodox"
+tradition_id = "eastern-orthodox"
+name = "Eastern Orthodox Authority Profile"
+summary = "Eastern Orthodox doctrine is received from Scripture within Holy Tradition as guarded in liturgy, fathers, ecumenical councils, and the synodal life of the church."
+primary_norm = "Scripture as read in and with Holy Tradition, especially through liturgy, ecumenical councils, fathers, and the life of the church."
+cross_over_policy = "Biblical citations are welcome, but doctrine is summarized according to the church's received liturgical, conciliar, and patristic interpretation."
+official_status_ladder = ["ecumenical-council", "holy-synod", "received-liturgy", "patristic-consensus", "catechetical-consensus"]
+primary_source_order = ["scripture", "ecumenical-council", "liturgy", "father", "holy-synod"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Scripture is normative, but always inside the church's worshipping and received life."
+
+[[source_preferences]]
+type = "ecumenical-council"
+weight = "primary"
+notes = "The conciliar inheritance materially governs doctrine and boundaries."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "The church's worship is a central witness to what Orthodoxy believes."
+
+[[source_preferences]]
+type = "father"
+weight = "secondary"
+notes = "Patristic consensus shapes the vocabulary and boundaries of doctrine."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for public explanation, but not a controlling source."

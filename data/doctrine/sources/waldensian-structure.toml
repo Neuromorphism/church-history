@@ -1,0 +1,9 @@
+[source]
+id = "waldensian-structure"
+title = "Struttura - Chiesa Evangelica Valdese"
+tradition_id = "waldensian"
+type = "church-order"
+authority_level = "official-explanatory"
+url = "https://chiesavaldese.org/chi-siamo/organizzazione/strutture/"
+citation_hint = "Struttura"
+notes = "Official Waldensian explanation of church organization and its theological rationale."

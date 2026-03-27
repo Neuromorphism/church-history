@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "serbian-orthodox"
+name = "Serbian Orthodox Church"
+short_name = "Serbian Orthodox"
+parent_tradition_id = "eastern-orthodox"
+start_year = 1219
+kind = "jurisdiction"
+description = "A historic Orthodox church shaped by Serbian ecclesial identity, monastic tradition, and national survival through empire and diaspora."
+origin_story = "Serbian Orthodoxy traces its autocephalous organization to the early thirteenth century and remains one of the historic national churches of Eastern Orthodoxy."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions are chiefly national, liturgical, and jurisdictional rather than doctrinally separate from other Orthodox churches."
+aliases = ["serbian orthodox", "serbian patriarchate"]
+regions = ["serbia", "balkans", "diaspora"]
+

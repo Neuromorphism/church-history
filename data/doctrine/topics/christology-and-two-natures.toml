@@ -1,0 +1,11 @@
+[topic]
+id = "christology-and-two-natures"
+title = "Christology, Incarnation, and the Two Natures"
+cluster = "christology"
+priority_band = "wave-2"
+state = "active"
+core_question = "How should Christ's divinity and humanity be confessed together, and what language best protects the unity of his person without confusion or division?"
+why_it_matters = "Ancient schisms, ecumenical dialogues, and modern doctrinal identity still turn on how traditions receive Chalcedon and related formulas."
+dominant_viewpoint_family_ids = ["chalcedonian-two-natures", "miaphysite-incarnational-unity", "east-syriac-two-qnome"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/christology-and-two-natures.md"

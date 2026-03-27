@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "franciscans"
+name = "Franciscan Orders"
+short_name = "Franciscans"
+parent_tradition_id = "catholic"
+start_year = 1209
+kind = "order"
+description = "A family of Catholic orders rooted in the life of Francis of Assisi, emphasizing poverty, preaching, service, and creation-conscious spirituality."
+origin_story = "The Franciscan movement began in the early thirteenth century and became one of the largest and most recognizable currents in Catholic religious life."
+doctrinal_difference = "none"
+doctrinal_difference_note = "Franciscans remain doctrinally Catholic; their distinctive lines are spiritual and pastoral, not a separate Catholic confession."
+aliases = ["franciscan order", "order of friars minor", "ofm"]
+regions = ["global", "europe", "latin america"]
+

@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-congregationalist"
+topic_id = "authority-revelation"
+tradition_id = "congregationalist"
+authority_profile_id = "congregationalist"
+status = "common-consensus"
+family_ids = ["sola-scriptura", "scripture-with-historic-formularies"]
+basis_source_ids = ["congregationalist-savoy-declaration", "congregationalist-cccc-statement"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Congregationalist doctrine is normally governed by Scripture, with confessions and fellowship statements serving as subordinate witnesses rather than a ruling magisterium."
+medium_summary = "Congregationalists historically used confessions such as Savoy, but the tradition's instinct is that Christ rules the gathered church through his Word rather than through a permanent supra-local doctrinal office. Modern congregational bodies often combine scriptural finality with selective confessional inheritance."
+body_path = "briefs/positions/authority-revelation/congregationalist.md"
+hot_nuance_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Confessional use without confessional machinery"
+summary = "Congregationalists often affirm historic confessions while refusing to let any standing ecclesial body control local churches as if it were a magisterium."

@@ -1,0 +1,21 @@
+[position]
+id = "authority-revelation-african-initiated"
+topic_id = "authority-revelation"
+tradition_id = "african-initiated"
+authority_profile_id = "african-initiated"
+status = "common-consensus"
+family_ids = ["scripture-spirit-discernment"]
+basis_source_ids = ["african-initiated-oaic", "african-initiated-christ-apostolic-church", "scripture-2-timothy-3"]
+cross_source_ids = []
+short_summary = "African-initiated churches usually treat Scripture as binding while reading it through Spirit-led communal discernment, prayer, and inherited worship patterns."
+medium_summary = "Across African-initiated church families, the Bible remains central, but it is commonly read in a churchly and experiential way: through prayer, prophecy, healing ministry, founder traditions, and communal discernment shaped by local African Christian life."
+body_path = "briefs/positions/authority-revelation/african-initiated.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Prophetic guidance is tested, not canonized"
+summary = "Many AICs expect dreams, prophecy, and spiritual direction, but these are generally received as guidance within the church rather than as a new scriptural canon."
+
+[[internal_nuances]]
+label = "Movement diversity is large"
+summary = "Ethiopian-type, Zionist, Aladura, and prophetic streams do not articulate authority in exactly the same way, so this summary reflects a broad center of gravity rather than one universal formula."

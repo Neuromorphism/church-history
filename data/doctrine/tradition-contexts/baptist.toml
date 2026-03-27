@@ -1,0 +1,56 @@
+[context]
+id = "baptist-context"
+tradition_id = "baptist"
+origin_label = "English dissenting and transatlantic revivalist free-church tradition"
+origin_region_id = "europe"
+origin_note = "Baptists emerge from early modern English dissent, then become especially influential through North American revivalism, missions, voluntary associations, and church-planting cultures."
+continuity_label = "Claims continuity chiefly through fidelity to Scripture and regenerate gathered church life rather than through episcopal succession."
+continuity_strength = 0.54
+institution_type = "Associational free-church ecosystem of local congregations, conventions, and networks"
+worship_style = "Word-centered and low-church, with broad variation from formal confessional to seeker or revivalist"
+descriptor_tags = ["free-church", "congregational", "revivalist", "associational", "biblicist"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.98
+note = "The United States is the strongest organizing center for modern Baptist public life in the current atlas."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.36
+note = "Baptist missions and conventions are present in Latin America but are not the default regional frame."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.56
+note = "Europe matters as the historical point of origin more than as the dominant modern center."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.14
+note = "Baptist presence exists but is relatively limited in the Middle East."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.58
+note = "Baptist missions and conventions have a substantial footprint in parts of Africa."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.34
+note = "Baptist bodies exist in India, especially in the northeast, but are not the app's primary regional signal."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.42
+note = "Baptistic and evangelical free-church instincts resonate with some Korean Protestant expressions."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.3
+note = "Baptist life in East Asia is meaningful but less globally central than the American and African settings."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.33
+note = "Baptist unions and churches are present across Oceania but not as institutionally dominant as in the United States."

@@ -1,0 +1,9 @@
+[source]
+id = "lutheran-small-catechism"
+title = "Luther's Small Catechism"
+tradition_id = "lutheran"
+type = "catechism"
+authority_level = "historic-catechism"
+url = "https://bookofconcord.cph.org/small-catechism/"
+citation_hint = "Small Catechism"
+notes = "Classic catechetical summary of Lutheran teaching in the Book of Concord."

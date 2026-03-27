@@ -1,0 +1,25 @@
+topic_id = "canon-and-deuterocanon"
+
+[[families]]
+id = "shorter-protestant-canon"
+label = "Shorter Protestant Canon"
+summary = "The Old Testament canon is limited to the Hebrew-protocanonical books, with apocryphal works treated as useful but not fully scriptural."
+covers_most_responses = true
+
+[[families]]
+id = "deuterocanonical-canon"
+label = "Deuterocanonical Canon"
+summary = "The deuterocanonical books are received as Scripture alongside the protocanonical books and are cited doctrinally and liturgically."
+covers_most_responses = true
+
+[[families]]
+id = "liturgical-broader-canon"
+label = "Liturgical Broader Canon"
+summary = "The canon is received through church usage and liturgical inheritance, sometimes with distinctions between books more pronounced in practice than in polemical enumeration."
+covers_most_responses = true
+
+[[families]]
+id = "ethiopian-broader-canon"
+label = "Ethiopian Broader Canon"
+summary = "The Ethiopian canon preserves a still broader scriptural inheritance than the standard Western and Byzantine lists."
+covers_most_responses = false

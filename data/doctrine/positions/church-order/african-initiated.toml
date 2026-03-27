@@ -1,0 +1,21 @@
+[position]
+id = "church-order-african-initiated"
+topic_id = "church-order"
+tradition_id = "african-initiated"
+authority_profile_id = "african-initiated"
+status = "common-consensus"
+family_ids = ["apostolic-networked"]
+basis_source_ids = ["african-initiated-oaic", "african-initiated-christ-apostolic-church"]
+cross_source_ids = []
+short_summary = "African-initiated churches often combine strong founder, bishop, or prophet-centered leadership with wider communal structures that are looser than classical episcopal communions."
+medium_summary = "AIC church order often lands closest to a broad communion model: churches usually recognize real oversight beyond the single local congregation, but they often organize around founders, prophets, bishops, or healing leaders in ways that do not map neatly onto Western episcopal categories."
+body_path = "briefs/positions/church-order/african-initiated.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Founder and prophet authority can be decisive"
+summary = "In many AICs, legitimacy is tied not only to office but to spiritual calling, healing power, or a founder's received vision."
+
+[[internal_nuances]]
+label = "Not a succession-based episcopacy"
+summary = "Some AICs use bishops and diocesan structures, but the rationale is often practical, communal, or prophetic rather than a formal doctrine of historic succession."

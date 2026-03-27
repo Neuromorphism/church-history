@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "greek-orthodox"
+name = "Greek Orthodox Churches"
+short_name = "Greek Orthodox"
+parent_tradition_id = "eastern-orthodox"
+start_year = 451
+kind = "jurisdiction"
+description = "The Greek-speaking Orthodox tradition centered historically on Constantinople and the broader Byzantine world."
+origin_story = "Greek Orthodox variation grew from the Greek-speaking eastern Roman world, especially the Patriarchate of Constantinople and later Greek national church life."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Within Eastern Orthodoxy this is mainly a linguistic, liturgical, and jurisdictional variation rather than a separate doctrinal confession."
+aliases = ["greek orthodox", "hellenic orthodox", "ecumenical patriarchate"]
+regions = ["greece", "constantinople", "eastern mediterranean"]

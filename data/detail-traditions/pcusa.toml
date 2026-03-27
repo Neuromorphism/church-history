@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "pcusa"
+name = "Presbyterian Church (U.S.A.)"
+short_name = "PC(USA)"
+parent_tradition_id = "presbyterian"
+start_year = 1983
+kind = "denomination"
+description = "The largest Presbyterian denomination in the United States, representing the mainline and institutional center of American Presbyterianism."
+origin_story = "PC(USA) emerged from the reunion of major Northern and Southern Presbyterian lines in 1983 and remains the largest Presbyterian body in the United States."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences within Presbyterianism are primarily institutional, interpretive, and social-ethical rather than a rejection of core Presbyterian polity or confessional heritage."
+aliases = ["presbyterian church usa", "pcusa", "pc usa"]
+regions = ["united states", "mainline institutions"]
+

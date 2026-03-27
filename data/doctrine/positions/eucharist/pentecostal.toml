@@ -1,0 +1,21 @@
+[position]
+id = "eucharist-pentecostal"
+topic_id = "eucharist"
+tradition_id = "pentecostal"
+authority_profile_id = "pentecostal"
+status = "common-consensus"
+family_ids = ["ordinance-with-spiritual-encounter"]
+basis_source_ids = ["pentecostal-assemblies-of-god-fundamental-truths", "pentecostal-foursquare-beliefs", "scripture-1-corinthians-11"]
+cross_source_ids = ["scripture-john-6"]
+short_summary = "Pentecostals usually treat the Lord's Supper as an ordinance of remembrance and proclamation, though often with strong expectancy of spiritual encounter."
+medium_summary = "Pentecostal churches ordinarily describe communion as an ordinance rather than a sacramental change in the elements. The meal remembers Christ's death, proclaims the gospel, and is often approached with deep prayerful expectancy that Christ will meet the church through the Spirit."
+body_path = "briefs/positions/eucharist/pentecostal.md"
+hot_nuance_ids = ["symbol-vs-ordinance", "spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Expectant ordinance"
+summary = "Pentecostal churches often reject sacramental change in the elements while still approaching the meal as a moment of real spiritual encounter."
+
+[[internal_nuances]]
+label = "Healing and self-examination"
+summary = "Some Pentecostal preaching connects communion with repentance, healing, and renewed consecration in a way that gives the ordinance strong pastoral weight."

@@ -1,0 +1,29 @@
+[profile]
+id = "anglican"
+tradition_id = "anglican"
+name = "Anglican Authority Profile"
+summary = "Anglican doctrine is grounded in Scripture and classically framed through the creeds, Articles, Prayer Book, and episcopal teaching within a broad communion."
+primary_norm = "Scripture as primary, read with creeds, historic formularies, liturgy, and episcopal teaching."
+cross_over_policy = "Comparative citations are useful, but Anglican explanations should begin from Scripture and the Anglican formularies."
+official_status_ladder = ["communion-standard", "provincial-standard", "common-anglican-consensus", "contested"]
+primary_source_order = ["scripture", "creed", "article", "prayer-book", "lambeth", "provincial-statement"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "The primary doctrinal norm."
+
+[[source_preferences]]
+type = "article"
+weight = "primary"
+notes = "The Thirty-Nine Articles remain a key formulary even where application varies by province."
+
+[[source_preferences]]
+type = "prayer-book"
+weight = "secondary"
+notes = "Liturgical witness is doctrinally important in Anglicanism."
+
+[[source_preferences]]
+type = "ecumenical"
+weight = "informative"
+notes = "Useful for comparative synthesis and ecumenical overlap."

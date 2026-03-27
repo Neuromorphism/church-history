@@ -1,0 +1,11 @@
+[topic]
+id = "predestination-election-and-free-will"
+title = "Predestination, Election, and Free Will"
+cluster = "salvation"
+priority_band = "wave-2"
+state = "active"
+core_question = "How should divine sovereignty, election, grace, foreknowledge, and human freedom be described in salvation?"
+why_it_matters = "This is one of the most enduring Protestant fault lines, and it also sharply differentiates Western and Eastern ways of speaking about grace."
+dominant_viewpoint_family_ids = ["reformed-monergism", "arminian-prevenient-grace", "sacramental-synergy", "mystery-and-pastoral-reserve"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/predestination-election-and-free-will.md"

@@ -1,0 +1,56 @@
+[context]
+id = "quaker-context"
+tradition_id = "quaker"
+origin_label = "English Friends movement ordered around the inward guidance of Christ and gathered discernment"
+origin_region_id = "europe"
+origin_note = "Quaker identity begins in seventeenth-century England with a strong claim that Christ is present to teach his people directly, then develops through yearly meetings, disciplines, mission, reform, and later evangelical and liberal differentiations."
+continuity_label = "Claims continuity through obedience to the inward guidance of Christ and faithful communal witness rather than sacramental succession."
+continuity_strength = 0.38
+institution_type = "Network of local meetings and yearly meetings ordered by corporate discernment and books of discipline"
+worship_style = "Meeting-centered and simplicity-oriented, ranging from unprogrammed silence to more evangelical programmed worship"
+descriptor_tags = ["friends", "discernment", "simplicity", "peace-testimony", "meeting-based"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.82
+note = "The United States is one of the strongest modern centers for Friends institutions, diversity, and public visibility."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.14
+note = "Friends witness is present in Latin America but not the default global frame."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.74
+note = "Europe matters as the point of origin and as a continuing institutional center, especially through Britain Yearly Meeting."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.06
+note = "Quaker presence in the Middle East is limited."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.3
+note = "There are significant African Friends communities, though they are less represented in the current source set."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.1
+note = "Friends presence in India exists historically but is not the main current organizing signal."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.08
+note = "Quaker witness in Korea is limited and not a central regional driver."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.12
+note = "East Asian Friends communities exist, but they are not the dominant frame for Quaker identity."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.18
+note = "Oceania has established Friends meetings, though it is not the movement's primary center."

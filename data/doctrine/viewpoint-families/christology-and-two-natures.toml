@@ -1,0 +1,19 @@
+topic_id = "christology-and-two-natures"
+
+[[families]]
+id = "chalcedonian-two-natures"
+label = "Chalcedonian Two Natures"
+summary = "Christ is confessed as one person in two natures, divine and human, without confusion, change, division, or separation."
+covers_most_responses = true
+
+[[families]]
+id = "miaphysite-incarnational-unity"
+label = "Miaphysite Incarnational Unity"
+summary = "Christ's one incarnate nature is confessed in a way meant to protect the full reality of both divinity and humanity without Nestorian division."
+covers_most_responses = true
+
+[[families]]
+id = "east-syriac-two-qnome"
+label = "East Syriac Two Qnome"
+summary = "The East Syriac tradition uses its own inherited Christological grammar to speak of the union of divinity and humanity in the one Christ."
+covers_most_responses = false

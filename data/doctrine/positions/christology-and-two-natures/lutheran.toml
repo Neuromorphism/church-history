@@ -1,0 +1,18 @@
+[position]
+id = "christology-and-two-natures-lutheran"
+topic_id = "christology-and-two-natures"
+tradition_id = "lutheran"
+authority_profile_id = "lutheran"
+status = "confessional"
+family_ids = ["chalcedonian-two-natures"]
+basis_source_ids = ["lutheran-augsburg-confession", "lutheran-small-catechism"]
+cross_source_ids = ["scripture-john-1", "scripture-philippians-2"]
+short_summary = "Lutheran Churches is represented here as a tradition that confesses Christ as one person in two natures, fully divine and fully human, without confusing or dividing those realities."
+medium_summary = "For Lutheran Churches, the atlas uses a synthesis that confesses Christ as one person in two natures, fully divine and fully human, without confusing or dividing those realities. The Chalcedonian formula functions here as the normal doctrinal guardrail for orthodox Christological speech. The atlas tags this chiefly as Chalcedonian Two Natures. Christ is confessed as one person in two natures, divine and human, without confusion, change, division, or separation."
+body_path = "briefs/positions/christology-and-two-natures/lutheran.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Unity and distinction are both protected"
+summary = "The point of the formula is to avoid both collapsing the natures and splitting Christ into two persons."

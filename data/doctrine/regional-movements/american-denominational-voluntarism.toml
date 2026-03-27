@@ -1,0 +1,9 @@
+[movement]
+id = "american-denominational-voluntarism"
+region_id = "united-states"
+title = "American Denominational Voluntarism"
+summary = "The U.S. religious landscape tends to amplify voluntary association, parachurch influence, denominational competition, and low-establishment forms of church identity."
+tradition_ids = ["baptist", "anglican"]
+topic_ids = ["authority-revelation", "church-order"]
+source_ids = []
+body_path = "briefs/regional-movements/american-denominational-voluntarism.md"

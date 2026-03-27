@@ -1,0 +1,18 @@
+[position]
+id = "canon-and-deuterocanon-catholic"
+topic_id = "canon-and-deuterocanon"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["deuterocanonical-canon"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Roman Catholic Church is represented here as a tradition that receives the deuterocanonical books as Scripture within the full canonical inheritance of the Church."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that receives the deuterocanonical books as Scripture within the full canonical inheritance of the Church. Those books are not treated as merely historical appendices but as part of the Church’s received Bible. The atlas tags this chiefly as Deuterocanonical Canon. The deuterocanonical books are received as Scripture alongside the protocanonical books and are cited doctrinally and liturgically."
+body_path = "briefs/positions/canon-and-deuterocanon/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Reception and canon are ecclesial"
+summary = "Catholic argument usually treats the canon question as inseparable from the Church’s received authority and transmission."

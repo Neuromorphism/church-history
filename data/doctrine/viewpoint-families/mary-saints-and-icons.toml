@@ -1,0 +1,25 @@
+topic_id = "mary-saints-and-icons"
+
+[[families]]
+id = "marian-dogmatic-veneration"
+label = "Marian Dogmatic Veneration"
+summary = "Mary receives strong dogmatic and devotional emphasis, and saintly intercession and sacred images are integrated into the Church's worshipping life."
+covers_most_responses = true
+
+[[families]]
+id = "saints-icons-liturgical-veneration"
+label = "Saints and Icons in Liturgical Veneration"
+summary = "Mary, the saints, and icons are honored liturgically and devotionally, though with different emphases and formulas than modern Latin Marian dogma."
+covers_most_responses = true
+
+[[families]]
+id = "honor-with-restraint"
+label = "Honor With Restraint"
+summary = "Mary and the saints may be honored historically or liturgically, but invocation, dogmatic expansion, or image devotion is handled with marked caution."
+covers_most_responses = true
+
+[[families]]
+id = "direct-prayer-without-invocation"
+label = "Direct Prayer Without Invocation"
+summary = "Prayer is directed to God alone, and saintly intercession or icon veneration is rejected as the ordinary devotional practice of the church."
+covers_most_responses = true

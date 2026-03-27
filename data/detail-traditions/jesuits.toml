@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "jesuits"
+name = "Society of Jesus"
+short_name = "Jesuits"
+parent_tradition_id = "catholic"
+start_year = 1540
+kind = "order"
+description = "A major Catholic religious order known for education, missions, scholarship, and disciplined spiritual formation."
+origin_story = "The Jesuits were founded in 1540 and became one of the most globally influential Catholic orders through schools, missions, and theological leadership."
+doctrinal_difference = "none"
+doctrinal_difference_note = "Jesuits remain fully Catholic in doctrine; their distinctiveness lies in spirituality, mission, intellectual life, and modes of interpretation within the same magisterial framework."
+aliases = ["society of jesus", "jesuit order", "sj"]
+regions = ["global", "europe", "latin america", "united states"]
+

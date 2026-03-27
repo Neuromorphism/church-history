@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-waldensian"
+topic_id = "authority-revelation"
+tradition_id = "waldensian"
+authority_profile_id = "waldensian"
+status = "confessional"
+family_ids = ["scripture-with-historic-formularies"]
+basis_source_ids = ["waldensian-confession-of-faith"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Waldensian doctrine treats Scripture as the supreme rule while reading it through a Reformed confessional witness."
+medium_summary = "The Waldensian church does not place a magisterium over Scripture. It reads the Bible as the final norm and receives its confession as a subordinate Protestant summary of what Scripture teaches."
+body_path = "briefs/positions/authority-revelation/waldensian.md"
+hot_nuance_ids = ["derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Pre-Reformation memory, Reformed doctrinal form"
+summary = "Waldensian identity remembers older dissenting roots, but its doctrinal articulation is decisively Reformed rather than an independent fourth authority model."

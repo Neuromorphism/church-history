@@ -1,0 +1,19 @@
+topic_id = "trinity-creeds-and-councils"
+
+[[families]]
+id = "western-nicene-filioque"
+label = "Western Nicene With Filioque"
+summary = "The Nicene faith is confessed with the filioque and with strong reception of the Western conciliar and creedal tradition."
+covers_most_responses = true
+
+[[families]]
+id = "eastern-nicene-without-filioque"
+label = "Eastern Nicene Without Filioque"
+summary = "The Nicene faith is confessed without the filioque, preserving the Father's monarchy and resisting unilateral creed alteration."
+covers_most_responses = true
+
+[[families]]
+id = "creeds-subordinate-to-scripture"
+label = "Creeds Subordinate to Scripture"
+summary = "Historic creeds are valued as summaries or guardrails, but they are treated as materially subordinate to the biblical text rather than as binding authorities in themselves."
+covers_most_responses = true

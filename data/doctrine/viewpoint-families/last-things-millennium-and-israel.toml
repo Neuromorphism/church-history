@@ -1,0 +1,25 @@
+topic_id = "last-things-millennium-and-israel"
+
+[[families]]
+id = "amillennial-or-inaugurated"
+label = "Amillennial / Inaugurated"
+summary = "The millennium is interpreted symbolically or as already inaugurated in the reign of Christ rather than as a future earthly golden age."
+covers_most_responses = true
+
+[[families]]
+id = "historic-premillennial"
+label = "Historic Premillennial"
+summary = "Christ returns before a future millennial reign, but without the full dispensational system of a separate Israel-church timetable."
+covers_most_responses = true
+
+[[families]]
+id = "dispensational-premillennial"
+label = "Dispensational Premillennial"
+summary = "Prophecy is read through a strong future tribulation-millennium framework, often with a pronounced distinction between Israel and the Church."
+covers_most_responses = true
+
+[[families]]
+id = "postmillennial-optimism"
+label = "Postmillennial Optimism"
+summary = "The gospel is expected to yield broad historical transformation before Christ's return, even if the details of the millennium are interpreted differently."
+covers_most_responses = true

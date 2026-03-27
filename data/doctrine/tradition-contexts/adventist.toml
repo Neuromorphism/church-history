@@ -1,0 +1,56 @@
+[context]
+id = "adventist-context"
+tradition_id = "adventist"
+origin_label = "Nineteenth-century Sabbatarian Adventist movement from the Millerite crisis"
+origin_region_id = "united-states"
+origin_note = "Adventism emerges from the Millerite movement after 1844, then develops a distinctive synthesis around Sabbath observance, apocalyptic mission, health reform, and global evangelism."
+continuity_label = "Claims continuity through biblical remnant theology and restored obedience rather than historic episcopal succession."
+continuity_strength = 0.5
+institution_type = "Global representative church with strong conference and General Conference structures"
+worship_style = "Evangelical, biblical, reformist, and mission-driven, with simple ordinances and a strong apocalyptic horizon"
+descriptor_tags = ["adventist", "sabbatarian", "apocalyptic", "representative-polity", "health-reform"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.88
+note = "Adventism's institutional beginnings and major administrative centers sit in the United States."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.82
+note = "Latin America is one of Adventism's strongest contemporary demographic centers."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.42
+note = "Europe matters historically and administratively, but not as much as the Americas or Africa."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.18
+note = "Adventist presence exists through mission and diaspora, but at lower scale."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.94
+note = "Africa is one of Adventism's major contemporary centers of growth and identity."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.56
+note = "India has a significant Adventist institutional and missionary presence."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.22
+note = "Adventism exists in Korea, though it is not among the dominant Christian organizing streams there."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.3
+note = "East Asia includes Adventist mission and church networks, though not at the strongest levels."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.72
+note = "Adventism has durable institutional strength in Australia and the Pacific."

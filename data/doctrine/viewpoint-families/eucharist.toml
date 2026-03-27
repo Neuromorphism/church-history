@@ -1,0 +1,43 @@
+topic_id = "eucharist"
+
+[[families]]
+id = "memorialist"
+label = "Memorialist"
+summary = "The Supper primarily commemorates Christ's saving work and does not involve a change in the elements."
+covers_most_responses = true
+
+[[families]]
+id = "ordinance-with-spiritual-encounter"
+label = "Ordinance With Spiritual Encounter"
+summary = "The Supper is described as an ordinance of remembrance, yet is still approached as a real site of spiritual encounter, renewal, or divine action."
+covers_most_responses = false
+
+[[families]]
+id = "spiritual-real-presence"
+label = "Spiritual Real Presence"
+summary = "Christ is truly present to faith in the Supper, but not through a material change of the bread and wine."
+covers_most_responses = true
+
+[[families]]
+id = "corporeal-real-presence"
+label = "Corporeal Real Presence"
+summary = "Christ's body and blood are truly given in the Supper, even if transubstantiation is rejected."
+covers_most_responses = true
+
+[[families]]
+id = "sacramental-mystery-real-presence"
+label = "Sacramental Mystery / Real Presence"
+summary = "The Eucharist is the true body and blood of Christ given sacramentally in the Church's worship, with mystery language often preferred over a fixed scholastic mechanism."
+covers_most_responses = true
+
+[[families]]
+id = "transubstantiation"
+label = "Transubstantiation"
+summary = "Christ is really, truly, and substantially present, with the substance of bread and wine changed into Christ's body and blood."
+covers_most_responses = true
+
+[[families]]
+id = "non-observance-spiritual-communion"
+label = "Non-Observance / Spiritual Communion"
+summary = "True communion with Christ is treated as inward and continual, so outward sacramental observance may be set aside or treated as non-essential."
+covers_most_responses = false

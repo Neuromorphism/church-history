@@ -1,0 +1,25 @@
+topic_id = "church-state-and-establishment"
+
+[[families]]
+id = "integral-or-established-church"
+label = "Integral or Established Church"
+summary = "Church and civil order are seen as naturally interrelated, and some form of legal privilege, establishment, or explicit public Christian order is treated positively."
+covers_most_responses = true
+
+[[families]]
+id = "national-church-symphonia"
+label = "National Church / Symphonia"
+summary = "Church and peoplehood are tightly joined, often through historic national churches, symphonia ideals, or culturally embedded ecclesial identity."
+covers_most_responses = true
+
+[[families]]
+id = "plural-public-engagement"
+label = "Plural Public Engagement"
+summary = "The church should shape public life and law through witness and persuasion while operating inside a plural political order rather than a confessional state."
+covers_most_responses = true
+
+[[families]]
+id = "free-church-separation"
+label = "Free Church Separation"
+summary = "Church and state should remain institutionally separate, with religious liberty and voluntary faith protected from coercive establishment."
+covers_most_responses = true

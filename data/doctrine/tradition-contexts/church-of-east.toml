@@ -1,0 +1,56 @@
+[context]
+id = "church-of-east-context"
+tradition_id = "church-of-east"
+origin_label = "Mesopotamian East Syriac church east of the Roman frontier"
+origin_region_id = "middle-east"
+origin_note = "Church of the East self-understanding anchors continuity in the apostolic church through the East Syriac tradition shaped in Mesopotamia and carried outward across Persia, Central Asia, India, and the diaspora."
+continuity_label = "Claims apostolic and episcopal continuity through the East Syriac liturgical and patriarchal inheritance."
+continuity_strength = 0.94
+institution_type = "Episcopal East Syriac communion ordered through bishops and a catholicos-patriarch"
+worship_style = "Liturgical and sacramental, with strong East Syriac textual and musical continuity"
+descriptor_tags = ["east-syriac", "liturgical", "apostolic-claim", "diasporic", "synodal"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.22
+note = "The modern Assyrian diaspora gives the Church of the East visible U.S. presence."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.06
+note = "Latin American presence is limited."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.18
+note = "Diaspora communities exist in Europe, but the tradition's identity is not centered there."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 1.0
+note = "Mesopotamia and the broader Near East are the historic center of the Church of the East."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.08
+note = "African presence exists mostly through migration rather than historic concentration."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.62
+note = "East Syriac ties to Saint Thomas Christianity make India an important secondary locus."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.04
+note = "There is little Korean weight in the present Church of the East profile."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.14
+note = "Historically the Church of the East reached far into Asia, though the modern institutional footprint is much smaller."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.16
+note = "Diaspora communities give the Church of the East a continuing Oceania presence."

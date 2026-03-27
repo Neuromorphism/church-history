@@ -1,0 +1,56 @@
+[context]
+id = "restoration-context"
+tradition_id = "restoration"
+origin_label = "Stone-Campbell frontier movement seeking restoration of New Testament Christianity"
+origin_region_id = "united-states"
+origin_note = "The Restoration Movement forms in the early American republic through Stone-Campbell pleas for Christian unity, weekly table fellowship, and rejection of binding creeds."
+continuity_label = "Claims continuity by restoring apostolic Christianity rather than by tracing succession through a universal hierarchy."
+continuity_strength = 0.44
+institution_type = "Decentralized movement of congregations, fellowships, and branches with weak central authority"
+worship_style = "Bible-centered and usually simple, with strong emphasis on preaching, baptism, and frequent communion"
+descriptor_tags = ["restorationist", "anti-creedal", "frontier", "congregational", "weekly-communion"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 1.0
+note = "The movement is overwhelmingly shaped by its American frontier and denominational development."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.24
+note = "Restorationist missions exist in Latin America, but the movement's core identity remains North American."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.18
+note = "European influence is indirect through older Protestant currents rather than direct institutional origin."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.08
+note = "Only a minor Restoration Movement presence appears here."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.28
+note = "Missionary and independent Stone-Campbell expressions exist in Africa, but this is not the movement's historical center."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.16
+note = "There is Restorationist missionary presence, though not a major center of gravity."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.1
+note = "Restorationist influence in Korea is relatively limited compared to Presbyterian, Methodist, and Pentecostal streams."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.12
+note = "East Asian Restorationist presence exists, but lightly."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.14
+note = "The movement has some presence in Oceania without being a major organizing current."

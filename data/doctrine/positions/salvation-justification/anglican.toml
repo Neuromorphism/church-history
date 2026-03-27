@@ -1,0 +1,18 @@
+[position]
+id = "salvation-justification-anglican"
+topic_id = "salvation-justification"
+tradition_id = "anglican"
+authority_profile_id = "anglican"
+status = "contested"
+family_ids = ["forensic-justification-by-faith", "sacramental-transformative-justification"]
+basis_source_ids = ["thirty-nine-articles", "chicago-lambeth-quadrilateral"]
+cross_source_ids = ["scripture-romans-3", "scripture-ephesians-2"]
+short_summary = "Anglican Communion is represented here as a tradition that typically speaks of justification by faith while also holding that salvation is lived within the sacramental and formative life of the Church."
+medium_summary = "For Anglican Communion, the atlas uses a synthesis that typically speaks of justification by faith while also holding that salvation is lived within the sacramental and formative life of the Church. The Anglican family is broad enough that strongly Protestant and more Catholic voices continue to coexist inside one theological inheritance. The atlas tags this chiefly as Forensic Justification by Faith and Sacramental / Transformative Justification. Justification is God's declarative act received through faith, distinct from but inseparable from the believer's sanctification. Justification includes real inner renewal and is ordinarily discussed within the Church's sacramental and ecclesial life."
+body_path = "briefs/positions/salvation-justification/anglican.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Formula and churchmanship can pull differently"
+summary = "Anglican sources often sound Protestant in formal articles while later Anglican spirituality can sound more sacramental and participatory."

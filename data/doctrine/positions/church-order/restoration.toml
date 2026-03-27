@@ -1,0 +1,17 @@
+[position]
+id = "church-order-restoration"
+topic_id = "church-order"
+tradition_id = "restoration"
+authority_profile_id = "restoration"
+status = "common-consensus"
+family_ids = ["restoration-elder-led"]
+basis_source_ids = ["restoration-declaration-and-address", "restoration-our-identity"]
+cross_source_ids = []
+short_summary = "Restorationist churches ordinarily locate governance in the local congregation, usually with elders and ministers, while cooperating voluntarily across wider networks."
+medium_summary = "The Stone-Campbell instinct is anti-hierarchical and anti-creedal. Local congregations are the visible center of discipline, ministry, and sacramental practice, even though conventions, fellowships, and branch structures can still matter in practice."
+body_path = "briefs/positions/church-order/restoration.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Branch diversity"
+summary = "Some Restoration bodies have stronger regional and national structures than others, but the anti-hierarchical local-church instinct remains strong across the movement."

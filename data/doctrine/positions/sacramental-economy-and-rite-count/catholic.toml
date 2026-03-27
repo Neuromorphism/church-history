@@ -1,0 +1,18 @@
+[position]
+id = "sacramental-economy-and-rite-count-catholic"
+topic_id = "sacramental-economy-and-rite-count"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["seven-sacraments-fixed"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-james-5", "scripture-john-20"]
+short_summary = "Roman Catholic Church is represented here as a tradition that explicitly names seven sacraments and ties them strongly to the Church’s ordinary economy of grace."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that explicitly names seven sacraments and ties them strongly to the Church’s ordinary economy of grace. The rites are not interchangeable devotional options but settled channels within the Church’s sacramental life. The atlas tags this chiefly as Seven Sacraments Fixed. The Church explicitly names seven sacraments and speaks strongly of grace mediated through them."
+body_path = "briefs/positions/sacramental-economy-and-rite-count/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "The count is doctrinally settled"
+summary = "Catholic teaching normally treats sacramental number and meaning as part of formal doctrinal inheritance rather than loose custom."

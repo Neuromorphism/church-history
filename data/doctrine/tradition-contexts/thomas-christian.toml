@@ -1,0 +1,56 @@
+[context]
+id = "thomas-christian-context"
+tradition_id = "thomas-christian"
+origin_label = "Ancient Indian church tracing itself to Saint Thomas"
+origin_region_id = "india"
+origin_note = "The Saint Thomas Christian tradition names the historic Christian communities of India shaped by East-Syriac and later West-Syriac ties, apostolic self-understanding, and long local continuity."
+continuity_label = "Claims apostolic continuity through Saint Thomas, episcopal order, liturgy, and long local inheritance in India."
+continuity_strength = 0.86
+institution_type = "Historic Indian church stream expressed through several episcopal heirs"
+worship_style = "Liturgical and sacramental, with Indian Christian forms shaped by Syriac inheritance"
+descriptor_tags = ["india", "saint-thomas", "syriac-inheritance", "episcopal", "liturgical", "apostolic-memory"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.28
+note = "Important diaspora communities exist, but the tradition's center is in India."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.08
+note = "Minimal direct presence."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.18
+note = "Diaspora communities exist, but not at the scale of India."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.44
+note = "Historic Syriac ties make the Middle East a major reference point."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.12
+note = "Limited direct presence."
+
+[[geography_weights]]
+region_id = "india"
+weight = 1.0
+note = "India is the tradition's defining homeland and organizing center."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.04
+note = "Very limited direct presence."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.06
+note = "Minor presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.2
+note = "Diaspora communities exist, especially in English-speaking contexts."

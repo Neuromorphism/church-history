@@ -1,0 +1,17 @@
+[position]
+id = "church-order-thomas-christian"
+topic_id = "church-order"
+tradition_id = "thomas-christian"
+authority_profile_id = "thomas-christian"
+status = "common-consensus"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["thomas-christian-malankara-representative"]
+cross_source_ids = []
+short_summary = "Historically, the Saint Thomas Christian stream is episcopal and liturgical rather than congregational, even though later heirs divided over jurisdiction and alignment."
+medium_summary = "The older Saint Thomas Christian tradition is best understood as a bishop-led, liturgical church stream shaped by Syriac inheritance. Modern heirs diverged, but the historic core is not a free-church polity."
+body_path = "briefs/positions/church-order/thomas-christian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Later branch diversity"
+summary = "Modern Saint Thomas heirs include Catholic, Orthodox, and Reformed expressions, so this row summarizes the older common inheritance."

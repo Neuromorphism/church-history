@@ -1,0 +1,18 @@
+[position]
+id = "baptism-pentecostal"
+topic_id = "baptism"
+tradition_id = "pentecostal"
+authority_profile_id = "pentecostal"
+status = "common-consensus"
+family_ids = ["credobaptist-ordinance"]
+basis_source_ids = ["pentecostal-assemblies-of-god-fundamental-truths", "pentecostal-foursquare-beliefs"]
+cross_source_ids = ["scripture-matthew-28", "scripture-acts-2"]
+short_summary = "Pentecostal/Charismatic Churches is represented here as a tradition that normally practices believer baptism but often gives the rite strong revivalist, Spirit-empowered, or deliverance-oriented emphasis."
+medium_summary = "For Pentecostal/Charismatic Churches, the atlas uses a synthesis that normally practices believer baptism but often gives the rite strong revivalist, Spirit-empowered, or deliverance-oriented emphasis. Even where baptism is not described as sacramental regeneration, it is often treated as a moment of decisive public consecration and communal transition. The atlas tags this chiefly as Credobaptist / Ordinance. Baptism follows personal profession of faith and is treated primarily as commanded obedience and public identification with Christ."
+body_path = "briefs/positions/baptism/pentecostal.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Conversion and spiritual breakthrough are closely linked"
+summary = "Charismatic traditions often speak of baptism with experiential intensity even when they reject paedobaptism or sacramental causality."

@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "opus-dei"
+name = "Opus Dei"
+short_name = "Opus Dei"
+parent_tradition_id = "catholic"
+start_year = 1928
+kind = "network"
+description = "A Catholic institution emphasizing holiness in ordinary work, disciplined spiritual practice, and lay sanctification in secular life."
+origin_story = "Opus Dei was founded in 1928 and became one of the most visible modern Catholic institutions focused on sanctifying everyday professional and family life."
+doctrinal_difference = "none"
+doctrinal_difference_note = "Opus Dei does not represent a separate doctrine; its differences are spiritual, pastoral, and interpretive within the same Catholic magisterial framework."
+aliases = ["opus dei prelature", "the work"]
+regions = ["global", "europe", "latin america", "united states"]

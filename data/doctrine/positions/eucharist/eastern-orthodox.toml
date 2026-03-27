@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-eastern-orthodox"
+topic_id = "eucharist"
+tradition_id = "eastern-orthodox"
+authority_profile_id = "eastern-orthodox"
+status = "common-consensus"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["eastern-orthodox-oca-orthodox-faith"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "Eastern Orthodoxy treats the Eucharist as the true body and blood of Christ truly given in the church's liturgy."
+medium_summary = "Eastern Orthodox Christians do not reduce communion to symbol only. They affirm the real body and blood of Christ in the Eucharistic mystery, usually preferring liturgical and sacramental language over scholastic explanation."
+body_path = "briefs/positions/eucharist/eastern-orthodox.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Mystery before metaphysics"
+summary = "Orthodoxy strongly affirms real presence, but often resists making one Latin philosophical explanation compulsory."

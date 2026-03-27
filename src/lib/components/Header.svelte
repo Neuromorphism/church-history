@@ -13,9 +13,9 @@
 
 <header class="header">
 	<div class="header-left">
-		<h1 class="title" onclick={resetZoom} role="button" tabindex="0" onkeydown={(e) => e.key === 'Enter' && resetZoom()}>
+		<button class="title-button" onclick={resetZoom} aria-label="Reset zoom to the full timeline">
 			<span class="cross">✝</span> Church History Timeline
-		</h1>
+		</button>
 		<span class="subtitle">From Christ to Today</span>
 	</div>
 
@@ -34,7 +34,7 @@
 
 	<div class="header-right">
 		<div class="tradition-selector">
-			<label class="selector-label" for="tradition-select">Stream:</label>
+			<label class="selector-label" for="tradition-select">Focus:</label>
 			<select
 				id="tradition-select"
 				class="tradition-select"
@@ -44,7 +44,7 @@
 					$selectedTradition = val || null;
 				}}
 			>
-				<option value="">None</option>
+				<option value="">All traditions</option>
 				{#each $traditions as t}
 					<option value={t.id} style="color: {t.color}">
 						{t.short_name}
@@ -88,14 +88,18 @@
 		flex-shrink: 0;
 	}
 
-	.title {
+	.title-button {
 		font-size: 1.2rem;
 		cursor: pointer;
 		white-space: nowrap;
 		transition: opacity 0.2s;
+		font-family: var(--font-display);
+		font-weight: 600;
+		color: var(--color-accent);
+		line-height: 1.3;
 	}
 
-	.title:hover {
+	.title-button:hover {
 		opacity: 0.8;
 	}
 

@@ -1,0 +1,21 @@
+[position]
+id = "church-order-quaker"
+topic_id = "church-order"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["discerned-meeting"]
+basis_source_ids = ["quaker-faith-and-practice"]
+cross_source_ids = []
+short_summary = "Quaker church order is ordinarily meeting-based, with authority exercised through corporate discernment rather than episcopal hierarchy."
+medium_summary = "Friends structure church life through local meetings, monthly or area meetings, and yearly meetings. Governance is neither episcopal nor purely individualistic: it is communal, disciplined, and discernment-driven, with clerks, elders, and meeting process serving the corporate search for unity."
+body_path = "briefs/positions/church-order/quaker.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Discernment is not simple democracy"
+summary = "Friends process aims at unity under divine guidance, not bare majority preference."
+
+[[internal_nuances]]
+label = "Programmed and unprogrammed variation"
+summary = "Some Friends meetings are pastor-led and programmed, while others are unprogrammed and silence-centered, but both still stress meeting accountability."

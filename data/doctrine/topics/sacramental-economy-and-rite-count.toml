@@ -1,0 +1,11 @@
+[topic]
+id = "sacramental-economy-and-rite-count"
+title = "Sacramental Economy and the Count of Rites"
+cluster = "sacraments"
+priority_band = "wave-3"
+state = "active"
+core_question = "How many sacraments or ordinances should be named, and how tightly should divine grace be described as working through instituted rites?"
+why_it_matters = "Traditions may agree on baptism and Eucharist yet still divide sharply over confirmation, confession, ordination, anointing, marriage, and sacramental ontology itself."
+dominant_viewpoint_family_ids = ["seven-sacraments-fixed", "holy-mysteries-open-count", "two-sacraments-confessional", "two-ordinances-free-church", "minimal-or-non-observance"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/sacramental-economy-and-rite-count.md"

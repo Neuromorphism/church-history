@@ -1,0 +1,56 @@
+[context]
+id = "pentecostal-context"
+tradition_id = "pentecostal"
+origin_label = "Global revivalist and charismatic movement emerging from holiness and Azusa Street currents"
+origin_region_id = "united-states"
+origin_note = "Pentecostalism is commonly narrated through early twentieth-century revival, especially Azusa Street, yet it quickly became a transnational movement shaped by indigenous churches, healing revivals, and missionary expansion."
+continuity_label = "Claims continuity through apostolic power, Spirit baptism, and New Testament church life more than through historic succession."
+continuity_strength = 0.58
+institution_type = "Networked revivalist and denominational ecosystem of churches, fellowships, conventions, and apostolic movements"
+worship_style = "Highly experiential, prayer-saturated, musically expressive, and oriented toward gifts of the Spirit"
+descriptor_tags = ["revivalist", "charismatic", "missionary", "experiential", "global-south"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.86
+note = "The United States matters heavily for origin stories and denominational infrastructure, even though the movement is no longer primarily centered there demographically."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.92
+note = "Latin America is one of the strongest modern centers of Pentecostal growth and public visibility."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.28
+note = "Europe matters less as a Pentecostal center than the Americas, Africa, and parts of Asia."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.2
+note = "Pentecostal witness exists in the Middle East, but it is not a dominant organizing center."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 1.0
+note = "Africa is one of Pentecostalism's strongest demographic, missionary, and theological centers in the present era."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.56
+note = "India has durable Pentecostal and charismatic presence, especially in revivalist and healing-oriented settings."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.7
+note = "Korean Pentecostal and charismatic Christianity is a major modern expression of the movement."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.62
+note = "East Asia includes substantial charismatic and Pentecostal growth beyond Korea alone."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.48
+note = "Pentecostal networks are present and influential in Oceania, though not as globally weighty as Africa or Latin America."

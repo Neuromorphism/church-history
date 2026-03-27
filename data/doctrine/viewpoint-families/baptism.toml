@@ -1,0 +1,31 @@
+topic_id = "baptism"
+
+[[families]]
+id = "credobaptist-ordinance"
+label = "Credobaptist / Ordinance"
+summary = "Baptism follows personal profession of faith and is treated primarily as commanded obedience and public identification with Christ."
+covers_most_responses = true
+
+[[families]]
+id = "paedobaptist-covenantal"
+label = "Paedobaptist / Covenantal"
+summary = "Baptism is administered to believers and their children as a covenantal sign joined to the Church's visible order."
+covers_most_responses = true
+
+[[families]]
+id = "baptismal-regeneration"
+label = "Baptismal Regeneration"
+summary = "God truly gives or seals regenerating grace in baptism, even though traditions differ on how to describe that grace and its later fruit."
+covers_most_responses = true
+
+[[families]]
+id = "sacramental-mystery-initiation"
+label = "Sacramental Mystery / Initiation"
+summary = "Baptism initiates the believer into the Church's sacramental life as holy mystery rather than as a merely symbolic ordinance."
+covers_most_responses = true
+
+[[families]]
+id = "inward-baptism-spiritual"
+label = "Inward Baptism / Spiritual"
+summary = "The deepest reality of baptism is treated as inward spiritual incorporation, so the outward rite may be minimized or set aside."
+covers_most_responses = false

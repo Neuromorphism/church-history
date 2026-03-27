@@ -1,0 +1,18 @@
+[position]
+id = "ministry-ordination-and-women-in-office-ethiopian"
+topic_id = "ministry-ordination-and-women-in-office"
+tradition_id = "ethiopian"
+authority_profile_id = "ethiopian"
+status = "official"
+family_ids = ["male-priesthood-and-episcopacy"]
+basis_source_ids = ["ethiopian-tewahedo-mahibere-kidusan"]
+cross_source_ids = ["scripture-ephesians-4", "scripture-1-timothy-2"]
+short_summary = "Ethiopian Orthodox Tewahedo Church is represented here as a tradition that reserves sacramental or episcopal office to men and ties ministry strongly to received ecclesial order."
+medium_summary = "For Ethiopian Orthodox Tewahedo Church, the atlas uses a synthesis that reserves sacramental or episcopal office to men and ties ministry strongly to received ecclesial order. The debate is not framed merely as local policy but as part of how apostolic ministry and priestly representation are understood. The atlas tags this chiefly as Male Priesthood and Episcopacy. Ordained sacramental and episcopal office is reserved to men, often on theological grounds tied to apostolic succession and priestly representation."
+body_path = "briefs/positions/ministry-ordination-and-women-in-office/ethiopian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Office is theological, not merely functional"
+summary = "These traditions usually ground limits on ordination in sacramental or apostolic logic rather than in expedience alone."

@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-oriental-orthodox"
+topic_id = "authority-revelation"
+tradition_id = "oriental-orthodox"
+authority_profile_id = "oriental-orthodox"
+status = "common-consensus"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["coptic-orthodox-metropolis", "syriac-orthodox-patriarchate"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Oriental Orthodoxy receives Scripture within the living Holy Tradition of the church as preserved in liturgy, fathers, and synodal continuity."
+medium_summary = "Oriental Orthodox churches do not separate Scripture from Holy Tradition. They read the Bible through the worshipping, episcopal, and patristic life of the church rather than by private interpretation detached from that inheritance."
+body_path = "briefs/positions/authority-revelation/oriental-orthodox.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Tradition as lived memory"
+summary = "Holy Tradition means more than old documents. It includes liturgy, fathers, bishops, and the received life of the church."

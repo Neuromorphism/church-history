@@ -1,0 +1,29 @@
+[profile]
+id = "adventist"
+tradition_id = "adventist"
+name = "Adventist Authority Profile"
+summary = "Adventist doctrine is formally grounded in Scripture, with the Fundamental Beliefs summarizing the church's reading and later guidance treated as subordinate to the biblical canon."
+primary_norm = "Scripture as the supreme doctrinal rule, with the Fundamental Beliefs serving as a church summary rather than a second source of revelation."
+cross_over_policy = "Biblical citations govern the summary; Adventist confessional and prophetic language may clarify interpretation, but it does not stand above Scripture."
+official_status_ladder = ["biblical-doctrine", "fundamental-belief", "general-conference-teaching", "contested"]
+primary_source_order = ["scripture", "statement-of-faith", "official-teaching", "historical"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Adventist doctrine officially begins with the Bible as the infallible revelation of God's will."
+
+[[source_preferences]]
+type = "statement-of-faith"
+weight = "secondary"
+notes = "The Fundamental Beliefs summarize the church's current reading of Scripture."
+
+[[source_preferences]]
+type = "official-teaching"
+weight = "secondary"
+notes = "Official explanatory teaching clarifies sacramental and ecclesial practice."
+
+[[source_preferences]]
+type = "historical"
+weight = "informative"
+notes = "Movement history and prophetic self-understanding can illuminate Adventist language, but the Bible remains supreme."

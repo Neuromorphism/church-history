@@ -1,0 +1,21 @@
+[position]
+id = "authority-revelation-pentecostal"
+topic_id = "authority-revelation"
+tradition_id = "pentecostal"
+authority_profile_id = "pentecostal"
+status = "confessional"
+family_ids = ["sola-scriptura"]
+basis_source_ids = ["pentecostal-assemblies-of-god-fundamental-truths", "pentecostal-foursquare-beliefs", "scripture-2-timothy-3"]
+cross_source_ids = ["james-white-sola-scriptura-video"]
+short_summary = "Pentecostals treat Scripture as the final doctrinal authority while expecting the Holy Spirit to illuminate and empower obedient reading."
+medium_summary = "Classical Pentecostal doctrine is strongly biblicist: the Bible is inspired, authoritative, and norming for faith and practice. Pentecostals also stress that the Spirit who inspired Scripture remains active in the church, not to replace the Word, but to make it living, experiential, and missionally effective."
+body_path = "briefs/positions/authority-revelation/pentecostal.md"
+hot_nuance_ids = ["sola-scriptura-final-rule"]
+
+[[internal_nuances]]
+label = "Prophecy does not outrank Scripture"
+summary = "Pentecostal churches often say prophecy, tongues, words of knowledge, and guidance must be tested by Scripture rather than treated as a rival authority."
+
+[[internal_nuances]]
+label = "Experience is interpretive, not canonical"
+summary = "Pentecostals are comfortable with testimony and encounter language, but serious Pentecostal doctrine still insists that experience must be normed by the biblical text."

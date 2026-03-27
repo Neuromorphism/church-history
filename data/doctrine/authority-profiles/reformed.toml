@@ -1,0 +1,24 @@
+[profile]
+id = "reformed"
+tradition_id = "reformed"
+name = "Reformed Authority Profile"
+summary = "Reformed doctrine is governed by Scripture and expressed through historic confessions and catechisms received as faithful summaries of biblical teaching."
+primary_norm = "Holy Scripture as the supreme rule, read through the classic confessional and catechetical inheritance of the Reformed churches."
+cross_over_policy = "Biblical reasoning remains primary, but summaries should sound like confessional Reformed theology rather than generic evangelicalism."
+official_status_ladder = ["scriptural-rule", "historic-confession", "catechetical-standard", "church-order"]
+primary_source_order = ["scripture", "historic-confession", "catechism", "church-order"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Reformed churches argue from the primacy and sufficiency of Scripture."
+
+[[source_preferences]]
+type = "confession"
+weight = "primary"
+notes = "Historic confessions publicly summarize what Reformed churches believe Scripture teaches."
+
+[[source_preferences]]
+type = "catechism"
+weight = "secondary"
+notes = "Catechisms show how doctrine is taught devotionally and pastorally."

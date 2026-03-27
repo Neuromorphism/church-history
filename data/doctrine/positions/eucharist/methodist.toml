@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-methodist"
+topic_id = "eucharist"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["spiritual-real-presence"]
+basis_source_ids = ["methodist-holy-mystery", "methodist-articles-of-religion"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "Methodists reject a bare memorial reading and teach that Christ truly meets believers in Holy Communion as a means of grace."
+medium_summary = "Methodist teaching does not define a material change in the elements, but it also refuses to treat the Supper as empty remembrance. Christ is really given to faith by the Spirit, and the table functions as grace, thanksgiving, communion, and mission."
+body_path = "briefs/positions/eucharist/methodist.md"
+hot_nuance_ids = ["spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Open table practice"
+summary = "Many Methodist bodies practice an open invitation to the table, linking communion closely to prevenient grace and evangelistic hospitality."

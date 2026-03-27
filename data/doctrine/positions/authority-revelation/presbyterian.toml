@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-presbyterian"
+topic_id = "authority-revelation"
+tradition_id = "presbyterian"
+authority_profile_id = "presbyterian"
+status = "confessional"
+family_ids = ["sola-scriptura", "scripture-with-historic-formularies"]
+basis_source_ids = ["presbyterian-westminster-confession"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Presbyterianism teaches the supreme authority of Scripture while publicly binding itself to Westminster confessional standards."
+medium_summary = "Presbyterians explicitly subordinate every confession and court to Scripture, yet they also expect doctrine to be taught through a recognized confessional standard. In practice, Scripture rules and Westminster gives the church its common theological grammar."
+body_path = "briefs/positions/authority-revelation/presbyterian.md"
+hot_nuance_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Subscription debates"
+summary = "Presbyterian communions differ over how tightly ministers must subscribe to every confessional formulation, but not over Scripture's final authority."

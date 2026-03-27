@@ -1,0 +1,56 @@
+[context]
+id = "waldensian-context"
+tradition_id = "waldensian"
+origin_label = "Alpine dissenting movement later joined to the Reformed Protestant settlement"
+origin_region_id = "europe"
+origin_note = "The Waldensian story begins before the Reformation but its modern doctrinal life is unmistakably Reformed and, in Italy, joined to Methodists in a common church structure."
+continuity_label = "Pre-Reformation protest movement later integrated into confessional Protestantism."
+continuity_strength = 0.82
+institution_type = "Synodal Protestant communion with a strong communal and minority-church identity"
+worship_style = "Word-centered Reformed worship with liturgical simplicity"
+descriptor_tags = ["reformed", "synodal", "minority-church", "italian", "pre-reformation-roots"]
+
+[[geography_weights]]
+region_id = "europe"
+weight = 1.0
+note = "The Waldensian church is rooted in the Alpine valleys and Italian Protestant life."
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.18
+note = "There is diaspora memory, but the tradition is not centered in the United States."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.08
+note = "Only limited institutional or demographic presence."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.04
+note = "No major Waldensian center."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.06
+note = "The tradition is not structurally centered in Africa."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.03
+note = "Minimal direct presence."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.02
+note = "No major Waldensian concentration."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.03
+note = "Minimal direct presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.04
+note = "Minor presence only."

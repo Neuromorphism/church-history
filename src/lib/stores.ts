@@ -1,16 +1,59 @@
 import { writable, derived } from 'svelte/store';
-import type { ChurchEvent, Era, Category, Perspective, Split, Tradition } from './types';
+import type {
+	ChurchEvent,
+	DetailTradition,
+	DetailTraditionKind,
+	Era,
+	Category,
+	Perspective,
+	Split,
+	Tradition,
+	DeveloperVisualizationType,
+	DeveloperVisualizationStyle,
+	DeveloperClusterVisualizationStyle,
+	DeveloperMatrixVisualizationStyle,
+	DeveloperTopologyVisualizationStyle,
+	DeveloperLabelDensity,
+	DeveloperSplitEmphasis,
+	DeveloperBeliefVisualizationStyle,
+	GeographyLensId
+} from './types';
+import type { DoctrineReference } from './doctrine-types';
 
 export const events = writable<ChurchEvent[]>([]);
 export const splits = writable<Split[]>([]);
 export const traditions = writable<Tradition[]>([]);
+export const detailTraditions = writable<DetailTradition[]>([]);
+export const doctrineReference = writable<DoctrineReference | null>(null);
+export const doctrineLoadError = writable('');
 export const selectedEvent = writable<ChurchEvent | null>(null);
+export const selectedSplit = writable<Split | null>(null);
+export const selectedDetailTradition = writable<DetailTradition | null>(null);
+export const comparisonTraditionA = writable<string | null>(null);
+export const comparisonTraditionB = writable<string | null>(null);
+export const developerOptionsEnabled = writable(true);
+export const developerVisualizationType = writable<DeveloperVisualizationType>('timeline');
+export const developerVisualizationStyle = writable<DeveloperVisualizationStyle>('lineage-lines');
+export const developerClusterVisualizationStyle =
+	writable<DeveloperClusterVisualizationStyle>('lineage-clusters');
+export const developerMatrixVisualizationStyle =
+	writable<DeveloperMatrixVisualizationStyle>('split-matrix');
+export const developerTopologyVisualizationStyle =
+	writable<DeveloperTopologyVisualizationStyle>('split-web');
+export const developerBeliefVisualizationStyle =
+	writable<DeveloperBeliefVisualizationStyle>('doctrine-matrix');
+export const developerLabelDensity = writable<DeveloperLabelDensity>('balanced');
+export const developerSplitEmphasis = writable<DeveloperSplitEmphasis>('structural');
+export const selectedGeographyLens = writable<GeographyLensId>('united-states');
 export const selectedEra = writable<Era | null>(null);
 export const selectedCategories = writable<Set<Category>>(new Set());
 export const perspective = writable<Perspective>('neutral');
 export const searchQuery = writable('');
 export const minImportance = writable(1);
+export const showDetailTraditions = writable(true);
+export const selectedDetailTraditionKinds = writable<Set<DetailTraditionKind>>(new Set());
 export const selectedTradition = writable<string | null>(null); // tradition ID
+export const traditionSearchQuery = writable('');
 
 // Zoom state: year range visible on screen
 export const viewStart = writable(0);

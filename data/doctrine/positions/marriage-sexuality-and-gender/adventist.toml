@@ -1,0 +1,18 @@
+[position]
+id = "marriage-sexuality-and-gender-adventist"
+topic_id = "marriage-sexuality-and-gender"
+tradition_id = "adventist"
+authority_profile_id = "adventist"
+status = "official"
+family_ids = ["holiness-separationist"]
+basis_source_ids = ["adventist-fundamental-beliefs", "adventist-lords-supper"]
+cross_source_ids = ["scripture-genesis-2", "scripture-matthew-19"]
+short_summary = "Adventist Churches is represented here as a tradition that ties sexual ethics closely to sanctification, discipline, and visible moral separation from surrounding culture."
+medium_summary = "For Adventist Churches, the atlas uses a synthesis that ties sexual ethics closely to sanctification, discipline, and visible moral separation from surrounding culture. The issue is usually framed not only in terms of rules, but as part of a broader call to holiness, repentance, and ecclesial accountability. The atlas tags this chiefly as Holiness / Separationist. Sexual ethics are tied strongly to sanctification, discipline, and visible moral separation from surrounding culture."
+body_path = "briefs/positions/marriage-sexuality-and-gender/adventist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Discipline and holiness are tightly linked"
+summary = "Holiness, revivalist, and conservative charismatic traditions often handle sexuality as a front-line discipleship and church-order issue."

@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "church-of-england"
+name = "Church of England"
+short_name = "Church of England"
+parent_tradition_id = "anglican"
+start_year = 1534
+kind = "province"
+description = "The historic mother church of Anglicanism, combining establishment history, episcopal polity, and common-prayer liturgical identity."
+origin_story = "The Church of England emerged from the English Reformation and remains the historic center from which the wider Anglican Communion developed."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "It is not a different doctrinal family from Anglicanism so much as its historical originating province with its own establishment context and internal breadth."
+aliases = ["coe", "anglican church of england", "church of england anglican"]
+regions = ["england", "europe"]
+

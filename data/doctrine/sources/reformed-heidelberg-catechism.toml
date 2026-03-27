@@ -1,0 +1,9 @@
+[source]
+id = "reformed-heidelberg-catechism"
+title = "The Heidelberg Catechism"
+tradition_id = "reformed"
+type = "catechism"
+authority_level = "historic-catechism"
+url = "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism"
+citation_hint = "Heidelberg Catechism"
+notes = "Warmly devotional and doctrinally central catechism in the continental Reformed tradition."

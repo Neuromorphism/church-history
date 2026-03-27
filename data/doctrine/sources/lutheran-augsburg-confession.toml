@@ -1,0 +1,9 @@
+[source]
+id = "lutheran-augsburg-confession"
+title = "The Augsburg Confession"
+tradition_id = "lutheran"
+type = "confession"
+authority_level = "historic-confession"
+url = "https://bookofconcord.cph.org/en/augsburg-confession/"
+citation_hint = "Augsburg Confession"
+notes = "Chief Lutheran confession contained in the Book of Concord."

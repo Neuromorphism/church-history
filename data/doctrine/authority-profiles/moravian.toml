@@ -1,0 +1,24 @@
+[profile]
+id = "moravian"
+tradition_id = "moravian"
+name = "Moravian Authority Profile"
+summary = "Moravian doctrine is centered on Scripture and Christ, articulated through the Ground of the Unity and the lived worship of the worldwide Unitas Fratrum."
+primary_norm = "Scripture received in a Christ-centered, ecclesial way through the Ground of the Unity and the Moravian Church's common worship and order."
+cross_over_policy = "Biblical citations matter, but summaries should reflect Moravian restraint, irenicism, and the church's own official doctrinal statement."
+official_status_ladder = ["scriptural-witness", "unity-ground", "church-order", "provincial-teaching"]
+primary_source_order = ["scripture", "unity-synod-statement", "church-order", "official-explanatory"]
+
+[[source_preferences]]
+type = "unity-synod-statement"
+weight = "primary"
+notes = "The Ground of the Unity is the clearest doctrinal statement for the worldwide Moravian Church."
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Moravian doctrine consistently presents itself as Christ-centered biblical faith rather than an independent revelation stream."
+
+[[source_preferences]]
+type = "church-order"
+weight = "secondary"
+notes = "Useful for explaining how bishops, ministry, and synods function without turning Moravianism into a rigid hierarchy."

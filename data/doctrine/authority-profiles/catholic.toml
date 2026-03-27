@@ -1,0 +1,29 @@
+[profile]
+id = "catholic"
+tradition_id = "catholic"
+name = "Catholic Authority Profile"
+summary = "Catholic doctrine is presented through Scripture and Sacred Tradition as authentically interpreted by the magisterium."
+primary_norm = "Scripture and Tradition, with authoritative interpretation through the Church's magisterium."
+cross_over_policy = "Biblical citations are useful and expected, but the tradition's own magisterial interpretation controls the summary."
+official_status_ladder = ["dogma", "definitive-doctrine", "authoritative-teaching", "common-theological-opinion"]
+primary_source_order = ["scripture", "ecumenical-council", "papal-definition", "magisterial-catechism", "encyclical"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Usually cited through the Church's received canonical and doctrinal interpretation."
+
+[[source_preferences]]
+type = "ecumenical-council"
+weight = "primary"
+notes = "Especially where doctrine has been formally defined."
+
+[[source_preferences]]
+type = "catechism"
+weight = "secondary"
+notes = "Useful as a magisterial synthesis of settled teaching."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for clarifying public discourse, but never a controlling source."

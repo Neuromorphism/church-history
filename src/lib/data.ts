@@ -1,9 +1,10 @@
-import type { ChurchEvent, Split, Tradition } from './types';
+import type { ChurchEvent, DetailTradition, Split, Tradition } from './types';
 
 export interface ChurchData {
 	events: ChurchEvent[];
 	splits: Split[];
 	traditions: Tradition[];
+	detailTraditions: DetailTradition[];
 }
 
 export async function loadChurchData(): Promise<ChurchData> {
@@ -12,7 +13,8 @@ export async function loadChurchData(): Promise<ChurchData> {
 	return {
 		events: (data.events ?? []) as ChurchEvent[],
 		splits: (data.splits ?? []) as Split[],
-		traditions: (data.traditions ?? []) as Tradition[]
+		traditions: (data.traditions ?? []) as Tradition[],
+		detailTraditions: (data.detail_traditions ?? []) as DetailTradition[]
 	};
 }
 

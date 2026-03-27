@@ -1,0 +1,24 @@
+[profile]
+id = "congregationalist"
+tradition_id = "congregationalist"
+name = "Congregationalist Authority Profile"
+summary = "Congregationalist doctrine is usually grounded in Scripture, historically shaped by the Savoy tradition, and institutionally expressed through local-church autonomy."
+primary_norm = "Holy Scripture as the governing rule, with confessional and fellowship statements serving as subordinate testimony rather than binding magisterium."
+cross_over_policy = "Biblical citations should lead, while summaries should also register the classic Congregational instinct for local liberty under Christ."
+official_status_ladder = ["scriptural-rule", "historic-confession", "fellowship-standard", "common-evangelical-consensus"]
+primary_source_order = ["scripture", "historic-confession", "conference-statement", "church-order"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Congregational traditions stress the authority of Scripture over all ecclesial bodies."
+
+[[source_preferences]]
+type = "confession"
+weight = "secondary"
+notes = "Historic confessions such as Savoy state the classic tradition, though many modern congregational bodies allow breadth on secondary matters."
+
+[[source_preferences]]
+type = "statement"
+weight = "secondary"
+notes = "Modern conference statements show how contemporary congregational fellowships voice their core doctrinal commitments."

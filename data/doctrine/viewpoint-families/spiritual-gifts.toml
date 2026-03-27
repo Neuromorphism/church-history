@@ -1,0 +1,25 @@
+topic_id = "spiritual-gifts"
+
+[[families]]
+id = "cessationist"
+label = "Cessationist"
+summary = "The extraordinary revelatory gifts are no longer expected in the same church-ordering way they functioned in the apostolic era."
+covers_most_responses = true
+
+[[families]]
+id = "cautious-continuationist"
+label = "Cautious Continuationist"
+summary = "Spiritual gifts continue, but claims to prophecy, tongues, healing, and revelation should be carefully tested and often kept subordinate in public worship."
+covers_most_responses = true
+
+[[families]]
+id = "continuationist-charismatic"
+label = "Continuationist / Charismatic"
+summary = "The church should still expect gifts such as prophecy, tongues, healing, and words of knowledge as part of normal Christian life and ministry."
+covers_most_responses = true
+
+[[families]]
+id = "restorationist-prophetic"
+label = "Restorationist / Prophetic"
+summary = "Spiritual gifts are tied to the recovery of apostolic power, end-time witness, church renewal, or mission breakthrough in a more programmatic way."
+covers_most_responses = false

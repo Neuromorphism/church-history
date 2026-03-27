@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-thomas-christian"
+topic_id = "eucharist"
+tradition_id = "thomas-christian"
+authority_profile_id = "thomas-christian"
+status = "common-consensus"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["thomas-christian-malankara-representative"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "Historically, the Saint Thomas Christian stream has treated the Eucharist as true sacramental participation in Christ rather than as bare memorial."
+medium_summary = "The older Saint Thomas Christian inheritance is liturgical and sacramental. Later heirs explain communion with different emphases, but the historic core was not memorialist in the modern free-church sense."
+body_path = "briefs/positions/eucharist/thomas-christian.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Later branch variation"
+summary = "The umbrella tradition includes heirs that speak differently today, so this row summarizes the older common liturgical inheritance."

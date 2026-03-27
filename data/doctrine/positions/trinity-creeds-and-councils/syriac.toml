@@ -1,0 +1,18 @@
+[position]
+id = "trinity-creeds-and-councils-syriac"
+topic_id = "trinity-creeds-and-councils"
+tradition_id = "syriac"
+authority_profile_id = "syriac"
+status = "official"
+family_ids = ["eastern-nicene-without-filioque"]
+basis_source_ids = ["syriac-orthodox-patriarchate"]
+cross_source_ids = ["scripture-matthew-28", "scripture-john-15"]
+short_summary = "Syriac Orthodox Church is represented here as a tradition that confesses the Nicene faith without the filioque and receives the ecumenical conciliar inheritance through an Eastern grammar of trinitarian theology."
+medium_summary = "For Syriac Orthodox Church, the atlas uses a synthesis that confesses the Nicene faith without the filioque and receives the ecumenical conciliar inheritance through an Eastern grammar of trinitarian theology. The Father’s monarchy and resistance to unilateral creed alteration remain important themes in how the doctrine is voiced. The atlas tags this chiefly as Eastern Nicene Without Filioque. The Nicene faith is confessed without the filioque, preserving the Father's monarchy and resisting unilateral creed alteration."
+body_path = "briefs/positions/trinity-creeds-and-councils/syriac.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Conciliar reception includes guarding the creed’s wording"
+summary = "Eastern traditions often treat fidelity to the inherited creed text as itself part of doctrinal obedience."

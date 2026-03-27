@@ -1,0 +1,21 @@
+[position]
+id = "eucharist-baptist"
+topic_id = "eucharist"
+tradition_id = "baptist"
+authority_profile_id = "baptist"
+status = "confessional"
+family_ids = ["memorialist"]
+basis_source_ids = ["baptist-faith-message-2000", "scripture-1-corinthians-11", "scripture-john-6"]
+cross_source_ids = ["baptistboard-lords-supper", "james-white-lords-supper-video"]
+short_summary = "Baptists usually describe the Lord's Supper as a symbolic ordinance that memorializes Christ's death and looks ahead to his return."
+medium_summary = "The Baptist mainstream does not treat communion as a sacrifice or as Christ's body and blood in a material sense. It is an ordinance of the local church: a real act of obedience, remembrance, fellowship, and proclamation, but still a sign rather than a change in the elements."
+body_path = "briefs/positions/eucharist/baptist.md"
+hot_nuance_ids = ["symbol-vs-ordinance", "spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Symbol is not 'mere nothing'"
+summary = "Baptists often resist the phrase 'just a symbol' because it can sound dismissive, even when they still reject real presence language."
+
+[[internal_nuances]]
+label = "Local-church ordinance"
+summary = "The Supper belongs to the gathered church, not private devotion, and that local-church frame is a big part of the Baptist instinct."

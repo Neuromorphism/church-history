@@ -1,0 +1,17 @@
+[position]
+id = "church-order-lutheran"
+topic_id = "church-order"
+tradition_id = "lutheran"
+authority_profile_id = "lutheran"
+status = "confessional"
+family_ids = ["episcopal-communion"]
+basis_source_ids = ["lutheran-augsburg-confession"]
+cross_source_ids = []
+short_summary = "Lutheran churches retain ordained ministry and often liturgical order, but they do not make one universal episcopal structure essential to the being of the church."
+medium_summary = "Lutheran church order is organized around the ministry of Word and Sacrament. Some Lutheran bodies retain bishops and historic episcopacy, while others use synods or territorial structures without claiming that one polity form is necessary for the Gospel to be truly preached and the sacraments rightly administered."
+body_path = "briefs/positions/church-order/lutheran.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Episcopacy varies across Lutheran bodies"
+summary = "Scandinavian and some ecumenical Lutheran churches stress historic episcopacy more strongly than many confessional synodical bodies."

@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-oriental-orthodox"
+topic_id = "eucharist"
+tradition_id = "oriental-orthodox"
+authority_profile_id = "oriental-orthodox"
+status = "common-consensus"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["coptic-orthodox-metropolis", "syriac-orthodox-patriarchate"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "Oriental Orthodoxy treats the Eucharist as the true body and blood of Christ given sacramentally in the church's liturgy."
+medium_summary = "Oriental Orthodox churches do not reduce communion to bare memorial. They speak of a true sacramental presence and mystery, usually without making scholastic transubstantiation language central."
+body_path = "briefs/positions/eucharist/oriental-orthodox.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Mystery over scholastic explanation"
+summary = "The churches strongly affirm the reality of Christ's body and blood, but often prefer liturgical and mystical language over Latin metaphysical formulas."

@@ -1,0 +1,34 @@
+[profile]
+id = "syriac"
+tradition_id = "syriac"
+name = "Syriac Orthodox Authority Profile"
+summary = "Syriac Orthodox doctrine is received from Scripture within Holy Tradition, especially through the liturgy, fathers, and patriarchal-synodal life of the church."
+primary_norm = "Scripture within Holy Tradition as guarded through worship, fathers, bishops, and synodal continuity."
+cross_over_policy = "Biblical citations remain important, but doctrinal summaries follow the Syriac Orthodox church's liturgical and episcopal reading."
+official_status_ladder = ["holy-synod", "patriarchal-teaching", "received-liturgy", "patristic-consensus"]
+primary_source_order = ["scripture", "liturgy", "holy-synod", "patriarchal-teaching", "father"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Read inside the worshipping and episcopal life of the church."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "The Syriac liturgical tradition is a major doctrinal witness."
+
+[[source_preferences]]
+type = "patriarchal-teaching"
+weight = "secondary"
+notes = "Patriarchal and synodal sources stabilize public teaching."
+
+[[source_preferences]]
+type = "father"
+weight = "secondary"
+notes = "Syriac and wider patristic voices carry strong interpretive force."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for modern explanation but not decisive."

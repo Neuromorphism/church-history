@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "umc"
+name = "United Methodist Church"
+short_name = "UMC"
+parent_tradition_id = "methodist"
+start_year = 1968
+kind = "denomination"
+description = "The largest Methodist body in the United States, combining connectional polity, Wesleyan heritage, and a broad institutional footprint."
+origin_story = "The UMC formed in 1968 from a major Methodist merger and became the main institutional center of American Methodism."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions within Methodism are mostly institutional and interpretive rather than a rejection of Wesleyan doctrine or Methodist connectionalism."
+aliases = ["united methodist", "united methodist church", "umc methodist"]
+regions = ["united states", "global"]
+

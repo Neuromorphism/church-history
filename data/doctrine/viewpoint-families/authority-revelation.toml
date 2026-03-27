@@ -1,0 +1,43 @@
+topic_id = "authority-revelation"
+
+[[families]]
+id = "sola-scriptura"
+label = "Sola Scriptura"
+summary = "Scripture is the final and sufficient doctrinal norm, while confessions and teachers remain subordinate."
+covers_most_responses = true
+
+[[families]]
+id = "scripture-with-historic-formularies"
+label = "Scripture With Historic Formularies"
+summary = "Scripture remains primary, but creeds, liturgy, and historic formularies materially shape faithful interpretation."
+covers_most_responses = true
+
+[[families]]
+id = "scripture-holy-tradition-conciliar"
+label = "Scripture Within Holy Tradition"
+summary = "Scripture is received inside the Church's living Holy Tradition, especially through liturgy, Fathers, councils, and conciliar continuity."
+covers_most_responses = true
+
+[[families]]
+id = "scripture-tradition-magisterium"
+label = "Scripture, Tradition, and Magisterium"
+summary = "Revelation is handed on through Scripture and Tradition, with authoritative interpretation entrusted to the Church."
+covers_most_responses = true
+
+[[families]]
+id = "scripture-spirit-discernment"
+label = "Scripture and Spirit-Led Discernment"
+summary = "Scripture remains binding, but authority is voiced through present spiritual guidance tested in worshipping community rather than through a fixed confessional ladder."
+covers_most_responses = false
+
+[[families]]
+id = "scripture-remnant-prophetic"
+label = "Scripture With Remnant-Prophetic Reading"
+summary = "Scripture is the supreme norm, read through a confessional community that treats prophetic witness and remnant self-understanding as subordinate but weighty."
+covers_most_responses = false
+
+[[families]]
+id = "scripture-primitivist-restoration"
+label = "Scripture and Primitivist Restoration"
+summary = "Scripture is treated as the rule for restoring apostolic Christianity, with inherited creeds and traditions useful only insofar as they recover the New Testament pattern."
+covers_most_responses = false

@@ -1,0 +1,18 @@
+[position]
+id = "sacramental-economy-and-rite-count-quaker"
+topic_id = "sacramental-economy-and-rite-count"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["minimal-or-non-observance"]
+basis_source_ids = ["quaker-faith-and-practice"]
+cross_source_ids = ["scripture-james-5", "scripture-john-20"]
+short_summary = "Religious Society of Friends is represented here as a tradition that minimizes or sets aside outward sacramental observance in favor of inward spiritual reality."
+medium_summary = "For Religious Society of Friends, the atlas uses a synthesis that minimizes or sets aside outward sacramental observance in favor of inward spiritual reality. The question is not simply how many rites exist, but whether the church must depend on outward rites as central vehicles of grace at all. The atlas tags this chiefly as Minimal or Non-Observance. Outward sacramental practice is radically simplified or even set aside in favor of inward spiritual reality."
+body_path = "briefs/positions/sacramental-economy-and-rite-count/quaker.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Interior reality takes precedence"
+summary = "Friends traditions often treat sacramental truth as real while declining to center it in repeated outward observance."

@@ -1,0 +1,11 @@
+[topic]
+id = "marriage-sexuality-and-gender"
+title = "Marriage, Sexuality, and Gender"
+cluster = "ethics"
+priority_band = "wave-3"
+state = "active"
+core_question = "How should marriage, celibacy, sexual holiness, gender roles, and the moral evaluation of same-sex relationships be taught and disciplined?"
+why_it_matters = "In modern public discourse this topic generates intense volume, institutional fracture, and internal debate even where traditions share most of the older moral grammar."
+dominant_viewpoint_family_ids = ["historic-marriage-and-chastity", "traditional-with-pastoral-accompaniment", "affirming-covenantal-revision", "holiness-separationist"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/marriage-sexuality-and-gender.md"

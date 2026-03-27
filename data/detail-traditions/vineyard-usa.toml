@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "vineyard-usa"
+name = "Vineyard USA"
+short_name = "Vineyard"
+parent_tradition_id = "pentecostal"
+start_year = 1974
+kind = "network"
+description = "An evangelical-charismatic movement known for intimate worship, healing prayer, kingdom theology, and a 'naturally supernatural' ministry style."
+origin_story = "The Vineyard grew out of churches planted in the mid-1970s, later shaped by John Wimber and the wider association of Vineyard churches in the early 1980s."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Vineyard is not classical Pentecostal in every respect; its distinctiveness lies in charismatic practice, worship culture, and kingdom ministry emphasis more than in a unique dogmatic system."
+aliases = ["vineyard churches", "vineyard movement", "john wimber"]
+regions = ["united states", "global", "west coast"]
+

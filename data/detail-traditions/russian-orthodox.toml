@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "russian-orthodox"
+name = "Russian Orthodox Church"
+short_name = "Russian Orthodox"
+parent_tradition_id = "eastern-orthodox"
+start_year = 988
+kind = "jurisdiction"
+description = "The Slavic Orthodox tradition shaped by the baptism of Kievan Rus', later Muscovite and Russian imperial church life, and modern diaspora churches."
+origin_story = "Russian Orthodoxy emerged as Christianity spread north from Byzantium into the lands of Rus', later developing its own patriarchate and wide missionary reach."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "The main differences from Greek or Antiochian Orthodoxy are usually jurisdictional, linguistic, devotional, and political rather than dogmatic."
+aliases = ["russian orthodox", "moscow patriarchate", "roc"]
+regions = ["russia", "ukraine", "slavic world", "diaspora"]

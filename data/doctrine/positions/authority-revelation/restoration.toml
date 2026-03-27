@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-restoration"
+topic_id = "authority-revelation"
+tradition_id = "restoration"
+authority_profile_id = "restoration"
+status = "common-consensus"
+family_ids = ["sola-scriptura", "scripture-primitivist-restoration"]
+basis_source_ids = ["restoration-declaration-and-address", "restoration-our-identity"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Restorationists appeal to Scripture as the binding rule and resist making creeds, councils, or denominational traditions into final authorities."
+medium_summary = "The classic Restoration plea is simple: go back to the New Testament and do not bind what Scripture does not bind. Movement texts and branch customs matter, but mainly as attempts to recover apostolic Christianity rather than as authorities over the Bible."
+body_path = "briefs/positions/authority-revelation/restoration.md"
+hot_nuance_ids = ["sola-scriptura-final-rule"]
+
+[[internal_nuances]]
+label = "Anti-creedal does not mean anti-memory"
+summary = "Restorationists often reject binding creeds, yet they still inherit durable interpretive habits, slogans, and branch-level consensus."

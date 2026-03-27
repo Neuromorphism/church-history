@@ -1,0 +1,18 @@
+[position]
+id = "church-state-and-establishment-ethiopian"
+topic_id = "church-state-and-establishment"
+tradition_id = "ethiopian"
+authority_profile_id = "ethiopian"
+status = "official"
+family_ids = ["national-church-symphonia"]
+basis_source_ids = ["ethiopian-tewahedo-mahibere-kidusan"]
+cross_source_ids = ["scripture-romans-13", "scripture-acts-5"]
+short_summary = "Ethiopian Orthodox Tewahedo Church is represented here as a tradition that often imagines Church and peoplehood in closely related terms, shaped by national church memory, symphonia ideals, or culturally embedded ecclesial identity."
+medium_summary = "For Ethiopian Orthodox Tewahedo Church, the atlas uses a synthesis that often imagines Church and peoplehood in closely related terms, shaped by national church memory, symphonia ideals, or culturally embedded ecclesial identity. Even where political reality is more fragile, the tradition’s instinct is usually less separationist than that of classic free-church bodies. The atlas tags this chiefly as National Church / Symphonia. Church and peoplehood are tightly joined, often through historic national churches, symphonia ideals, or culturally embedded ecclesial identity."
+body_path = "briefs/positions/church-state-and-establishment/ethiopian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Minority status does not erase older political theology"
+summary = "Ancient eastern traditions may live as minorities while still preserving a memory of church-people-state belonging."

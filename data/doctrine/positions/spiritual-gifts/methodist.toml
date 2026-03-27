@@ -1,0 +1,18 @@
+[position]
+id = "spiritual-gifts-methodist"
+topic_id = "spiritual-gifts"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["cautious-continuationist"]
+basis_source_ids = ["methodist-articles-of-religion", "methodist-holy-mystery"]
+cross_source_ids = ["scripture-1-corinthians-12", "scripture-1-thessalonians-5"]
+short_summary = "Methodist Churches is represented here as a tradition that generally allows that gifts may continue while insisting that claims to prophecy, tongues, or revelation be carefully tested and subordinated to Scripture."
+medium_summary = "For Methodist Churches, the atlas uses a synthesis that generally allows that gifts may continue while insisting that claims to prophecy, tongues, or revelation be carefully tested and subordinated to Scripture. In practice this often yields openness without making charismatic phenomena the center of the church’s identity. The atlas tags this chiefly as Cautious Continuationist. Spiritual gifts continue, but claims to prophecy, tongues, healing, and revelation should be carefully tested and often kept subordinate in public worship."
+body_path = "briefs/positions/spiritual-gifts/methodist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Testing matters more than spectacle"
+summary = "These traditions often tolerate or affirm gifts, but they resist letting them outrun biblical and ecclesial discernment."

@@ -1,0 +1,18 @@
+[position]
+id = "baptism-methodist"
+topic_id = "baptism"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["paedobaptist-covenantal", "baptismal-regeneration"]
+basis_source_ids = ["methodist-articles-of-religion", "methodist-holy-mystery"]
+cross_source_ids = ["scripture-matthew-28", "scripture-acts-2"]
+short_summary = "Methodist Churches is represented here as a tradition that normally baptizes infants and adult converts while speaking of baptism as covenantal incorporation with real ecclesial and spiritual force."
+medium_summary = "For Methodist Churches, the atlas uses a synthesis that normally baptizes infants and adult converts while speaking of baptism as covenantal incorporation with real ecclesial and spiritual force. The traditions in this group vary in how strongly they press regeneration language, but they do not reduce baptism to a mere badge of prior inward faith. The atlas tags this chiefly as Paedobaptist / Covenantal and Baptismal Regeneration. Baptism is administered to believers and their children as a covenantal sign joined to the Church's visible order. God truly gives or seals regenerating grace in baptism, even though traditions differ on how to describe that grace and its later fruit."
+body_path = "briefs/positions/baptism/methodist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Sign and grace are not voiced identically"
+summary = "Anglican, Lutheran, Methodist, and Moravian sources all honor baptism strongly, yet they do not use identical causal language."

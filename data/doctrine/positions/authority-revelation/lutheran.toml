@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-lutheran"
+topic_id = "authority-revelation"
+tradition_id = "lutheran"
+authority_profile_id = "lutheran"
+status = "confessional"
+family_ids = ["sola-scriptura", "scripture-with-historic-formularies"]
+basis_source_ids = ["lutheran-augsburg-confession", "lutheran-small-catechism"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Lutheranism teaches sola scriptura while receiving the Lutheran Confessions as a faithful, binding witness to biblical doctrine."
+medium_summary = "Lutherans insist that Scripture alone is the only infallible rule and norm. At the same time, they do not treat confessions as optional mood music; the Book of Concord is received because it is judged to state the scriptural faith rightly."
+body_path = "briefs/positions/authority-revelation/lutheran.md"
+hot_nuance_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Because, not insofar as"
+summary = "Confessional Lutheranism often stresses that the confessions bind because they agree with Scripture, while still expecting ministers and churches to teach in that confessional grammar."

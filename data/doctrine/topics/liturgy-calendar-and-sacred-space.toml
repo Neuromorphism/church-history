@@ -1,0 +1,11 @@
+[topic]
+id = "liturgy-calendar-and-sacred-space"
+title = "Liturgy, Calendar, and Sacred Space"
+cluster = "worship"
+priority_band = "wave-3"
+state = "active"
+core_question = "How much structure should worship carry, what role do seasons and feast days play, and how should sacred space, ritual, music, and bodily practice shape Christian devotion?"
+why_it_matters = "Much of the lived difference between traditions is felt first in the cadence of worship rather than in abstract doctrinal formulas."
+dominant_viewpoint_family_ids = ["historic-liturgy-and-calendar", "prayer-book-and-seasonal-structure", "free-church-word-centered", "charismatic-expressive-worship"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/liturgy-calendar-and-sacred-space.md"

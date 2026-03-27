@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-anglican"
+topic_id = "eucharist"
+tradition_id = "anglican"
+authority_profile_id = "anglican"
+status = "contested"
+family_ids = ["spiritual-real-presence", "corporeal-real-presence"]
+basis_source_ids = ["thirty-nine-articles"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "Anglican doctrine classically affirms that the Lord's Supper is no bare memorial, while allowing wider internal diversity on how Christ's presence should be described."
+medium_summary = "The classic Anglican instinct is to confess the Real Presence without over-defining the mechanics. In practice, Anglicans range from strongly Reformed to distinctly catholic readings, but the common claim is still 'not mere symbol'."
+body_path = "briefs/positions/eucharist/anglican.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Anglo-Catholic and Reformed wings"
+summary = "Some Anglicans speak very strongly of sacramental presence and even Eucharistic sacrifice, while others keep the language more guarded and reception-focused."

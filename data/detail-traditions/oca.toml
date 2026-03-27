@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "oca"
+name = "Orthodox Church in America"
+short_name = "OCA"
+parent_tradition_id = "eastern-orthodox"
+start_year = 1970
+kind = "jurisdiction"
+description = "An autocephalous Orthodox church centered in North America, shaped by Russian missionary roots and a pan-Orthodox American context."
+origin_story = "The Orthodox Church in America received autocephaly in 1970 and represents a significant North American Orthodox jurisdiction with missionary and convert influence."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences from other Orthodox jurisdictions are mostly administrative, linguistic, and pastoral in North American context rather than dogmatic."
+aliases = ["orthodox church in america", "oca orthodox"]
+regions = ["united states", "canada", "north america"]
+

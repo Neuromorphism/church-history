@@ -1,0 +1,25 @@
+topic_id = "predestination-election-and-free-will"
+
+[[families]]
+id = "reformed-monergism"
+label = "Reformed Monergism"
+summary = "Salvation is decisively grounded in God's sovereign election and efficacious grace rather than in autonomous human choice."
+covers_most_responses = true
+
+[[families]]
+id = "arminian-prevenient-grace"
+label = "Arminian Prevenient Grace"
+summary = "Grace precedes and enables human response, but does not destroy the meaningful reality of free cooperation or resistance."
+covers_most_responses = true
+
+[[families]]
+id = "sacramental-synergy"
+label = "Sacramental Synergy"
+summary = "Grace is primary and saving, yet human cooperation is spoken of positively within the Church's sacramental and ascetical life."
+covers_most_responses = true
+
+[[families]]
+id = "mystery-and-pastoral-reserve"
+label = "Mystery and Pastoral Reserve"
+summary = "The tradition resists over-systematizing election, preferring biblical language, practical discipleship, and pastoral caution over a tight metaphysical scheme."
+covers_most_responses = true

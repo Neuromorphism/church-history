@@ -1,0 +1,25 @@
+topic_id = "marriage-sexuality-and-gender"
+
+[[families]]
+id = "historic-marriage-and-chastity"
+label = "Historic Marriage and Chastity"
+summary = "Marriage is man-woman covenant, celibacy outside marriage is required, and the tradition keeps the older Christian sexual ethic substantially intact."
+covers_most_responses = true
+
+[[families]]
+id = "traditional-with-pastoral-accompaniment"
+label = "Traditional With Pastoral Accompaniment"
+summary = "The historic ethic is retained in principle, but pastoral language stresses accompaniment, gradualism, and differentiated practical handling."
+covers_most_responses = true
+
+[[families]]
+id = "affirming-covenantal-revision"
+label = "Affirming Covenantal Revision"
+summary = "Same-sex relationships and broader revisions of gender roles are affirmed when framed as covenantal, faithful, and ecclesially responsible."
+covers_most_responses = true
+
+[[families]]
+id = "holiness-separationist"
+label = "Holiness / Separationist"
+summary = "Sexual ethics are tied strongly to sanctification, discipline, and visible moral separation from surrounding culture."
+covers_most_responses = true

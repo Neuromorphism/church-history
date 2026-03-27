@@ -1,0 +1,17 @@
+[position]
+id = "church-order-moravian"
+topic_id = "church-order"
+tradition_id = "moravian"
+authority_profile_id = "moravian"
+status = "confessional"
+family_ids = ["episcopal-communion"]
+basis_source_ids = ["moravian-ground-of-unity", "moravian-book-of-order"]
+cross_source_ids = []
+short_summary = "Moravianism retains bishops and ordered ministry, but its bishops serve within a synodically governed communion rather than as a centralized magisterial hierarchy."
+medium_summary = "Moravian church order is episcopal in that bishops, presbyters, and deacons remain part of the church's ministry. Yet bishops are not a papal or monarchical office; the church is governed through synods and provincial elders' conferences inside the worldwide Unity."
+body_path = "briefs/positions/church-order/moravian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Episcopacy without strong sacramental monarchy"
+summary = "Moravian bishops matter for ordination, oversight, and unity, but they do not function like a universal magisterial teaching office."

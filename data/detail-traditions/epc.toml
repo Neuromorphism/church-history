@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "epc"
+name = "Evangelical Presbyterian Church"
+short_name = "EPC"
+parent_tradition_id = "presbyterian"
+start_year = 1981
+kind = "denomination"
+description = "A significant evangelical Presbyterian body that combines Westminster-style doctrine with a somewhat broader and more flexible institutional culture."
+origin_story = "The EPC formed in 1981 and became one of the larger conservative-to-moderate Presbyterian alternatives in North America."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions are mostly about institutional flexibility, evangelical alignment, and the handling of disputed secondary issues rather than a different Presbyterian core."
+aliases = ["evangelical presbyterian church", "epc presbyterian"]
+regions = ["united states"]

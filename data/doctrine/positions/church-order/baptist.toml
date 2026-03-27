@@ -1,0 +1,17 @@
+[position]
+id = "church-order-baptist"
+topic_id = "church-order"
+tradition_id = "baptist"
+authority_profile_id = "baptist"
+status = "confessional"
+family_ids = ["congregational-free-church"]
+basis_source_ids = ["baptist-faith-message-2000"]
+cross_source_ids = []
+short_summary = "Baptists treat the local gathered church as the ordinary center of governance, discipline, ministry, and ordinance practice."
+medium_summary = "Baptist church order is congregational and free-church in instinct. Churches call their own pastors, receive and discipline members locally, and cooperate voluntarily rather than by a higher sacramental jurisdiction."
+body_path = "briefs/positions/church-order/baptist.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Autonomy with real cooperation"
+summary = "Baptists stress local church autonomy, but that does not mean isolation; associations, conventions, and networks still matter."

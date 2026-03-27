@@ -1,0 +1,31 @@
+topic_id = "sacramental-economy-and-rite-count"
+
+[[families]]
+id = "seven-sacraments-fixed"
+label = "Seven Sacraments Fixed"
+summary = "The Church explicitly names seven sacraments and speaks strongly of grace mediated through them."
+covers_most_responses = true
+
+[[families]]
+id = "holy-mysteries-open-count"
+label = "Holy Mysteries / Open Count"
+summary = "The Church clearly recognizes sacramental mysteries, but may speak less rigidly about fixing their number in the Western scholastic way."
+covers_most_responses = true
+
+[[families]]
+id = "two-sacraments-confessional"
+label = "Two Sacraments / Confessional"
+summary = "Baptism and the Lord's Supper are uniquely instituted dominical rites, though other church acts may still be holy signs with real pastoral significance."
+covers_most_responses = true
+
+[[families]]
+id = "two-ordinances-free-church"
+label = "Two Ordinances / Free Church"
+summary = "Baptism and the Lord's Supper are ordinances of obedience rather than sacramental channels in a strong ontological sense."
+covers_most_responses = true
+
+[[families]]
+id = "minimal-or-non-observance"
+label = "Minimal or Non-Observance"
+summary = "Outward sacramental practice is radically simplified or even set aside in favor of inward spiritual reality."
+covers_most_responses = false

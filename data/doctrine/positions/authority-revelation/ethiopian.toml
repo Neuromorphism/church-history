@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-ethiopian"
+topic_id = "authority-revelation"
+tradition_id = "ethiopian"
+authority_profile_id = "ethiopian"
+status = "confessional"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["ethiopian-tewahedo-mahibere-kidusan"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "The Ethiopian Orthodox Tewahedo Church receives Scripture within Holy Tradition, liturgy, monastic inheritance, and the church's broader canonical memory."
+medium_summary = "Ethiopian Orthodox doctrine treats the Bible as normative, but always within the church's worship, canonical inheritance, and living tradition. Public teaching is shaped as much by liturgy and reception as by proof-texting."
+body_path = "briefs/positions/authority-revelation/ethiopian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Broader canonical memory"
+summary = "Ethiopian Orthodox discourse often presumes a wider canonical and devotional inheritance than most Western Christians do."

@@ -1,0 +1,9 @@
+[source]
+id = "presbyterian-book-of-order"
+title = "Book of Church Order - Presbyterian Church in America"
+tradition_id = "presbyterian"
+type = "church-order"
+authority_level = "denominational-polity"
+url = "https://www.pcaac.org/bco/"
+citation_hint = "Book of Church Order"
+notes = "Representative modern Presbyterian church-order text showing graded courts and elder-led governance."
