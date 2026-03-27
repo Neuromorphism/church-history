@@ -1,0 +1,18 @@
+[position]
+id = "liturgy-calendar-and-sacred-space-catholic"
+topic_id = "liturgy-calendar-and-sacred-space"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["historic-liturgy-and-calendar"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-acts-2", "scripture-1-corinthians-14"]
+short_summary = "Roman Catholic Church is represented here as a tradition that normally orders worship through inherited liturgy, feast and fast cycles, ritual gesture, and a strong sense of sacred space."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that normally orders worship through inherited liturgy, feast and fast cycles, ritual gesture, and a strong sense of sacred space. The shape of worship is received as part of the Church’s living tradition rather than assembled fresh each week from local preference. The atlas tags this chiefly as Historic Liturgy and Calendar. Worship is ordered through inherited liturgy, a church calendar, ritual gesture, feast/fast cycles, and a strong sense of sacred space."
+body_path = "briefs/positions/liturgy-calendar-and-sacred-space/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Worship carries doctrinal memory"
+summary = "Historic liturgical traditions often treat the calendar, icons, architecture, and fixed prayers as part of the Church’s theology in action."

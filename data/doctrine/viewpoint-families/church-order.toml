@@ -1,0 +1,55 @@
+topic_id = "church-order"
+
+[[families]]
+id = "episcopal-magisterial"
+label = "Episcopal / Magisterial"
+summary = "The Church is governed through bishops in historic succession, with a strong universal teaching and sacramental structure."
+covers_most_responses = true
+
+[[families]]
+id = "episcopal-communion"
+label = "Episcopal / Communion"
+summary = "The Church is ordinarily ordered through bishops and liturgy, but with more provincial and national variation inside a wider communion."
+covers_most_responses = true
+
+[[families]]
+id = "synodal-patriarchal"
+label = "Synodal / Patriarchal"
+summary = "The Church is governed through bishops and synods inside ancient conciliar communions, often with autocephalous or patriarchal structures rather than one universal earthly jurisdiction."
+covers_most_responses = true
+
+[[families]]
+id = "presbyterial-connectional"
+label = "Presbyterial / Connectional"
+summary = "Church governance is shared by elders and graded assemblies such as presbyteries, classes, synods, or general assemblies."
+covers_most_responses = true
+
+[[families]]
+id = "connexional-conference"
+label = "Connexional / Conference"
+summary = "Church life is ordered through linked conferences, unions, or connexions that hold real authority beyond the local congregation without depending on succession-based episcopacy."
+covers_most_responses = false
+
+[[families]]
+id = "congregational-free-church"
+label = "Congregational / Free Church"
+summary = "The local congregation is the ordinary visible center of governance, membership, discipline, and ministry."
+covers_most_responses = true
+
+[[families]]
+id = "discerned-meeting"
+label = "Discerned Meeting"
+summary = "Authority is exercised through gathered meetings seeking unity under divine guidance rather than through bishops, formal courts, or simple majority rule."
+covers_most_responses = false
+
+[[families]]
+id = "restoration-elder-led"
+label = "Restoration / Elder-Led"
+summary = "Local congregations are led by elders and ministers, with wider cooperation treated as voluntary and derivative rather than constitutive of church authority."
+covers_most_responses = false
+
+[[families]]
+id = "apostolic-networked"
+label = "Apostolic / Networked"
+summary = "Oversight often extends beyond the local congregation through apostles, founders, bishops, superintendents, or ministry networks, but not usually through classical succession claims."
+covers_most_responses = false

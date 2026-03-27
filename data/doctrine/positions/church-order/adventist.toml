@@ -1,0 +1,17 @@
+[position]
+id = "church-order-adventist"
+topic_id = "church-order"
+tradition_id = "adventist"
+authority_profile_id = "adventist"
+status = "confessional"
+family_ids = ["connexional-conference"]
+basis_source_ids = ["adventist-fundamental-beliefs"]
+cross_source_ids = []
+short_summary = "Adventists organize church life through representative, layered governance that joins local churches to conferences, unions, divisions, and the General Conference."
+medium_summary = "Adventist polity is not episcopal, but neither is it simple local-church autonomy. The local congregation matters, yet it belongs to a highly connected representative system ordered for doctrine, mission, discipline, and global coordination."
+body_path = "briefs/positions/church-order/adventist.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Representative layers matter"
+summary = "Local churches belong to conferences, unions, divisions, and the General Conference in a genuinely connected governance system."

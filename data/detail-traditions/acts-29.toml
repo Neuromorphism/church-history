@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "acts-29"
+name = "Acts 29 Network"
+short_name = "Acts 29"
+parent_tradition_id = "reformed"
+start_year = 2000
+kind = "network"
+description = "A global church-planting network defined by relational collaboration, historic evangelical confessionalism, and a broadly Reformed theological profile."
+origin_story = "Acts 29 emerged around the turn of the millennium as a church-planting network and grew into one of the most influential pipelines for contemporary evangelical church planting."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "The network's distinctions are mostly theological emphasis, complementarian leadership expectations, and church-planting culture across multiple free-church polities rather than a separate sacramental or creedal tradition."
+aliases = ["acts 29 network", "acts29", "a29"]
+regions = ["united states", "global", "urban centers"]
+

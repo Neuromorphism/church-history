@@ -1,0 +1,9 @@
+[source]
+id = "dei-verbum"
+title = "Dei Verbum"
+tradition_id = "catholic"
+type = "ecumenical-council"
+authority_level = "conciliar-constitution"
+url = "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+citation_hint = "Dei Verbum"
+notes = "A primary Catholic authority source for revelation, Scripture, and tradition."

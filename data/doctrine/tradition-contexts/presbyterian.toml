@@ -1,0 +1,56 @@
+[context]
+id = "presbyterian-context"
+tradition_id = "presbyterian"
+origin_label = "Scottish and transatlantic Presbyterian churches"
+origin_region_id = "europe"
+origin_note = "Presbyterianism develops the broader Reformed inheritance through ordained eldership, graded courts, and the Westminster standards."
+continuity_label = "Understands itself as a confessional branch of the Reformed tradition ordered by presbyteries and assemblies."
+continuity_strength = 0.86
+institution_type = "Elder-led churches governed through sessions, presbyteries, and general assemblies"
+worship_style = "Word-centered and ordered, ranging from plain to liturgical within a confessional frame"
+descriptor_tags = ["presbyterian", "elder-rule", "westminster", "connectional", "reformed"]
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.92
+note = "Scottish roots remain decisive for Presbyterian self-understanding."
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.9
+note = "Presbyterianism has major historical and institutional importance in the United States."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.18
+note = "Present but not the core region."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.14
+note = "Some historic Presbyterian missions and churches are present."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.42
+note = "Presbyterian missions created durable churches in several African contexts."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.16
+note = "Mission history gives Presbyterianism a real but secondary presence."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 1.0
+note = "Korea is one of the strongest modern centers of Presbyterian Christianity."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.54
+note = "Presbyterian influence remains strong across parts of East Asia."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.24
+note = "Visible through historic Scottish and missionary patterns."

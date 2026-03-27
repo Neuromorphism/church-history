@@ -1,0 +1,29 @@
+[profile]
+id = "pentecostal"
+tradition_id = "pentecostal"
+name = "Pentecostal Authority Profile"
+summary = "Pentecostal doctrine starts with Scripture as the final norm, while expecting the Holy Spirit to illuminate, empower, and apply that Word in the gathered church."
+primary_norm = "Scripture as the final authority, read in dependence on the Holy Spirit and commonly summarized in statements of faith."
+cross_over_policy = "Biblical citations are central and usually decisive; denominational statements and testimonies help clarify how Pentecostal churches typically articulate those texts."
+official_status_ladder = ["statement-of-faith", "general-council-resolution", "position-paper", "pastoral-teaching", "testimony"]
+primary_source_order = ["scripture", "statement-of-faith", "denominational-beliefs-page", "position-paper", "testimony"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Pentecostal argument ordinarily begins with the Bible as inspired and authoritative."
+
+[[source_preferences]]
+type = "statement-of-faith"
+weight = "primary"
+notes = "Classical Pentecostal bodies commonly summarize doctrine in short confessional statements or articles of faith."
+
+[[source_preferences]]
+type = "beliefs-page"
+weight = "secondary"
+notes = "Useful for current denominational wording when it faithfully reflects the movement's confessional commitments."
+
+[[source_preferences]]
+type = "testimony"
+weight = "informative"
+notes = "Experience matters deeply in Pentecostal rhetoric, but testimony does not outrank Scripture."

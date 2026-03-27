@@ -1,0 +1,56 @@
+[context]
+id = "ethiopian-context"
+tradition_id = "ethiopian"
+origin_label = "Ancient Ethiopian Orthodox Tewahedo Church"
+origin_region_id = "africa"
+origin_note = "The Ethiopian Orthodox Tewahedo Church preserves one of the world's oldest continuous Christian traditions, shaped by Alexandrian ties, monastic inheritance, Ge'ez liturgy, and a distinctive canonical memory."
+continuity_label = "Claims direct continuity with the ancient apostolic church through liturgy, bishops, monasteries, and received Tewahedo tradition."
+continuity_strength = 0.93
+institution_type = "Ancient episcopal church with strong monastic, liturgical, and national continuity"
+worship_style = "Liturgical, sacramental, fasting-intensive, and monastic in tone"
+descriptor_tags = ["ethiopian", "tewahedo", "ancient", "episcopal", "liturgical", "monastic", "african"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.24
+note = "Diaspora communities exist, but the church's center is still Ethiopia."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.05
+note = "Minimal direct presence."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.16
+note = "Diaspora communities exist, but they are secondary."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.34
+note = "Alexandrian and wider ancient Christian ties still matter."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 1.0
+note = "Ethiopia is the church's main spiritual, demographic, and institutional center."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.06
+note = "Limited direct presence."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.02
+note = "Negligible direct presence."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.04
+note = "Very limited direct presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.08
+note = "Some diaspora presence, but small."

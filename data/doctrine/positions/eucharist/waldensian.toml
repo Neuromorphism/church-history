@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-waldensian"
+topic_id = "eucharist"
+tradition_id = "waldensian"
+authority_profile_id = "waldensian"
+status = "confessional"
+family_ids = ["spiritual-real-presence"]
+basis_source_ids = ["waldensian-confession-of-faith", "waldensian-culto-e-sacramenti"]
+cross_source_ids = ["scripture-1-corinthians-11"]
+short_summary = "Waldensian doctrine rejects transubstantiation and treats the Supper as a true sacrament in which believers receive Christ by faith."
+medium_summary = "The Waldensian church stands in the Reformed Protestant line on the Lord's Supper. Communion is not bare ceremony, but Christ is received spiritually and sacramentally rather than through a change in the substance of the elements."
+body_path = "briefs/positions/eucharist/waldensian.md"
+hot_nuance_ids = ["spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Reformed inheritance governs the doctrine"
+summary = "Modern Waldensian eucharistic speech is best understood through its Reformed settlement rather than through speculative medieval categories."

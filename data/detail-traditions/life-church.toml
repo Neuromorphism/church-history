@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "life-church"
+name = "Life.Church"
+short_name = "Life.Church"
+parent_tradition_id = "congregationalist"
+start_year = 1996
+kind = "church"
+description = "A large U.S. evangelical multisite church known for digital ministry, the YouVersion Bible app, and seeker-accessible church growth strategy."
+origin_story = "Life.Church began in Oklahoma in 1996 and became one of the best-known multisite and digitally oriented churches in the United States."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctives are operational, missional, and liturgical-pragmatic rather than confessional; it represents a highly scalable evangelical free-church model."
+aliases = ["life church", "youversion church", "craig groeschel"]
+regions = ["united states", "midwest", "digital"]
+

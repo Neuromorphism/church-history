@@ -1,0 +1,9 @@
+[source]
+id = "eastern-orthodox-oca-tradition"
+title = "The Orthodox Faith: Tradition"
+tradition_id = "eastern-orthodox"
+type = "official-teaching"
+authority_level = "catechetical-consensus"
+url = "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/tradition"
+citation_hint = "OCA, Tradition"
+notes = "Official Orthodox Church in America catechetical page summarizing Holy Tradition, Scripture, liturgy, councils, and fathers in mainstream Eastern Orthodox terms."

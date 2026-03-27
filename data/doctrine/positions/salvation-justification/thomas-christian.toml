@@ -1,0 +1,18 @@
+[position]
+id = "salvation-justification-thomas-christian"
+topic_id = "salvation-justification"
+tradition_id = "thomas-christian"
+authority_profile_id = "thomas-christian"
+status = "common-consensus"
+family_ids = ["synergistic-theosis"]
+basis_source_ids = ["thomas-christian-malankara-representative"]
+cross_source_ids = ["scripture-romans-3", "scripture-ephesians-2"]
+short_summary = "Thomas Christians is represented here as a tradition that frames salvation primarily as healing, participation, and communion with divine life rather than through a narrow courtroom model alone."
+medium_summary = "For Thomas Christians, the atlas uses a synthesis that frames salvation primarily as healing, participation, and communion with divine life rather than through a narrow courtroom model alone. Grace is wholly primary, yet human cooperation is spoken of positively inside ascetical, sacramental, and ecclesial life. The atlas tags this chiefly as Synergistic / Theosis. Salvation is participation in divine life through grace, requiring human cooperation without collapsing salvation into self-achievement."
+body_path = "briefs/positions/salvation-justification/thomas-christian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Theosis gathers the whole picture"
+summary = "Eastern and ancient churches often place justification language inside a larger vision of deification, healing, and restored communion."

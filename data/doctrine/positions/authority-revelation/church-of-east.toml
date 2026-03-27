@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-church-of-east"
+topic_id = "authority-revelation"
+tradition_id = "church-of-east"
+authority_profile_id = "church-of-east"
+status = "common-consensus"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["church-of-east-assyrian-church-official"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "The Church of the East receives Scripture inside the East Syriac liturgical and episcopal tradition rather than as a stand-alone private authority."
+medium_summary = "Church of the East doctrine treats the Bible as normative within the church's inherited East Syriac worship, bishops, and synodal memory. Scripture is not detached from the sacramental and ecclesial life that hands it on."
+body_path = "briefs/positions/authority-revelation/church-of-east.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "East Syriac continuity"
+summary = "The tradition's authority grammar is rooted in East Syriac liturgy, episcopal continuity, and inherited exegesis rather than in a merely documentary confessional model."

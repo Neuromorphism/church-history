@@ -1,0 +1,18 @@
+[position]
+id = "canon-and-deuterocanon-thomas-christian"
+topic_id = "canon-and-deuterocanon"
+tradition_id = "thomas-christian"
+authority_profile_id = "thomas-christian"
+status = "common-consensus"
+family_ids = ["liturgical-broader-canon"]
+basis_source_ids = ["thomas-christian-malankara-representative"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Thomas Christians is represented here as a tradition that receives the canon through liturgical and ecclesial usage, often with broader or more flexible patterns than the standard Protestant list."
+medium_summary = "For Thomas Christians, the atlas uses a synthesis that receives the canon through liturgical and ecclesial usage, often with broader or more flexible patterns than the standard Protestant list. The practical force of books can be shaped as much by inherited worshipping use as by a sharply polemical canon boundary. The atlas tags this chiefly as Liturgical Broader Canon. The canon is received through church usage and liturgical inheritance, sometimes with distinctions between books more pronounced in practice than in polemical enumeration."
+body_path = "briefs/positions/canon-and-deuterocanon/thomas-christian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Usage can be broader than modern apologetic shorthand"
+summary = "Eastern and ancient traditions often speak of canon with more liturgical texture than later Western confessional polemics."

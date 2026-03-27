@@ -1,0 +1,17 @@
+[position]
+id = "church-order-catholic"
+topic_id = "church-order"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["episcopal-magisterial"]
+basis_source_ids = ["catechism-catholic-church"]
+cross_source_ids = []
+short_summary = "Catholicism teaches a sacramental, episcopal Church ordered around bishops in communion with the pope."
+medium_summary = "Catholic doctrine treats the Church as visibly ordered through bishops, priests, and deacons, with the bishop of Rome serving as the principle of universal visible unity. Church order is not merely pragmatic; it belongs to the Church's received constitution."
+body_path = "briefs/positions/church-order/catholic.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Universal communion and local church"
+summary = "Catholic explanation usually insists that the local church is real and complete, but never detached from the wider episcopal and papal communion."

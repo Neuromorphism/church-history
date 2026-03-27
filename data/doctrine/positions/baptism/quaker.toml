@@ -1,0 +1,18 @@
+[position]
+id = "baptism-quaker"
+topic_id = "baptism"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["inward-baptism-spiritual"]
+basis_source_ids = ["quaker-faith-and-practice"]
+cross_source_ids = ["scripture-matthew-28", "scripture-acts-2"]
+short_summary = "Religious Society of Friends is represented here as a tradition that treats the deepest reality of baptism as inward participation in Christ by the Spirit rather than as a required outward rite."
+medium_summary = "For Religious Society of Friends, the atlas uses a synthesis that treats the deepest reality of baptism as inward participation in Christ by the Spirit rather than as a required outward rite. Many Friends bodies have therefore minimized or set aside water baptism while still speaking seriously of spiritual cleansing and incorporation. The atlas tags this chiefly as Inward Baptism / Spiritual. The deepest reality of baptism is treated as inward spiritual incorporation, so the outward rite may be minimized or set aside."
+body_path = "briefs/positions/baptism/quaker.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Outward signs are not always denied, but relativized"
+summary = "Quaker language usually treats the inward reality as decisive and the outward sign as secondary or unnecessary."

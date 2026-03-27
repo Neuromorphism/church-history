@@ -1,0 +1,56 @@
+[context]
+id = "reformed-context"
+tradition_id = "reformed"
+origin_label = "Swiss and continental Reformation churches"
+origin_region_id = "europe"
+origin_note = "The Reformed tradition emerged from Zurich, Geneva, and the Low Countries, with doctrine shaped by confessions, catechisms, and disciplined church life."
+continuity_label = "Presents itself as a scriptural reformation of the church ordered around covenantal, confessional theology."
+continuity_strength = 0.84
+institution_type = "Presbyterial-synodal or classis-based confessional churches"
+worship_style = "Word-centered, disciplined, sacramentally serious, and often liturgically restrained"
+descriptor_tags = ["reformed", "covenantal", "confessional", "synodal", "discipline"]
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.96
+note = "Swiss, Dutch, French, and broader continental roots remain fundamental."
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.68
+note = "Reformed denominations and networks have a substantial U.S. footprint."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.16
+note = "Some denominational and missionary presence, but not the center of the tradition."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.08
+note = "Only limited direct institutional presence."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.34
+note = "Reformed mission history has produced durable churches in parts of Africa."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.08
+note = "Minor direct presence."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.44
+note = "Reformed theology has influenced Korean Presbyterianism strongly, even where denominational names differ."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.22
+note = "Theological influence exceeds formal denominational branding."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.24
+note = "Visible but not dominant."

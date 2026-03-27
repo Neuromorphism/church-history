@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "abcusa"
+name = "American Baptist Churches USA"
+short_name = "ABCUSA"
+parent_tradition_id = "baptist"
+start_year = 1907
+kind = "denomination"
+description = "A major Baptist denomination in the United States with historic Northern Baptist roots and a broader spectrum of theological and social diversity."
+origin_story = "American Baptist Churches USA represents the reorganized line of Northern Baptist cooperation and remains one of the largest Baptist bodies in the country."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "The differences from other Baptist bodies are mostly in institutional history, theological breadth, and social posture rather than in basic Baptist sacramental or ecclesial distinctives."
+aliases = ["american baptist", "abc usa", "northern baptist"]
+regions = ["united states", "northeast", "midwest"]
+

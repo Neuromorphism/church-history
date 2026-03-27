@@ -1,0 +1,29 @@
+[profile]
+id = "quaker"
+tradition_id = "quaker"
+name = "Quaker Authority Profile"
+summary = "Quaker doctrine looks to the living guidance of Christ by the Spirit, tested in Scripture and in the discerning life of the gathered meeting."
+primary_norm = "The present guidance of the Holy Spirit and Light of Christ, tested in Scripture and in corporate discernment."
+cross_over_policy = "Scripture is indispensable and deeply honored, but Friends usually resist replacing the living guidance of Christ with a fixed external creed."
+official_status_ladder = ["shared-testimony", "yearly-meeting-discipline", "common-friends-consensus", "contested"]
+primary_source_order = ["scripture", "faith-and-practice", "epistle", "minute"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Friends treat Scripture as a primary and enduring witness that must test claimed leadings."
+
+[[source_preferences]]
+type = "discipline"
+weight = "secondary"
+notes = "Books of discipline or Faith and Practice express how a yearly meeting has received and ordered its corporate life."
+
+[[source_preferences]]
+type = "epistle"
+weight = "informative"
+notes = "Public epistles and advices clarify witness and practice but do not function like a creed."
+
+[[source_preferences]]
+type = "historical"
+weight = "informative"
+notes = "Historic Quaker texts can illuminate recurring Friends language and tensions."

@@ -1,0 +1,17 @@
+[position]
+id = "church-order-eastern-orthodox"
+topic_id = "church-order"
+tradition_id = "eastern-orthodox"
+authority_profile_id = "eastern-orthodox"
+status = "common-consensus"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["eastern-orthodox-oca-orthodox-faith"]
+cross_source_ids = []
+short_summary = "Eastern Orthodoxy is ordered through bishops, synods, and sacramental communion across autocephalous churches."
+medium_summary = "Eastern Orthodox church life is visibly episcopal and conciliar. Authority is exercised through bishops and synods inside a communion of autocephalous churches rather than through congregational self-rule or one universal earthly jurisdiction."
+body_path = "briefs/positions/church-order/eastern-orthodox.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Autocephaly and communion"
+summary = "Jurisdictions govern locally through synods, but remain accountable to a shared sacramental and doctrinal inheritance."

@@ -1,0 +1,25 @@
+topic_id = "salvation-justification"
+
+[[families]]
+id = "forensic-justification-by-faith"
+label = "Forensic Justification by Faith"
+summary = "Justification is God's declarative act received through faith, distinct from but inseparable from the believer's sanctification."
+covers_most_responses = true
+
+[[families]]
+id = "sacramental-transformative-justification"
+label = "Sacramental / Transformative Justification"
+summary = "Justification includes real inner renewal and is ordinarily discussed within the Church's sacramental and ecclesial life."
+covers_most_responses = true
+
+[[families]]
+id = "synergistic-theosis"
+label = "Synergistic / Theosis"
+summary = "Salvation is participation in divine life through grace, requiring human cooperation without collapsing salvation into self-achievement."
+covers_most_responses = true
+
+[[families]]
+id = "holiness-new-life-emphasis"
+label = "Holiness / New Life Emphasis"
+summary = "Justification, new birth, sanctification, assurance, and holy living are tightly linked in the believer's ongoing discipleship."
+covers_most_responses = true

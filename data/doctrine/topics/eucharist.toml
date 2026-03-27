@@ -1,0 +1,10 @@
+[topic]
+id = "eucharist"
+title = "Eucharist / Lord's Supper"
+cluster = "sacraments"
+priority_band = "top-90-percent"
+core_question = "What happens in communion, who presides over it, and how should Christ's presence be described?"
+why_it_matters = "This is one of the most visible and contested fault lines in Christian doctrine and worship."
+dominant_viewpoint_family_ids = ["memorialist", "spiritual-real-presence", "sacramental-mystery-real-presence", "corporeal-real-presence", "transubstantiation"]
+heated_near_agreement_ids = ["eucharistic-presence-language", "spiritual-presence-language", "symbol-vs-ordinance"]
+brief_path = "briefs/topics/eucharist.md"

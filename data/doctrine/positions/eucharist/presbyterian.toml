@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-presbyterian"
+topic_id = "eucharist"
+tradition_id = "presbyterian"
+authority_profile_id = "presbyterian"
+status = "confessional"
+family_ids = ["spiritual-real-presence"]
+basis_source_ids = ["presbyterian-westminster-confession"]
+cross_source_ids = ["scripture-1-corinthians-11", "scripture-john-6"]
+short_summary = "Presbyterian doctrine teaches a real spiritual feeding on Christ in the Supper while rejecting transubstantiation and bare memorialism."
+medium_summary = "Presbyterians usually speak of the Lord's Supper as a true sacrament in which worthy receivers spiritually feed on Christ by faith. Christ is really given to believers, but not by a material change in the bread and wine."
+body_path = "briefs/positions/eucharist/presbyterian.md"
+hot_nuance_ids = ["spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Spiritual feeding language"
+summary = "Westminster-style Presbyterianism emphasizes sacramental efficacy without collapsing the distinction between sign and thing signified."

@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "romanian-orthodox"
+name = "Romanian Orthodox Churches"
+short_name = "Romanian Orthodox"
+parent_tradition_id = "eastern-orthodox"
+start_year = 1359
+kind = "jurisdiction"
+description = "The Romanian Orthodox tradition, shaped by Byzantine continuity, Romanian national church life, and large modern diaspora communities."
+origin_story = "Romanian Orthodoxy developed through the medieval Romanian principalities and later national church consolidation while remaining fully within Eastern Orthodox communion."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "The differences are primarily linguistic, liturgical, and jurisdictional, not a separate Orthodox dogmatic tradition."
+aliases = ["romanian orthodox", "romanian patriarchate"]
+regions = ["romania", "europe", "diaspora"]
+

@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-thomas-christian"
+topic_id = "authority-revelation"
+tradition_id = "thomas-christian"
+authority_profile_id = "thomas-christian"
+status = "common-consensus"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["thomas-christian-malankara-representative"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "The Saint Thomas Christian stream historically reads Scripture within inherited liturgy, episcopal order, and the received Syriac tradition of the church in India."
+medium_summary = "The historic Saint Thomas tradition is not best described as Bible-only Christianity. It receives Scripture through apostolic memory, episcopal order, liturgy, and long local continuity in India, even though later heirs diverged sharply."
+body_path = "briefs/positions/authority-revelation/thomas-christian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Umbrella tradition"
+summary = "This row compresses several later heirs. It tries to summarize the older Saint Thomas inheritance rather than every later branch."

@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "wesleyan-church"
+name = "The Wesleyan Church"
+short_name = "Wesleyan"
+parent_tradition_id = "methodist"
+start_year = 1968
+kind = "denomination"
+description = "A major Wesleyan-holiness denomination known for revivalist heritage, sanctification language, and evangelical mission."
+origin_story = "The Wesleyan Church formed in 1968 through the merger of Wesleyan Methodist and Pilgrim Holiness bodies."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences from other Methodist bodies are mainly holiness emphasis, institutional culture, and revivalist lineage rather than a different Wesleyan grammar."
+aliases = ["the wesleyan church", "wesleyan church", "twc"]
+regions = ["united states", "global"]
+

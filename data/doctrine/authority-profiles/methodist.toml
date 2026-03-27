@@ -1,0 +1,29 @@
+[profile]
+id = "methodist"
+tradition_id = "methodist"
+name = "Methodist Authority Profile"
+summary = "Methodist doctrine is normed by Scripture and expressed through Wesleyan doctrinal standards, liturgy, and connexional teaching."
+primary_norm = "Scripture as the final norm, read through Methodist doctrinal standards, worship, and connexional discipline."
+cross_over_policy = "Biblical citations remain central, while Wesleyan standards and historic creeds guide interpretation without becoming a second revelation-stream."
+official_status_ladder = ["scriptural-standard", "doctrinal-standard", "connexional-teaching", "contested"]
+primary_source_order = ["scripture", "article", "official-teaching", "liturgy", "historical"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Scripture is the final doctrinal authority in Methodist teaching."
+
+[[source_preferences]]
+type = "article"
+weight = "secondary"
+notes = "Doctrinal standards such as the Articles of Religion summarize the church's received teaching."
+
+[[source_preferences]]
+type = "official-teaching"
+weight = "secondary"
+notes = "Authoritative Methodist teaching documents help explain sacramental and pastoral practice."
+
+[[source_preferences]]
+type = "historical"
+weight = "informative"
+notes = "Wesleyan and ecumenical history clarifies Methodist instinct but does not outrank Scripture."

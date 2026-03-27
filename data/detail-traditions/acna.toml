@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "acna"
+name = "Anglican Church in North America"
+short_name = "ACNA"
+parent_tradition_id = "anglican"
+start_year = 2009
+kind = "province"
+description = "A North American Anglican province formed by realignment, combining evangelical, charismatic, and Anglo-Catholic strands under a more conservative ecclesial umbrella."
+origin_story = "ACNA formed in 2009 out of Anglican realignment in North America and became one of the largest non-Canterbury Anglican bodies in the region."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences are largely jurisdictional, disciplinary, and cultural within the wider Anglican family rather than a distinct sacramental or creedal confession."
+aliases = ["anglican church in north america", "acna anglican"]
+regions = ["united states", "canada"]

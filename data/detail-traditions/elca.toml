@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "elca"
+name = "Evangelical Lutheran Church in America"
+short_name = "ELCA"
+parent_tradition_id = "lutheran"
+start_year = 1988
+kind = "denomination"
+description = "The largest Lutheran body in the United States, marked by liturgical continuity, confessional heritage, and broad mainline institutional life."
+origin_story = "The ELCA was formed in 1988 by the merger of major U.S. Lutheran bodies and became the largest Lutheran denomination in North America."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctives within Lutheranism are mostly institutional, ecumenical, and social-theological in tone rather than a rejection of core Lutheran confessional identity."
+aliases = ["evangelical lutheran church in america", "elca lutheran"]
+regions = ["united states", "upper midwest"]
+

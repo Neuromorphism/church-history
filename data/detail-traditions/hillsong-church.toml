@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "hillsong-church"
+name = "Hillsong Church"
+short_name = "Hillsong"
+parent_tradition_id = "pentecostal"
+start_year = 1983
+kind = "church"
+description = "A globally influential Pentecostal megachurch network known for worship music, conference culture, and urban church branding."
+origin_story = "Hillsong began in Sydney in 1983 and became one of the most recognizable global expressions of contemporary Pentecostal worship and church culture."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Hillsong's influence is mostly in worship style, ministry branding, and global church culture rather than in a separate doctrinal confession from broader Pentecostalism."
+aliases = ["hillsong", "hillsong worship", "hillsong church global"]
+regions = ["oceania", "united states", "global"]
+

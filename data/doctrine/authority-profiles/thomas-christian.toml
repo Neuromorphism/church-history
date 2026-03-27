@@ -1,0 +1,34 @@
+[profile]
+id = "thomas-christian"
+tradition_id = "thomas-christian"
+name = "Saint Thomas Christian Authority Profile"
+summary = "The Saint Thomas Christian stream historically reads Scripture through inherited liturgy, episcopal order, and the received East-Syriac and West-Syriac traditions of the church in India."
+primary_norm = "Scripture within inherited apostolic liturgy, episcopal order, and the received tradition of the Saint Thomas churches."
+cross_over_policy = "Biblical citations remain central, but the atlas summarizes the tradition through its historic liturgical and episcopal inheritance rather than modern low-church reinterpretation."
+official_status_ladder = ["received-liturgy", "bishop-synod", "patristic-consensus", "customary-consensus"]
+primary_source_order = ["scripture", "liturgy", "bishop-synod", "father", "received-custom"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Read within the historic worship and apostolic memory of the Saint Thomas churches."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "Inherited East-Syriac and West-Syriac liturgical life is central to doctrinal identity."
+
+[[source_preferences]]
+type = "bishop-synod"
+weight = "secondary"
+notes = "Episcopal teaching and synodal structures remain materially important."
+
+[[source_preferences]]
+type = "historical-constitution"
+weight = "secondary"
+notes = "Useful for tracking how the Indian church preserved and adapted inherited order."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Modern explanatory writing can help, but the umbrella row should not be controlled by one recent branch."

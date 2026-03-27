@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-moravian"
+topic_id = "authority-revelation"
+tradition_id = "moravian"
+authority_profile_id = "moravian"
+status = "common-consensus"
+family_ids = ["scripture-with-historic-formularies"]
+basis_source_ids = ["moravian-ground-of-unity"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Moravian doctrine is biblically grounded and Christ-centered, interpreted through the Ground of the Unity rather than through a highly systematized confessional apparatus."
+medium_summary = "Moravians emphasize Scripture and the centrality of Christ while often resisting over-definition on secondary disputes. The Ground of the Unity gives the church's doctrinal center, but in a restrained and irenic voice."
+body_path = "briefs/positions/authority-revelation/moravian.md"
+hot_nuance_ids = ["derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Irenic restraint"
+summary = "Moravianism often prefers to mark doctrinal center and devotional consequence without pressing every question into exhaustive scholastic formulation."

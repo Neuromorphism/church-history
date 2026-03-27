@@ -1,0 +1,18 @@
+[position]
+id = "mary-saints-and-icons-methodist"
+topic_id = "mary-saints-and-icons"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["direct-prayer-without-invocation"]
+basis_source_ids = ["methodist-articles-of-religion", "methodist-holy-mystery"]
+cross_source_ids = ["scripture-luke-1", "scripture-hebrews-12"]
+short_summary = "Methodist Churches is represented here as a tradition that directs prayer to God alone and ordinarily rejects saintly invocation or image veneration as normal Christian practice."
+medium_summary = "For Methodist Churches, the atlas uses a synthesis that directs prayer to God alone and ordinarily rejects saintly invocation or image veneration as normal Christian practice. Mary and the saints may still be respected as faithful witnesses, but devotional mediation through them is not treated as binding or advisable. The atlas tags this chiefly as Direct Prayer Without Invocation. Prayer is directed to God alone, and saintly intercession or icon veneration is rejected as the ordinary devotional practice of the church."
+body_path = "briefs/positions/mary-saints-and-icons/methodist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Honor is moral rather than cultic"
+summary = "The saints are typically held up as examples of faith rather than as intercessory figures addressed in prayer."

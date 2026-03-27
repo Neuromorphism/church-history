@@ -1,0 +1,29 @@
+[profile]
+id = "restoration"
+tradition_id = "restoration"
+name = "Restoration Movement Authority Profile"
+summary = "Restorationist doctrine appeals first to Scripture and resists binding extra-biblical creeds, while still drawing on founding pleas and branch-level consensus."
+primary_norm = "Scripture alone as the binding norm, with movement documents functioning as persuasive but non-magisterial guides."
+cross_over_policy = "Historical pleas for unity and restoration can frame the discussion, but no post-biblical document may govern doctrine like Scripture."
+official_status_ladder = ["scriptural-claim", "common-restoration-consensus", "branch-statement", "contested"]
+primary_source_order = ["scripture", "historical", "statement-of-faith", "teaching"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Restorationist argument normally begins and ends with the New Testament."
+
+[[source_preferences]]
+type = "historical"
+weight = "secondary"
+notes = "Founding texts matter because they express the movement's anti-creedal plea, not because they carry magisterial force."
+
+[[source_preferences]]
+type = "statement-of-faith"
+weight = "informative"
+notes = "Branch-level identity statements clarify current practice but do not bind the whole movement."
+
+[[source_preferences]]
+type = "teaching"
+weight = "informative"
+notes = "Public discourse and branch custom help identify common consensus where no universal confession exists."

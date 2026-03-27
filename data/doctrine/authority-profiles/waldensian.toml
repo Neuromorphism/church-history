@@ -1,0 +1,24 @@
+[profile]
+id = "waldensian"
+tradition_id = "waldensian"
+name = "Waldensian Authority Profile"
+summary = "Waldensian doctrine is normed by Scripture and read through the church's Reformation-era confession and synodal Protestant witness."
+primary_norm = "Holy Scripture as the supreme norm, confessed through the Waldensian church's Reformed doctrinal sources."
+cross_over_policy = "Biblical citations are expected, but summaries should also reflect the Waldensian church's own confession and official explanations of its communal life."
+official_status_ladder = ["scriptural-rule", "historic-confession", "synodical-interpretation", "common-protestant-opinion"]
+primary_source_order = ["scripture", "historic-confession", "synod-act", "official-explanatory"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "The final doctrinal norm in the Reformation-shaped Waldensian tradition."
+
+[[source_preferences]]
+type = "confession"
+weight = "primary"
+notes = "The 1655 confession remains part of the church's official doctrinal sources."
+
+[[source_preferences]]
+type = "church-order"
+weight = "secondary"
+notes = "Useful for showing how doctrine and communal equality are embodied institutionally."

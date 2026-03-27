@@ -1,0 +1,17 @@
+[position]
+id = "church-order-oriental-orthodox"
+topic_id = "church-order"
+tradition_id = "oriental-orthodox"
+authority_profile_id = "oriental-orthodox"
+status = "common-consensus"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["coptic-orthodox-metropolis", "syriac-orthodox-patriarchate"]
+cross_source_ids = []
+short_summary = "Oriental Orthodox churches are ordered through bishops, patriarchs, liturgy, and holy synods rather than congregational self-rule."
+medium_summary = "Oriental Orthodoxy is episcopal and sacramental. The church is visibly ordered through bishops and patriarchal or synodal structures, even though authority is dispersed across several ancient communions rather than one universal earthly head."
+body_path = "briefs/positions/church-order/oriental-orthodox.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Several ancient communions"
+summary = "The communion is shared across several churches, so one umbrella row cannot describe every jurisdictional detail."

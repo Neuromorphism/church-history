@@ -1,0 +1,18 @@
+[position]
+id = "mary-saints-and-icons-catholic"
+topic_id = "mary-saints-and-icons"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["marian-dogmatic-veneration"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-luke-1", "scripture-hebrews-12"]
+short_summary = "Roman Catholic Church is represented here as a tradition that gives Mary and the saints strong devotional and doctrinal place within the communion of the Church."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that gives Mary and the saints strong devotional and doctrinal place within the communion of the Church. Marian dogma, saintly intercession, relics, and sacred images are treated as legitimate parts of Catholic devotional life when properly ordered to Christ. The atlas tags this chiefly as Marian Dogmatic Veneration. Mary receives strong dogmatic and devotional emphasis, and saintly intercession and sacred images are integrated into the Church's worshipping life."
+body_path = "briefs/positions/mary-saints-and-icons/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Veneration is distinguished from adoration"
+summary = "Catholic doctrine insists that honor given to Mary, saints, or images is not the worship owed to God alone."

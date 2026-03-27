@@ -1,0 +1,21 @@
+[position]
+id = "authority-revelation-baptist"
+topic_id = "authority-revelation"
+tradition_id = "baptist"
+authority_profile_id = "baptist"
+status = "confessional"
+family_ids = ["sola-scriptura"]
+basis_source_ids = ["baptist-faith-message-2000", "scripture-2-timothy-3", "founders-1689-holy-scriptures"]
+cross_source_ids = ["baptistboard-sola-scriptura", "james-white-sola-scriptura-video"]
+short_summary = "Baptists treat Scripture as the final authority for doctrine and practice, with confessions serving as subordinate summaries."
+medium_summary = "A Baptist explanation should start with Scripture, especially texts like 2 Timothy 3, and then treat confessions such as the Baptist Faith and Message or the 1689 as faithful but subordinate summaries of what the Bible teaches."
+body_path = "briefs/positions/authority-revelation/baptist.md"
+hot_nuance_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Confessional strength varies"
+summary = "Some Baptist bodies lean more confessionally, while others stress local church autonomy and minimal formal creed language."
+
+[[internal_nuances]]
+label = "Final authority, not no authority"
+summary = "A lot of Baptist argument is really about whether secondary authorities can be useful without becoming binding on the conscience."

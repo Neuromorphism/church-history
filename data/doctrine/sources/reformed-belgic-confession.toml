@@ -1,0 +1,9 @@
+[source]
+id = "reformed-belgic-confession"
+title = "The Belgic Confession"
+tradition_id = "reformed"
+type = "confession"
+authority_level = "historic-confession"
+url = "https://www.crcna.org/welcome/beliefs/confessions/belgic-confession"
+citation_hint = "Belgic Confession"
+notes = "Classic continental Reformed confession widely used across Reformed churches."

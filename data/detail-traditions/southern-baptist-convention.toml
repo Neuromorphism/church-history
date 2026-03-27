@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "sbc"
+name = "Southern Baptist Convention"
+short_name = "SBC"
+parent_tradition_id = "baptist"
+start_year = 1845
+kind = "denomination"
+description = "The largest Baptist body in the United States, combining strong confessional identity, mission agencies, seminaries, and congregational autonomy."
+origin_story = "The Southern Baptist Convention formed in 1845 and became one of the most institutionally influential Baptist bodies in modern American Protestantism."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinguishing lines are confessional strength, cooperation structures, and cultural influence inside Baptist life rather than a separate sacramental tradition."
+aliases = ["southern baptist", "southern baptist convention", "bfm", "sbc churches"]
+regions = ["united states", "south", "global missions"]
+

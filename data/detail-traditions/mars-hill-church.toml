@@ -1,0 +1,15 @@
+[detail_tradition]
+id = "mars-hill-church"
+name = "Mars Hill Church"
+short_name = "Mars Hill"
+parent_tradition_id = "congregationalist"
+start_year = 1996
+end_year = 2014
+kind = "church"
+description = "A Seattle-based multisite megachurch that became nationally influential in young, urban, Reformed evangelicalism before collapsing in 2014."
+origin_story = "Mars Hill Church was planted in Seattle in 1996 and grew quickly into one of the most visible and controversial American evangelical churches of its era."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Mars Hill was more a governance, tone, and ministry-culture phenomenon than a separate doctrinal family, though it pushed a strongly masculine and aggressively church-planting form of Reformed evangelicalism."
+aliases = ["mars hill", "mars hill seattle", "mark driscoll"]
+regions = ["united states", "seattle", "pacific northwest"]
+

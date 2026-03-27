@@ -1,0 +1,56 @@
+[context]
+id = "catholic-context"
+tradition_id = "catholic"
+origin_label = "Mediterranean episcopal church centered on Rome"
+origin_region_id = "europe"
+origin_note = "Catholic self-understanding anchors continuity in the apostolic church and the Roman see, while its concrete life spread outward through Latin, Eastern Catholic, missionary, and diasporic forms."
+continuity_label = "Claims direct visible continuity with the apostolic and conciliar church through Rome."
+continuity_strength = 0.98
+institution_type = "Global episcopal communion ordered around the papacy"
+worship_style = "Sacramental and liturgical, with strong ritual embodiment"
+descriptor_tags = ["papal", "sacramental", "liturgical", "global-communion", "magisterial"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.72
+note = "Large U.S. presence, but not the center of Catholic identity."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 1.0
+note = "Latin America is one of Catholicism's largest demographic and devotional centers."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.96
+note = "Rome, much of the Latin tradition, and a large share of Catholic institutional memory sit in Europe."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.62
+note = "Eastern Catholic churches preserve older regional continuities in communion with Rome."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.86
+note = "Catholicism has strong contemporary institutional and demographic weight across Africa."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.48
+note = "India includes ancient and modern Catholic expressions, including Syro-Malabar and Syro-Malankara churches."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.28
+note = "Catholicism is present in Korea but is not the dominant Christian organizing force in the current atlas."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.38
+note = "Catholic missions and diasporas matter in East Asia, though not as strongly as in Latin America or Europe."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.44
+note = "Catholicism is structurally present across Oceania through diocesan and missionary networks."

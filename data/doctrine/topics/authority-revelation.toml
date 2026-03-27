@@ -1,0 +1,10 @@
+[topic]
+id = "authority-revelation"
+title = "Authority, Revelation, Scripture, and Tradition"
+cluster = "authority"
+priority_band = "top-90-percent"
+core_question = "What is binding for Christian doctrine, and who may interpret it authoritatively?"
+why_it_matters = "This topic controls how every other doctrinal disagreement is argued and resolved."
+dominant_viewpoint_family_ids = ["sola-scriptura", "scripture-with-historic-formularies", "scripture-holy-tradition-conciliar", "scripture-tradition-magisterium"]
+heated_near_agreement_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+brief_path = "briefs/topics/authority-revelation.md"

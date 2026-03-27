@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-syriac"
+topic_id = "eucharist"
+tradition_id = "syriac"
+authority_profile_id = "syriac"
+status = "official"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["syriac-orthodox-patriarchate"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "The Syriac Orthodox Church teaches that the Eucharist truly gives Christ's body and blood in the sacramental mystery of the holy Qurbono."
+medium_summary = "Syriac Orthodoxy treats the Eucharist as more than symbol or ordinance. Christ is truly given in the sacrament, even though the church usually explains that reality through liturgical and mystical language rather than scholastic metaphysics."
+body_path = "briefs/positions/eucharist/syriac.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Holy Qurbono language"
+summary = "Syriac public language often emphasizes offering, mystery, and sanctification more than later Western explanatory categories."

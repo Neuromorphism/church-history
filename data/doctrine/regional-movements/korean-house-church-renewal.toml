@@ -1,0 +1,9 @@
+[movement]
+id = "korean-house-church-renewal"
+region_id = "korea"
+title = "Korean House-Church Renewal"
+summary = "A Korea-weighted view should surface house-church, cell-church, and revivalist currents that press church order toward smaller, discipling, highly participatory communities."
+tradition_ids = ["baptist"]
+topic_ids = ["church-order", "authority-revelation"]
+source_ids = []
+body_path = "briefs/regional-movements/korean-house-church-renewal.md"

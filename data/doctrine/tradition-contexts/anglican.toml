@@ -1,0 +1,56 @@
+[context]
+id = "anglican-context"
+tradition_id = "anglican"
+origin_label = "English Reformation church family with global provincial expansion"
+origin_region_id = "europe"
+origin_note = "Anglicanism begins in the English Reformation, then develops through national provinces, colonial expansion, missionary work, and later postcolonial realignment."
+continuity_label = "Claims continuity with the historic church through bishops, creeds, and common prayer, but not through a single universal magisterium."
+continuity_strength = 0.76
+institution_type = "Communion of autonomous provinces linked by common prayer and episcopal order"
+worship_style = "Liturgical and episcopal, with a wide range from low-church to Anglo-Catholic"
+descriptor_tags = ["communion", "episcopal", "prayer-book", "provincial", "via-media"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.76
+note = "The Episcopal Church and ACNA make North America an important modern Anglican theater."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.42
+note = "Anglican presence exists in Latin America but is not one of its largest centers."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.9
+note = "England remains the symbolic and institutional point of origin."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.24
+note = "There is Anglican presence in the Middle East, though not at the scale of Europe or Africa."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.94
+note = "Large, fast-growing Anglican provinces in Africa are central to current Anglican life and debate."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.46
+note = "South Asian Anglican and united-church continuities remain meaningful, though less dominant in the current atlas."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.22
+note = "Anglicanism is present in Korea but is not the main Christian organizing stream there."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.32
+note = "Anglican churches exist across East Asia, though with less demographic weight than in Africa or the English-speaking world."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.74
+note = "Australia, New Zealand, and Pacific Anglican life make Oceania a significant Anglican region."

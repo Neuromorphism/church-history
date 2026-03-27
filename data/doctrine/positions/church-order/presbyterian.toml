@@ -1,0 +1,17 @@
+[position]
+id = "church-order-presbyterian"
+topic_id = "church-order"
+tradition_id = "presbyterian"
+authority_profile_id = "presbyterian"
+status = "confessional"
+family_ids = ["presbyterial-connectional"]
+basis_source_ids = ["presbyterian-westminster-confession", "presbyterian-book-of-order"]
+cross_source_ids = []
+short_summary = "Presbyterianism is elder-led and court-governed through sessions, presbyteries, and assemblies rather than bishops or simple congregational autonomy."
+medium_summary = "Presbyterians place governance in ordained elders assembled in sessions, presbyteries, and general assemblies. The local church is vital, but it is not self-sufficient; broader courts have genuine authority in doctrine, discipline, and mission."
+body_path = "briefs/positions/church-order/presbyterian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Graded courts are constitutive"
+summary = "Presbyterian polity is neither episcopal nor purely congregational; it is ordered through elders and broader assemblies with real authority."

@@ -1,0 +1,18 @@
+[position]
+id = "church-state-and-establishment-moravian"
+topic_id = "church-state-and-establishment"
+tradition_id = "moravian"
+authority_profile_id = "moravian"
+status = "common-consensus"
+family_ids = ["plural-public-engagement"]
+basis_source_ids = ["moravian-ground-of-unity", "moravian-book-of-order"]
+cross_source_ids = ["scripture-romans-13", "scripture-acts-5"]
+short_summary = "Moravian Church is represented here as a tradition that normally expects the Church to shape public life and law through witness and persuasion inside a plural political order."
+medium_summary = "For Moravian Church, the atlas uses a synthesis that normally expects the Church to shape public life and law through witness and persuasion inside a plural political order. The church is not expected to withdraw from public responsibility, but neither is confessional establishment treated as necessary. The atlas tags this chiefly as Plural Public Engagement. The church should shape public life and law through witness and persuasion while operating inside a plural political order rather than a confessional state."
+body_path = "briefs/positions/church-state-and-establishment/moravian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Public theology without establishment"
+summary = "These traditions often advocate active moral witness while rejecting coercive or monopolistic church-state arrangements."

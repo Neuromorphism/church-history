@@ -1,0 +1,11 @@
+[topic]
+id = "canon-and-deuterocanon"
+title = "Canon, Deuterocanon, and the Shape of Scripture"
+cluster = "authority"
+priority_band = "wave-2"
+state = "active"
+core_question = "Which books belong to the Bible, how are the deuterocanonical books treated, and what role does church reception play in recognizing the canon?"
+why_it_matters = "Disagreement over canon sits underneath debates about authority, doctrine, liturgy, and the interpretive scope of the Church."
+dominant_viewpoint_family_ids = ["shorter-protestant-canon", "deuterocanonical-canon", "liturgical-broader-canon", "ethiopian-broader-canon"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/canon-and-deuterocanon.md"

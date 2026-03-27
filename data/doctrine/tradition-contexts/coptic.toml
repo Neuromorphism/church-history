@@ -1,0 +1,56 @@
+[context]
+id = "coptic-context"
+tradition_id = "coptic"
+origin_label = "Egyptian apostolic church centered on Alexandria"
+origin_region_id = "middle-east"
+origin_note = "The Coptic Orthodox Church roots its identity in the apostolic church of Alexandria, preserving a distinctive liturgical, monastic, and theological inheritance centered in Egypt and now carried globally."
+continuity_label = "Claims direct continuity with the apostolic and Alexandrian church through bishops, liturgy, and monastic inheritance."
+continuity_strength = 0.94
+institution_type = "Ancient episcopal church ordered through the pope of Alexandria, bishops, and holy synod"
+worship_style = "Liturgical, sacramental, ascetical, and deeply monastic in tone"
+descriptor_tags = ["alexandrian", "coptic", "episcopal", "liturgical", "monastic", "miaphysite"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.42
+note = "The Coptic diaspora has real visibility in North America."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.14
+note = "Smaller missionary and diaspora presence."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.32
+note = "Europe matters through diaspora and ecumenical presence."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 1.0
+note = "Egypt remains the spiritual and historical center of Coptic life."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.78
+note = "The church has substantial African presence through Egypt and surrounding mission fields."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.12
+note = "Limited direct presence compared with the Syriac and Malankara traditions."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.06
+note = "Very limited direct presence."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.08
+note = "Small diaspora presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.18
+note = "Diaspora communities exist but are not primary."

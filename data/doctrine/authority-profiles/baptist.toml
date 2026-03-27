@@ -1,0 +1,29 @@
+[profile]
+id = "baptist"
+tradition_id = "baptist"
+name = "Baptist Authority Profile"
+summary = "Baptist doctrine is formally grounded in Scripture, with confessions and statements of faith functioning as subordinate summaries rather than coequal authorities."
+primary_norm = "Scripture alone as the final authority, with confessions describing rather than ruling doctrine."
+cross_over_policy = "Church history, creeds, and external traditions may illuminate the discussion, but they do not outrank Scripture."
+official_status_ladder = ["scriptural-conviction", "confessional-standard", "common-baptist-consensus", "contested"]
+primary_source_order = ["scripture", "statement-of-faith", "confession", "resolution"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "The final authority for doctrine and practice."
+
+[[source_preferences]]
+type = "statement-of-faith"
+weight = "secondary"
+notes = "Useful for denominationally recognized summaries."
+
+[[source_preferences]]
+type = "resolution"
+weight = "informative"
+notes = "Can clarify current public stances but does not carry the same weight as Scripture."
+
+[[source_preferences]]
+type = "historical"
+weight = "informative"
+notes = "Helpful for comparison and context."

@@ -1,0 +1,21 @@
+[position]
+id = "church-order-pentecostal"
+topic_id = "church-order"
+tradition_id = "pentecostal"
+authority_profile_id = "pentecostal"
+status = "common-consensus"
+family_ids = ["apostolic-networked"]
+basis_source_ids = ["pentecostal-assemblies-of-god-fundamental-truths", "pentecostal-foursquare-beliefs"]
+cross_source_ids = []
+short_summary = "Pentecostal churches usually organize around local congregations with strong pastoral leadership and wider fellowship structures rather than historic episcopacy."
+medium_summary = "Pentecostal church order is usually free-church in instinct: the gathered congregation matters, pastors and elders exercise real authority, and denominational or apostolic networks provide oversight without grounding legitimacy in historic episcopal succession."
+body_path = "briefs/positions/church-order/pentecostal.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Superintendents and apostles are real, but not sacramental bishops"
+summary = "Many Pentecostal bodies have district superintendents, bishops, or apostolic leaders, yet they usually do not defend those offices with the same historic-succession claims made by Catholic or Orthodox communions."
+
+[[internal_nuances]]
+label = "Charismatic gifting shapes leadership"
+summary = "Pentecostal leadership is often justified by calling, fruit, and gifting as much as by formal office."

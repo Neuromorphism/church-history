@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-anglican"
+topic_id = "authority-revelation"
+tradition_id = "anglican"
+authority_profile_id = "anglican"
+status = "confessional"
+family_ids = ["scripture-with-historic-formularies"]
+basis_source_ids = ["thirty-nine-articles", "chicago-lambeth-quadrilateral"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Anglicanism treats Scripture as primary while reading it through the creeds, historic formularies, and liturgical inheritance of the Church."
+medium_summary = "Anglicanism does not usually treat tradition as a second revelation-stream. It treats Scripture as the ground, the creeds as the Church's received summary, and reason as the discipline that helps the Church read faithfully."
+body_path = "briefs/positions/authority-revelation/anglican.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Province-level diversity"
+summary = "Some Anglican provinces and parties speak more confessionally, while others stress a broader communion and liturgical identity."

@@ -1,0 +1,31 @@
+topic_id = "liturgy-calendar-and-sacred-space"
+
+[[families]]
+id = "historic-liturgy-and-calendar"
+label = "Historic Liturgy and Calendar"
+summary = "Worship is ordered through inherited liturgy, a church calendar, ritual gesture, feast/fast cycles, and a strong sense of sacred space."
+covers_most_responses = true
+
+[[families]]
+id = "prayer-book-and-seasonal-structure"
+label = "Prayer Book and Seasonal Structure"
+summary = "Worship retains set forms, seasons, and lectionary structure, but with more elasticity and local adaptation than fully fixed ancient liturgies."
+covers_most_responses = true
+
+[[families]]
+id = "free-church-word-centered"
+label = "Free Church / Word Centered"
+summary = "Worship centers on preaching, prayer, song, and ordinances without requiring a fixed liturgical calendar or sacred-space ontology."
+covers_most_responses = true
+
+[[families]]
+id = "charismatic-expressive-worship"
+label = "Charismatic / Expressive Worship"
+summary = "Worship expects spontaneity, testimony, extended song, prayer ministry, and visible spiritual response alongside or above fixed liturgical structure."
+covers_most_responses = true
+
+[[families]]
+id = "meeting-and-silence-centered"
+label = "Meeting and Silence Centered"
+summary = "Worship is ordered around gathered waiting, silence, discernment, and simple forms rather than formal liturgy or performance-led services."
+covers_most_responses = false

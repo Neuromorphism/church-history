@@ -1,0 +1,18 @@
+[position]
+id = "marriage-sexuality-and-gender-anabaptist"
+topic_id = "marriage-sexuality-and-gender"
+tradition_id = "anabaptist"
+authority_profile_id = "anabaptist"
+status = "confessional"
+family_ids = ["historic-marriage-and-chastity"]
+basis_source_ids = ["anabaptist-dordrecht-confession", "anabaptist-mennonite-usa-confession"]
+cross_source_ids = ["scripture-genesis-2", "scripture-matthew-19"]
+short_summary = "Anabaptist/Mennonite Churches is represented here as a tradition that retains the historic Christian sexual ethic centered on man-woman marriage and chastity outside marriage."
+medium_summary = "For Anabaptist/Mennonite Churches, the atlas uses a synthesis that retains the historic Christian sexual ethic centered on man-woman marriage and chastity outside marriage. The tradition may vary pastorally, but it does not ordinarily revise the underlying moral pattern itself. The atlas tags this chiefly as Historic Marriage and Chastity. Marriage is man-woman covenant, celibacy outside marriage is required, and the tradition keeps the older Christian sexual ethic substantially intact."
+body_path = "briefs/positions/marriage-sexuality-and-gender/anabaptist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Moral theology is tied to creation and holiness"
+summary = "The ethic is usually defended through creation order, discipleship, and the church’s continuity with historic Christian teaching."

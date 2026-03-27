@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-methodist"
+topic_id = "authority-revelation"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["scripture-with-historic-formularies"]
+basis_source_ids = ["methodist-articles-of-religion"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Methodism treats Scripture as the decisive norm while reading it through Wesleyan doctrinal standards, creeds, and disciplined reflection."
+medium_summary = "Methodists do not place church tradition beside Scripture as a second revelation-stream. They do insist that Scripture is ordinarily read inside the Church, through the creeds, doctrinal standards, worship, and the Wesleyan habit of practical divinity."
+body_path = "briefs/positions/authority-revelation/methodist.md"
+hot_nuance_ids = ["derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Quadrilateral shorthand"
+summary = "Modern Methodists often speak of Scripture, tradition, reason, and experience together, but classical Methodist doctrine still treats Scripture as the norming source."

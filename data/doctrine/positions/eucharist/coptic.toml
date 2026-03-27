@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-coptic"
+topic_id = "eucharist"
+tradition_id = "coptic"
+authority_profile_id = "coptic"
+status = "official"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["coptic-orthodox-metropolis"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "The Coptic Orthodox Church teaches that the Eucharist is truly the body and blood of Christ, received sacramentally in the divine liturgy."
+medium_summary = "Coptic doctrine does not treat communion as a bare memorial. It teaches real sacramental participation in Christ's body and blood, usually explained through worship and mystery rather than scholastic definition."
+body_path = "briefs/positions/eucharist/coptic.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Sacrifice and sanctification"
+summary = "Coptic Eucharistic language often joins real presence to sacrificial remembrance, thanksgiving, and sanctification."

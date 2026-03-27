@@ -1,0 +1,18 @@
+[position]
+id = "salvation-justification-anabaptist"
+topic_id = "salvation-justification"
+tradition_id = "anabaptist"
+authority_profile_id = "anabaptist"
+status = "confessional"
+family_ids = ["holiness-new-life-emphasis"]
+basis_source_ids = ["anabaptist-dordrecht-confession", "anabaptist-mennonite-usa-confession"]
+cross_source_ids = ["scripture-romans-3", "scripture-ephesians-2"]
+short_summary = "Anabaptist/Mennonite Churches is represented here as a tradition that treats salvation as wholly rooted in Christ while strongly stressing discipleship, obedience, and a transformed community."
+medium_summary = "For Anabaptist/Mennonite Churches, the atlas uses a synthesis that treats salvation as wholly rooted in Christ while strongly stressing discipleship, obedience, and a transformed community. Anabaptist speech often resists purely abstract forensic formulas if they appear detached from embodied following of Jesus. The atlas tags this chiefly as Holiness / New Life Emphasis. Justification, new birth, sanctification, assurance, and holy living are tightly linked in the believer's ongoing discipleship."
+body_path = "briefs/positions/salvation-justification/anabaptist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Faith shows itself in visible obedience"
+summary = "The tradition commonly ties the truth of saving faith to repentance, church discipline, and concrete discipleship."

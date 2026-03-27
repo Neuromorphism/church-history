@@ -1,0 +1,18 @@
+[position]
+id = "church-state-and-establishment-quaker"
+topic_id = "church-state-and-establishment"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["free-church-separation"]
+basis_source_ids = ["quaker-faith-and-practice"]
+cross_source_ids = ["scripture-romans-13", "scripture-acts-5"]
+short_summary = "Religious Society of Friends is represented here as a tradition that normally insists on institutional separation between church and state and treats faith as properly voluntary rather than coercively established."
+medium_summary = "For Religious Society of Friends, the atlas uses a synthesis that normally insists on institutional separation between church and state and treats faith as properly voluntary rather than coercively established. Religious liberty and non-establishment are usually treated as theological goods rather than as reluctant political compromises. The atlas tags this chiefly as Free Church Separation. Church and state should remain institutionally separate, with religious liberty and voluntary faith protected from coercive establishment."
+body_path = "briefs/positions/church-state-and-establishment/quaker.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Freedom of conscience is central"
+summary = "Free-church traditions often connect separationism to the conviction that faith cannot be produced by civil power."

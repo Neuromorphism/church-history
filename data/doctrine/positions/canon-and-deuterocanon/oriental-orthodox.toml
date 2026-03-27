@@ -1,0 +1,18 @@
+[position]
+id = "canon-and-deuterocanon-oriental-orthodox"
+topic_id = "canon-and-deuterocanon"
+tradition_id = "oriental-orthodox"
+authority_profile_id = "oriental-orthodox"
+status = "common-consensus"
+family_ids = ["liturgical-broader-canon"]
+basis_source_ids = ["coptic-orthodox-metropolis"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Oriental Orthodox Churches is represented here as a tradition that receives the canon through liturgical and ecclesial usage, often with broader or more flexible patterns than the standard Protestant list."
+medium_summary = "For Oriental Orthodox Churches, the atlas uses a synthesis that receives the canon through liturgical and ecclesial usage, often with broader or more flexible patterns than the standard Protestant list. The practical force of books can be shaped as much by inherited worshipping use as by a sharply polemical canon boundary. The atlas tags this chiefly as Liturgical Broader Canon. The canon is received through church usage and liturgical inheritance, sometimes with distinctions between books more pronounced in practice than in polemical enumeration."
+body_path = "briefs/positions/canon-and-deuterocanon/oriental-orthodox.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Usage can be broader than modern apologetic shorthand"
+summary = "Eastern and ancient traditions often speak of canon with more liturgical texture than later Western confessional polemics."

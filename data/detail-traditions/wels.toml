@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "wels"
+name = "Wisconsin Evangelical Lutheran Synod"
+short_name = "WELS"
+parent_tradition_id = "lutheran"
+start_year = 1850
+kind = "denomination"
+description = "A confessional Lutheran body known for strong doctrinal discipline, catechetical continuity, and conservative church practice."
+origin_story = "WELS grew out of nineteenth-century confessional Lutheran immigration and remains one of the largest conservative Lutheran synods in the United States."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions within Lutheranism are primarily about fellowship discipline, confessional strictness, and church practice, not a different Lutheran dogmatic system."
+aliases = ["wisconsin synod", "wisconsin evangelical lutheran synod", "wels lutheran"]
+regions = ["united states", "upper midwest"]
+

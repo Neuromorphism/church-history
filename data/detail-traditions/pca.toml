@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "pca"
+name = "Presbyterian Church in America"
+short_name = "PCA"
+parent_tradition_id = "presbyterian"
+start_year = 1973
+kind = "denomination"
+description = "A major conservative Presbyterian denomination in North America rooted in Westminster standards, elder rule, and church planting."
+origin_story = "The PCA formed in 1973 and became one of the most visible conservative Presbyterian bodies in the English-speaking world."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences within Presbyterianism are mainly confessional strictness, social posture, and institutional alignment rather than a different doctrine of the church or sacraments."
+aliases = ["presbyterian church in america", "pca presbyterian"]
+regions = ["united states", "south", "church planting networks"]
+

@@ -1,0 +1,17 @@
+[position]
+id = "church-order-waldensian"
+topic_id = "church-order"
+tradition_id = "waldensian"
+authority_profile_id = "waldensian"
+status = "confessional"
+family_ids = ["presbyterial-connectional"]
+basis_source_ids = ["waldensian-structure", "waldensian-confession-of-faith"]
+cross_source_ids = []
+short_summary = "Waldensian church life is synodal and pastor-elder ordered rather than episcopal."
+medium_summary = "The Waldensian church is not governed by bishops in apostolic succession. It is ordered through assemblies, synods, ministers, and elders in a Protestant, representative structure that sits closer to Reformed polity than to pure local autonomy."
+body_path = "briefs/positions/church-order/waldensian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Synodal, not purely local"
+summary = "Waldensian order is representative and synodal, with ministers, elders, and assemblies sharing in governance."

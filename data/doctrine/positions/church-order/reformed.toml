@@ -1,0 +1,17 @@
+[position]
+id = "church-order-reformed"
+topic_id = "church-order"
+tradition_id = "reformed"
+authority_profile_id = "reformed"
+status = "confessional"
+family_ids = ["presbyterial-connectional"]
+basis_source_ids = ["reformed-belgic-confession"]
+cross_source_ids = []
+short_summary = "Reformed churches reject episcopal succession as necessary and ordinarily govern through elders, consistories, classes, and synods."
+medium_summary = "Classic Reformed church order is not episcopal, but neither is it simply atomized local autonomy. It is usually elder-led and connectional, with broader assemblies exercising real authority through consistories, classes, and synods."
+body_path = "briefs/positions/church-order/reformed.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Connectional rather than purely local"
+summary = "Continental Reformed churches ordinarily expect consistories, classes, and synods to share in governance and discipline."

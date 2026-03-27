@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "efca"
+name = "Evangelical Free Church of America"
+short_name = "EFCA"
+parent_tradition_id = "congregationalist"
+start_year = 1950
+kind = "denomination"
+description = "A U.S. evangelical free-church denomination with congregational polity, Scandinavian pietist roots, and a broad non-creedal evangelical identity."
+origin_story = "The EFCA formed through the merger of Scandinavian immigrant free-church associations in the United States and reflects free-church, revivalist, and congregational instincts."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "It is not a wholly separate confessional family so much as a modern evangelical free-church expression with stronger parachurch and low-church instincts."
+aliases = ["evangelical free church of america", "evangelical free", "efc", "efca church"]
+regions = ["united states", "midwest", "diaspora"]

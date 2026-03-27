@@ -1,0 +1,21 @@
+[position]
+id = "church-order-anabaptist"
+topic_id = "church-order"
+tradition_id = "anabaptist"
+authority_profile_id = "anabaptist"
+status = "confessional"
+family_ids = ["congregational-free-church"]
+basis_source_ids = ["anabaptist-mennonite-usa-confession", "anabaptist-dordrecht-confession"]
+cross_source_ids = []
+short_summary = "Anabaptists ordinarily center church order in the disciplined gathered congregation rather than in episcopal hierarchy."
+medium_summary = "Anabaptist church order is free-church in structure and covenantal in instinct. Congregations receive members, practice discipline, appoint ministers, and live as a visible discipleship community without a bishop-centered sacramental chain of command."
+body_path = "briefs/positions/church-order/anabaptist.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Discipline is ecclesiology"
+summary = "Church order is not just administration; accountability, reconciliation, and visible holiness are part of what the church is."
+
+[[internal_nuances]]
+label = "Conference authority exists but is not episcopal"
+summary = "Many Anabaptist bodies have conferences or broader fellowships, but they generally function through covenantal accountability rather than bishop-centered jurisdiction."

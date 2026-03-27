@@ -1,0 +1,21 @@
+[position]
+id = "eucharist-quaker"
+topic_id = "eucharist"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["non-observance-spiritual-communion"]
+basis_source_ids = ["quaker-faith-and-practice", "scripture-john-6"]
+cross_source_ids = ["scripture-1-corinthians-11"]
+short_summary = "Quakers have usually treated communion as spiritual participation in Christ and therefore have often declined to require an outward sacramental meal."
+medium_summary = "Classical Friends teaching does not center Christian worship on an outward Eucharistic rite. The dominant Quaker instinct is that true communion is inward and continual in Christ, which is why many Friends bodies have historically declined sacramental observance even while affirming real fellowship with Christ and one another."
+body_path = "briefs/positions/eucharist/quaker.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Outward ordinances often set aside"
+summary = "Many Friends interpret the substance of communion spiritually and therefore do not require a recurring ritual meal."
+
+[[internal_nuances]]
+label = "Some Friends do practice communion"
+summary = "Not all Quaker branches handle this identically; some programmed or evangelical Friends retain outward observance."

@@ -1,0 +1,18 @@
+[position]
+id = "church-state-and-establishment-catholic"
+topic_id = "church-state-and-establishment"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["integral-or-established-church", "plural-public-engagement"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-romans-13", "scripture-acts-5"]
+short_summary = "Roman Catholic Church is represented here as a tradition that carries a long memory of public Christian order while also teaching strong modern language about religious liberty and public witness inside plural society."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that carries a long memory of public Christian order while also teaching strong modern language about religious liberty and public witness inside plural society. The tension between older establishment instincts and modern conciliar teaching is part of the living Catholic discussion here. The atlas tags this chiefly as Integral or Established Church and Plural Public Engagement. Church and civil order are seen as naturally interrelated, and some form of legal privilege, establishment, or explicit public Christian order is treated positively. The church should shape public life and law through witness and persuasion while operating inside a plural political order rather than a confessional state."
+body_path = "briefs/positions/church-state-and-establishment/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "History and current doctrine both matter"
+summary = "Catholic social thought cannot be reduced either to medieval confessional state models or to bare privatized religion."

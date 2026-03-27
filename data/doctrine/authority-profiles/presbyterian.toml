@@ -1,0 +1,24 @@
+[profile]
+id = "presbyterian"
+tradition_id = "presbyterian"
+name = "Presbyterian Authority Profile"
+summary = "Presbyterian doctrine is normed by Scripture and articulated through Westminster standards and elder-governed church order."
+primary_norm = "Holy Scripture as the only infallible rule of faith and practice, confessed through Westminster standards and embodied in presbyterial order."
+cross_over_policy = "Biblical proof remains decisive, but summaries should sound recognizably Westminster and presbyterial rather than generically Protestant."
+official_status_ladder = ["scriptural-rule", "confessional-standard", "church-order-standard", "denominational-interpretation"]
+primary_source_order = ["scripture", "historic-confession", "church-order", "catechism"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Presbyterianism explicitly subordinates all standards to Scripture."
+
+[[source_preferences]]
+type = "confession"
+weight = "primary"
+notes = "The Westminster standards are the classic doctrinal benchmark."
+
+[[source_preferences]]
+type = "church-order"
+weight = "secondary"
+notes = "Polity matters because Presbyterian doctrine is embodied through graded courts and ordained eldership."

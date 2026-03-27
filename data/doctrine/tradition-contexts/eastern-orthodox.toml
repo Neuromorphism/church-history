@@ -1,0 +1,56 @@
+[context]
+id = "eastern-orthodox-context"
+tradition_id = "eastern-orthodox"
+origin_label = "Ancient conciliar church of the eastern patriarchates"
+origin_region_id = "middle-east"
+origin_note = "Eastern Orthodox self-understanding anchors continuity in the apostolic and conciliar church, especially through the Byzantine and eastern patriarchal inheritance carried into many autocephalous churches."
+continuity_label = "Claims direct sacramental and episcopal continuity with the apostolic and ecumenical church."
+continuity_strength = 0.97
+institution_type = "Autocephalous episcopal communion held together by shared faith, sacraments, and conciliar memory"
+worship_style = "Strongly liturgical and sacramental, with doctrine embedded in prayer and ascetical life"
+descriptor_tags = ["conciliar", "liturgical", "patristic", "sacramental", "autocephalous-communion"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.36
+note = "Orthodox jurisdictions are present in the U.S., but American life is not the center of Eastern Orthodox identity."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.14
+note = "Orthodox presence exists in Latin America, but remains comparatively limited."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.96
+note = "Much of modern Orthodox institutional life and many major jurisdictions are centered in Europe."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.88
+note = "The ancient patriarchates and much of the earliest Orthodox inheritance are rooted in the eastern Mediterranean and Near East."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.28
+note = "Orthodox mission presence exists in Africa, though not at the same scale as Europe or the historic patriarchates."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.18
+note = "India connects more strongly to Oriental and Saint Thomas inheritances than to Eastern Orthodoxy proper."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.12
+note = "Eastern Orthodox presence exists but remains relatively small in Korea."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.22
+note = "Russian, Greek, and mission-linked Orthodox communities create a real but secondary East Asian presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.24
+note = "Orthodox diaspora jurisdictions give the tradition a continuing presence in Oceania."

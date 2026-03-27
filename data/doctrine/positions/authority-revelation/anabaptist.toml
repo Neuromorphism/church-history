@@ -1,0 +1,21 @@
+[position]
+id = "authority-revelation-anabaptist"
+topic_id = "authority-revelation"
+tradition_id = "anabaptist"
+authority_profile_id = "anabaptist"
+status = "confessional"
+family_ids = ["sola-scriptura"]
+basis_source_ids = ["anabaptist-mennonite-usa-confession", "anabaptist-dordrecht-confession", "scripture-2-timothy-3"]
+cross_source_ids = []
+short_summary = "Anabaptists treat Scripture as the decisive authority, read through obedience to Jesus in the gathered church."
+medium_summary = "Anabaptist doctrine starts with Scripture and expects that reading to issue in visible discipleship. Historic confessions matter, but they are subordinate to the Bible and are usually read through a strong christocentric and communal lens."
+body_path = "briefs/positions/authority-revelation/anabaptist.md"
+hot_nuance_ids = ["sola-scriptura-final-rule", "derived-authority-of-confessions"]
+
+[[internal_nuances]]
+label = "Christocentric reading"
+summary = "Anabaptist interpretation often emphasizes the teaching and example of Jesus as the clearest center of how Scripture is read."
+
+[[internal_nuances]]
+label = "Communal discernment"
+summary = "The Bible is not treated as a merely private possession; the gathered church tests interpretation through accountable discipleship."

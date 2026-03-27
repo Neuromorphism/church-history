@@ -1,0 +1,7 @@
+[note]
+id = "eucharistic-presence-language"
+topic_id = "eucharist"
+title = "Presence Language"
+summary = "Most of the real conflict is not whether Christ is somehow present, but how that presence should be described and whether the church should use sacrificial or metaphysical language."
+position_ids = ["eucharist-catholic", "eucharist-anglican"]
+body_path = "briefs/near-agreements/eucharistic-presence-language.md"

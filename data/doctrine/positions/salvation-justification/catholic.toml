@@ -1,0 +1,18 @@
+[position]
+id = "salvation-justification-catholic"
+topic_id = "salvation-justification"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["sacramental-transformative-justification"]
+basis_source_ids = ["catechism-catholic-church", "dei-verbum"]
+cross_source_ids = ["scripture-romans-3", "scripture-ephesians-2"]
+short_summary = "Roman Catholic Church is represented here as a tradition that describes justification as both forensic and transformative, ordinarily located inside the sacramental life of the Church."
+medium_summary = "For Roman Catholic Church, the atlas uses a synthesis that describes justification as both forensic and transformative, ordinarily located inside the sacramental life of the Church. Grace is primary throughout, but Catholic explanation resists severing justification from renewal, sanctification, and ecclesial participation. The atlas tags this chiefly as Sacramental / Transformative Justification. Justification includes real inner renewal and is ordinarily discussed within the Church's sacramental and ecclesial life."
+body_path = "briefs/positions/salvation-justification/catholic.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Grace is not mere external imputation"
+summary = "Catholic doctrine insists that God really changes the justified person rather than only declaring a status over against unchanged interior life."

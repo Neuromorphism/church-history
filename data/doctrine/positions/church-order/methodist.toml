@@ -1,0 +1,17 @@
+[position]
+id = "church-order-methodist"
+topic_id = "church-order"
+tradition_id = "methodist"
+authority_profile_id = "methodist"
+status = "confessional"
+family_ids = ["connexional-conference"]
+basis_source_ids = ["methodist-articles-of-religion"]
+cross_source_ids = []
+short_summary = "Methodist churches are ordinarily ordered through connexional structures with bishops or equivalent superintendents, conferences, and disciplined oversight."
+medium_summary = "Methodist polity is not pure congregationalism. Ministry and discipline are joined across conferences and connexions, with ordained oversight extending beyond the local church even where succession language is more muted than in Anglican or Catholic settings."
+body_path = "briefs/positions/church-order/methodist.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Episcopacy without strong succession claims"
+summary = "Methodists usually retain bishops or superintendent equivalents, but they do not generally make apostolic succession the center of their ecclesiology."

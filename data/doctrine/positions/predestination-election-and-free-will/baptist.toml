@@ -1,0 +1,18 @@
+[position]
+id = "predestination-election-and-free-will-baptist"
+topic_id = "predestination-election-and-free-will"
+tradition_id = "baptist"
+authority_profile_id = "baptist"
+status = "confessional"
+family_ids = ["mystery-and-pastoral-reserve"]
+basis_source_ids = ["baptist-faith-message-2000", "founders-1689-holy-scriptures"]
+cross_source_ids = ["scripture-romans-9", "scripture-ephesians-1"]
+short_summary = "Baptist Churches is represented here as a tradition that usually resists over-systematizing election and free will, preferring biblical and pastoral language over a tight metaphysical scheme."
+medium_summary = "For Baptist Churches, the atlas uses a synthesis that usually resists over-systematizing election and free will, preferring biblical and pastoral language over a tight metaphysical scheme. The doctrine may be affirmed in principle, but it is rarely made the dominant organizing lens for salvation as a whole. The atlas tags this chiefly as Mystery and Pastoral Reserve. The tradition resists over-systematizing election, preferring biblical language, practical discipleship, and pastoral caution over a tight metaphysical scheme."
+body_path = "briefs/positions/predestination-election-and-free-will/baptist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Restraint is part of the position"
+summary = "Some traditions deliberately keep the language of mystery or reserve to avoid theological overreach on predestination."

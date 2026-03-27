@@ -1,0 +1,11 @@
+[topic]
+id = "salvation-justification"
+title = "Salvation, Justification, and Sanctification"
+cluster = "salvation"
+priority_band = "next-wave"
+state = "active"
+core_question = "How are sinners made right with God, what role do faith and works play, and how are justification and sanctification related?"
+why_it_matters = "This topic drives some of the sharpest Protestant-Catholic-Orthodox disagreements and also many of the fiercest internal Protestant debates."
+dominant_viewpoint_family_ids = ["forensic-justification-by-faith", "sacramental-transformative-justification", "synergistic-theosis", "holiness-new-life-emphasis"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/salvation-justification.md"

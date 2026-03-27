@@ -1,0 +1,56 @@
+[context]
+id = "moravian-context"
+tradition_id = "moravian"
+origin_label = "Bohemian Brethren renewed through Herrnhut and the worldwide Unity"
+origin_region_id = "europe"
+origin_note = "Moravian identity combines older Unitas Fratrum roots with the Herrnhut renewal, missionary energy, and an irenic, Christ-centered doctrinal style."
+continuity_label = "Claims continuity with the ancient Unity while accepting a renewed eighteenth-century form."
+continuity_strength = 0.84
+institution_type = "Worldwide episcopal-synodical communion with strong provincial life"
+worship_style = "Liturgical, hymn-rich, Christ-centered, and mission-minded"
+descriptor_tags = ["moravian", "pietist", "episcopal", "irenic", "missionary"]
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.92
+note = "The Unitas Fratrum arose from Bohemian and Herrnhut roots in Europe."
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.78
+note = "The Moravian Church has a notable institutional footprint in the United States."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.34
+note = "Mission history gives Moravianism a real but secondary Latin American presence."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.08
+note = "Not a major Moravian center."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.82
+note = "The worldwide Moravian Church has significant African membership and witness."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.16
+note = "Some mission presence, but not a central organizing region."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.05
+note = "Minimal Moravian concentration."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.08
+note = "Missionary history matters more than current demographic center."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.1
+note = "Only limited presence."

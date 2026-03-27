@@ -1,0 +1,18 @@
+[position]
+id = "liturgy-calendar-and-sacred-space-lutheran"
+topic_id = "liturgy-calendar-and-sacred-space"
+tradition_id = "lutheran"
+authority_profile_id = "lutheran"
+status = "confessional"
+family_ids = ["prayer-book-and-seasonal-structure"]
+basis_source_ids = ["lutheran-augsburg-confession", "lutheran-small-catechism"]
+cross_source_ids = ["scripture-acts-2", "scripture-1-corinthians-14"]
+short_summary = "Lutheran Churches is represented here as a tradition that typically retains structured worship, seasonal rhythm, and lectionary or prayer-book patterns without the same degree of liturgical fixity as older rites."
+medium_summary = "For Lutheran Churches, the atlas uses a synthesis that typically retains structured worship, seasonal rhythm, and lectionary or prayer-book patterns without the same degree of liturgical fixity as older rites. The church year matters, but local adaptation and denominational variety are more pronounced than in the ancient liturgical communions. The atlas tags this chiefly as Prayer Book and Seasonal Structure. Worship retains set forms, seasons, and lectionary structure, but with more elasticity and local adaptation than fully fixed ancient liturgies."
+body_path = "briefs/positions/liturgy-calendar-and-sacred-space/lutheran.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Form and flexibility coexist"
+summary = "Prayer-book and seasonal traditions usually keep structured worship while allowing substantial local or denominational adaptation."

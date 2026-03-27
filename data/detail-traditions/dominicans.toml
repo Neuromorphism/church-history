@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "dominicans"
+name = "Order of Preachers"
+short_name = "Dominicans"
+parent_tradition_id = "catholic"
+start_year = 1216
+kind = "order"
+description = "A major Catholic order known for preaching, theological study, intellectual formation, and doctrinal clarity."
+origin_story = "The Dominicans were founded in the early thirteenth century and became one of the most influential teaching and preaching orders in Catholic history."
+doctrinal_difference = "none"
+doctrinal_difference_note = "Dominicans are fully Catholic in doctrine; their differences are in charism, intellectual tradition, and pastoral emphasis, not in dogma."
+aliases = ["order of preachers", "dominican order", "op"]
+regions = ["global", "europe", "united states"]
+

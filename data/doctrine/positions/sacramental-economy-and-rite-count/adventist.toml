@@ -1,0 +1,18 @@
+[position]
+id = "sacramental-economy-and-rite-count-adventist"
+topic_id = "sacramental-economy-and-rite-count"
+tradition_id = "adventist"
+authority_profile_id = "adventist"
+status = "official"
+family_ids = ["two-ordinances-free-church"]
+basis_source_ids = ["adventist-fundamental-beliefs", "adventist-lords-supper"]
+cross_source_ids = ["scripture-james-5", "scripture-john-20"]
+short_summary = "Adventist Churches is represented here as a tradition that ordinarily treats baptism and the Lord’s Supper as commanded ordinances rather than as a larger sacramental economy."
+medium_summary = "For Adventist Churches, the atlas uses a synthesis that ordinarily treats baptism and the Lord’s Supper as commanded ordinances rather than as a larger sacramental economy. Other church actions can still be meaningful, but grace is not commonly described as attached to a wide set of rites in the stronger sacramental sense. The atlas tags this chiefly as Two Ordinances / Free Church. Baptism and the Lord's Supper are ordinances of obedience rather than sacramental channels in a strong ontological sense."
+body_path = "briefs/positions/sacramental-economy-and-rite-count/adventist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "The rite count expresses a broader theology"
+summary = "Reducing the number of ordinances usually accompanies a more cautious view of sacramental mediation as such."

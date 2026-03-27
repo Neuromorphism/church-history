@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-congregationalist"
+topic_id = "eucharist"
+tradition_id = "congregationalist"
+authority_profile_id = "congregationalist"
+status = "common-consensus"
+family_ids = ["spiritual-real-presence", "memorialist"]
+basis_source_ids = ["congregationalist-savoy-declaration", "congregationalist-cccc-statement"]
+cross_source_ids = ["scripture-1-corinthians-11"]
+short_summary = "Congregationalists historically leaned Reformed on the Supper, but modern congregational practice often ranges from spiritual-presence language to a simpler memorial emphasis."
+medium_summary = "Classic Congregationalism inherited a Reformed doctrine of communion rather than a bare ordinance theory. In modern congregational life, however, the Lord's Supper is often described more simply, so the tradition now includes both spiritual-real-presence and memorialist speech."
+body_path = "briefs/positions/eucharist/congregationalist.md"
+hot_nuance_ids = ["spiritual-presence-language", "symbol-vs-ordinance"]
+
+[[internal_nuances]]
+label = "Historic doctrine and modern breadth"
+summary = "Older Congregational confessions sound more classically Reformed than much present-day congregational public language."

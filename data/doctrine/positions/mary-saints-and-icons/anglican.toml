@@ -1,0 +1,18 @@
+[position]
+id = "mary-saints-and-icons-anglican"
+topic_id = "mary-saints-and-icons"
+tradition_id = "anglican"
+authority_profile_id = "anglican"
+status = "confessional"
+family_ids = ["honor-with-restraint"]
+basis_source_ids = ["thirty-nine-articles", "chicago-lambeth-quadrilateral"]
+cross_source_ids = ["scripture-luke-1", "scripture-hebrews-12"]
+short_summary = "Anglican Communion is represented here as a tradition that typically honors Mary and the saints historically or liturgically while remaining cautious about invocation, dogmatic expansion, or stronger devotional development."
+medium_summary = "For Anglican Communion, the atlas uses a synthesis that typically honors Mary and the saints historically or liturgically while remaining cautious about invocation, dogmatic expansion, or stronger devotional development. The tradition may retain feasts, creedal honor, or memory language without embracing the fuller Catholic or Orthodox devotional grammar. The atlas tags this chiefly as Honor With Restraint. Mary and the saints may be honored historically or liturgically, but invocation, dogmatic expansion, or image devotion is handled with marked caution."
+body_path = "briefs/positions/mary-saints-and-icons/anglican.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Historical honor does not necessarily imply invocation"
+summary = "These traditions often preserve older Christian memory while resisting prayer to saints or intensive image devotion."

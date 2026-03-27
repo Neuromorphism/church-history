@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-lutheran"
+topic_id = "eucharist"
+tradition_id = "lutheran"
+authority_profile_id = "lutheran"
+status = "confessional"
+family_ids = ["corporeal-real-presence"]
+basis_source_ids = ["lutheran-augsburg-confession", "lutheran-small-catechism"]
+cross_source_ids = ["scripture-1-corinthians-11", "scripture-john-6"]
+short_summary = "Lutheranism teaches that Christ's true body and blood are really given in the Supper, while rejecting transubstantiation as a required explanation."
+medium_summary = "Lutheran doctrine insists that communicants truly receive Christ's body and blood in the Eucharist. The elements remain bread and wine, but Christ is not merely symbolized; he is really given according to his promise."
+body_path = "briefs/positions/eucharist/lutheran.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Against both memorialism and transubstantiation"
+summary = "Lutheran teaching rejects reducing the Supper to a bare memorial and also resists binding consciences to the Roman explanation of the change."

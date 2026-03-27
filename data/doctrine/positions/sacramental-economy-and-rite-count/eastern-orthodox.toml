@@ -1,0 +1,18 @@
+[position]
+id = "sacramental-economy-and-rite-count-eastern-orthodox"
+topic_id = "sacramental-economy-and-rite-count"
+tradition_id = "eastern-orthodox"
+authority_profile_id = "eastern-orthodox"
+status = "common-consensus"
+family_ids = ["holy-mysteries-open-count"]
+basis_source_ids = ["eastern-orthodox-oca-orthodox-faith", "eastern-orthodox-oca-tradition"]
+cross_source_ids = ["scripture-james-5", "scripture-john-20"]
+short_summary = "Eastern Orthodox Church is represented here as a tradition that clearly treats the Church’s rites as holy mysteries while speaking less rigidly about fixing their number in a Western scholastic mode."
+medium_summary = "For Eastern Orthodox Church, the atlas uses a synthesis that clearly treats the Church’s rites as holy mysteries while speaking less rigidly about fixing their number in a Western scholastic mode. The sacramental world is broad and real, but the emphasis falls more on lived ecclesial practice than on a single dogmatic arithmetic. The atlas tags this chiefly as Holy Mysteries / Open Count. The Church clearly recognizes sacramental mysteries, but may speak less rigidly about fixing their number in the Western scholastic way."
+body_path = "briefs/positions/sacramental-economy-and-rite-count/eastern-orthodox.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Mystery can be clearer than counting"
+summary = "Eastern and ancient traditions often stress sacramental reality more than formal numerical closure."

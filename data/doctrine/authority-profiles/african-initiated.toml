@@ -1,0 +1,29 @@
+[profile]
+id = "african-initiated"
+tradition_id = "african-initiated"
+name = "African-Initiated Authority Profile"
+summary = "African-initiated churches typically treat Scripture as binding while reading it through Spirit-led communal discernment, prayer, prophecy, healing practice, and inherited church patterns that differ by branch."
+primary_norm = "Scripture as received in the praying church, with strong communal and prophetic discernment and significant variation among Ethiopian, Zionist, and prophetic streams."
+cross_over_policy = "Biblical citations remain central, but representative church bodies and movement organizations are needed because no single AIC authority speaks for the whole family."
+official_status_ladder = ["church-constitution", "movement-consensus", "bishop-or-founder-teaching", "prophetic-direction", "devotional-practice"]
+primary_source_order = ["scripture", "church-website", "umbrella-organization", "movement-history", "testimony"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "The Bible is normally treated as binding even where prophetic practice is prominent."
+
+[[source_preferences]]
+type = "church-website"
+weight = "secondary"
+notes = "Representative AIC bodies help show how Scripture is embodied in church life, ministry, and worship."
+
+[[source_preferences]]
+type = "umbrella-organization"
+weight = "secondary"
+notes = "Movement-level summaries help with consensus language because AICs are diverse and often decentralized."
+
+[[source_preferences]]
+type = "testimony"
+weight = "informative"
+notes = "Healing, prophecy, dreams, and prayer testimonies are important rhetorically but should not be treated as a new canon."

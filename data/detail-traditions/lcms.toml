@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "lcms"
+name = "The Lutheran Church—Missouri Synod"
+short_name = "LCMS"
+parent_tradition_id = "lutheran"
+start_year = 1847
+kind = "denomination"
+description = "A major confessional Lutheran body in the United States emphasizing doctrinal subscription, catechesis, and sacramental church life."
+origin_story = "The Missouri Synod formed in 1847 among German-speaking confessional Lutherans and became one of the most influential conservative Lutheran bodies in North America."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences within Lutheranism are usually about confessional rigor, fellowship boundaries, and church practice rather than a different Lutheran doctrinal core."
+aliases = ["missouri synod", "lutheran church missouri synod", "lcms lutheran"]
+regions = ["united states", "midwest"]
+

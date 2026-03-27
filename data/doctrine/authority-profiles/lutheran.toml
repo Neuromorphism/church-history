@@ -1,0 +1,24 @@
+[profile]
+id = "lutheran"
+tradition_id = "lutheran"
+name = "Lutheran Authority Profile"
+summary = "Lutheran doctrine is normed by Scripture alone and publicly confessed through the Book of Concord as a faithful exposition of biblical teaching."
+primary_norm = "Holy Scripture as the only infallible rule and norm, with the Lutheran Confessions serving as subordinate and binding witnesses."
+cross_over_policy = "Biblical citations are decisive, but summaries should also reflect the confessional grammar of the Book of Concord."
+official_status_ladder = ["scriptural-rule", "confessional-standard", "catechetical-standard", "synodical-interpretation"]
+primary_source_order = ["scripture", "historic-confession", "catechism", "synodical-statement"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Lutheranism explicitly treats Scripture as the only infallible rule."
+
+[[source_preferences]]
+type = "confession"
+weight = "primary"
+notes = "The Augsburg Confession and related documents publicly state the Lutheran doctrinal position."
+
+[[source_preferences]]
+type = "catechism"
+weight = "secondary"
+notes = "Catechisms are authoritative teaching tools that concisely embody Lutheran doctrine."

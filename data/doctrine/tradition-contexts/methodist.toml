@@ -1,0 +1,56 @@
+[context]
+id = "methodist-context"
+tradition_id = "methodist"
+origin_label = "Wesleyan revival that became a distinct connexional church family"
+origin_region_id = "europe"
+origin_note = "Methodism begins as an evangelical revival inside Anglicanism and becomes a separate family through Wesleyan ordination, conference structures, and transatlantic expansion."
+continuity_label = "Claims continuity through Scripture, the creeds, Wesleyan doctrine, and ordered ministry rather than a single universal magisterium."
+continuity_strength = 0.68
+institution_type = "Connexional and conference-based church family with episcopal or superintendent forms"
+worship_style = "Evangelical and liturgical, with sacramental worship joined to revival, hymnody, and disciplined discipleship"
+descriptor_tags = ["wesleyan", "connexional", "holiness", "episcopal", "revival"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.92
+note = "American Methodism is one of the tradition's largest and most institutionally formative theaters."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.46
+note = "Methodist churches exist across Latin America, though not with the same scale as in North America or parts of Africa."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.74
+note = "Britain remains the historic point of origin and a continuing reference point."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.14
+note = "Methodist presence exists through missions and diaspora but is not a primary center."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.82
+note = "Methodist and wider Wesleyan churches have strong institutional and demographic presence in Africa."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.58
+note = "Methodist missions and churches in India remain a meaningful part of global Methodism."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.38
+note = "Methodism is a significant historic current in Korean Protestantism, though not the sole one."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.34
+note = "East Asian Methodist presence matters through mission history and later denominational growth."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.44
+note = "Methodist and united-church continuities make Oceania a real, though secondary, Methodist region."

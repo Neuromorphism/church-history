@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-ethiopian"
+topic_id = "eucharist"
+tradition_id = "ethiopian"
+authority_profile_id = "ethiopian"
+status = "official"
+family_ids = ["sacramental-mystery-real-presence"]
+basis_source_ids = ["ethiopian-tewahedo-mahibere-kidusan"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "The Ethiopian Orthodox Tewahedo Church teaches true sacramental participation in Christ's body and blood in the Eucharist."
+medium_summary = "Ethiopian Orthodox teaching does not flatten the Eucharist into mere symbol. It treats communion as holy mystery and real sacramental participation in Christ, expressed through liturgy, fasting, and reverence."
+body_path = "briefs/positions/eucharist/ethiopian.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Liturgical and ascetical emphasis"
+summary = "Ethiopian Eucharistic life is bound tightly to fasting, reverence, and the wider ascetical life of the church."

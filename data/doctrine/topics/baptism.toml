@@ -1,0 +1,11 @@
+[topic]
+id = "baptism"
+title = "Baptism and Initiation"
+cluster = "sacraments"
+priority_band = "next-wave"
+state = "active"
+core_question = "Who should be baptized, what does baptism accomplish, and how tightly is it bound to incorporation into the Church?"
+why_it_matters = "Baptism sits near the center of disputes about covenant, conversion, sacramental grace, church membership, and obedience."
+dominant_viewpoint_family_ids = ["credobaptist-ordinance", "paedobaptist-covenantal", "baptismal-regeneration", "sacramental-mystery-initiation"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/baptism.md"

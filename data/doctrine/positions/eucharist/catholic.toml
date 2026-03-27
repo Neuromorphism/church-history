@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-catholic"
+topic_id = "eucharist"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["transubstantiation"]
+basis_source_ids = ["trent-session-13", "catechism-catholic-church"]
+cross_source_ids = ["scripture-john-6", "scripture-1-corinthians-11"]
+short_summary = "Catholic doctrine teaches the real, true, and substantial presence of Christ in the Eucharist and describes that change as transubstantiation."
+medium_summary = "The Catholic Church teaches that the Eucharist is not only memorial but sacramental sacrifice and real presence. The bread and wine become Christ's body and blood while the appearances remain."
+body_path = "briefs/positions/eucharist/catholic.md"
+hot_nuance_ids = ["eucharistic-presence-language"]
+
+[[internal_nuances]]
+label = "Adoration and sacrifice language"
+summary = "Catholic explanation normally joins real presence to Eucharistic sacrifice and therefore supports adoration of Christ truly present."

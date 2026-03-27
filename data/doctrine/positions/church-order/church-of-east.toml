@@ -1,0 +1,17 @@
+[position]
+id = "church-order-church-of-east"
+topic_id = "church-order"
+tradition_id = "church-of-east"
+authority_profile_id = "church-of-east"
+status = "common-consensus"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["church-of-east-assyrian-church-official"]
+cross_source_ids = []
+short_summary = "The Church of the East is ordered through bishops and a catholicos-patriarch in an episcopal and liturgical pattern."
+medium_summary = "Church of the East life is episcopal rather than congregational. Bishops, sacramental life, and a catholicos-patriarchal structure order the visible church, even though the tradition's modern footprint is smaller and more diasporic than in late antiquity."
+body_path = "briefs/positions/church-order/church-of-east.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Historic continuity under diaspora pressure"
+summary = "Modern governance reflects both ancient East Syriac order and the realities of persecution, migration, and dispersion."

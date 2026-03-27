@@ -1,0 +1,21 @@
+[position]
+id = "eucharist-african-initiated"
+topic_id = "eucharist"
+tradition_id = "african-initiated"
+authority_profile_id = "african-initiated"
+status = "common-consensus"
+family_ids = ["spiritual-real-presence"]
+basis_source_ids = ["african-initiated-oaic", "scripture-1-corinthians-11"]
+cross_source_ids = ["scripture-john-6"]
+short_summary = "African-initiated churches commonly approach communion as a spiritually serious encounter with Christ and the community, without a fixed scholastic theory of the elements."
+medium_summary = "Across African-initiated church families, the Eucharist or Holy Communion is often treated as more than bare memorial. The meal is commonly received as a prayerful act of fellowship, blessing, cleansing, and spiritual encounter, even where the churches do not define the mechanics of Christ's presence in classical Western terms."
+body_path = "briefs/positions/eucharist/african-initiated.md"
+hot_nuance_ids = ["spiritual-presence-language"]
+
+[[internal_nuances]]
+label = "Inherited variation is real"
+summary = "Some AICs inherited Anglican, Methodist, or Catholic Eucharistic patterns, while others treat communion more like a revivalist ordinance within healing-centered worship."
+
+[[internal_nuances]]
+label = "Other ritual signs may compete for emphasis"
+summary = "Holy water, oil, fasting, healing prayer, and all-night worship can be more publicly prominent than communion in some AIC settings even when the meal remains doctrinally important."

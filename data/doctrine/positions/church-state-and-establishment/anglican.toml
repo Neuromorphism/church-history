@@ -1,0 +1,18 @@
+[position]
+id = "church-state-and-establishment-anglican"
+topic_id = "church-state-and-establishment"
+tradition_id = "anglican"
+authority_profile_id = "anglican"
+status = "confessional"
+family_ids = ["integral-or-established-church", "plural-public-engagement"]
+basis_source_ids = ["thirty-nine-articles", "chicago-lambeth-quadrilateral"]
+cross_source_ids = ["scripture-romans-13", "scripture-acts-5"]
+short_summary = "Anglican Communion is represented here as a tradition that retains some memory of establishment or public Christian order while now operating largely through persuasion, witness, and democratic pluralism."
+medium_summary = "For Anglican Communion, the atlas uses a synthesis that retains some memory of establishment or public Christian order while now operating largely through persuasion, witness, and democratic pluralism. The result is often a hybrid posture: neither strict separationism nor straightforward confessional-state theory. The atlas tags this chiefly as Integral or Established Church and Plural Public Engagement. Church and civil order are seen as naturally interrelated, and some form of legal privilege, establishment, or explicit public Christian order is treated positively. The church should shape public life and law through witness and persuasion while operating inside a plural political order rather than a confessional state."
+body_path = "briefs/positions/church-state-and-establishment/anglican.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Establishment memory lingers unevenly"
+summary = "In Anglican, Lutheran, and related traditions, church-state doctrine is often shaped as much by national history as by one doctrinal formula."

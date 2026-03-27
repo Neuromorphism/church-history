@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-catholic"
+topic_id = "authority-revelation"
+tradition_id = "catholic"
+authority_profile_id = "catholic"
+status = "official"
+family_ids = ["scripture-tradition-magisterium"]
+basis_source_ids = ["dei-verbum", "catechism-catholic-church"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Catholicism teaches that divine revelation is transmitted through Scripture and Tradition, with authentic interpretation entrusted to the Church."
+medium_summary = "Catholic doctrine does not treat Scripture and Tradition as rival authorities. It presents them as one deposit of faith, normatively interpreted by the magisterium."
+body_path = "briefs/positions/authority-revelation/catholic.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Magisterial synthesis vs narrower proof-texting"
+summary = "Public Catholic explanation usually stresses the Church's received synthesis rather than isolated verses detached from conciliar or catechetical context."

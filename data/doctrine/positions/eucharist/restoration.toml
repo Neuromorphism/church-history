@@ -1,0 +1,17 @@
+[position]
+id = "eucharist-restoration"
+topic_id = "eucharist"
+tradition_id = "restoration"
+authority_profile_id = "restoration"
+status = "contested"
+family_ids = ["memorialist", "spiritual-real-presence"]
+basis_source_ids = ["restoration-our-identity", "restoration-declaration-and-address"]
+cross_source_ids = ["scripture-1-corinthians-11"]
+short_summary = "Restorationists classically center weekly communion as an ordinance of remembrance, while some branches also speak of real spiritual participation in Christ at the table."
+medium_summary = "Across the Stone-Campbell world, the Lord's Supper is usually central, frequent, and seriously biblical. The dominant language is memorial and covenantal, but the movement is not uniform: some streams keep the table more plainly symbolic, while others speak more strongly about spiritual communion with Christ."
+body_path = "briefs/positions/eucharist/restoration.md"
+hot_nuance_ids = ["symbol-vs-ordinance"]
+
+[[internal_nuances]]
+label = "Weekly communion as identity marker"
+summary = "Even where eucharistic metaphysics stay modest, the regularity and centrality of the table are unusually important in Restoration practice."

@@ -1,0 +1,9 @@
+[source]
+id = "eastern-orthodox-oca-holy-orders"
+title = "The Orthodox Faith: Holy Orders"
+tradition_id = "eastern-orthodox"
+type = "official-teaching"
+authority_level = "catechetical-consensus"
+url = "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders"
+citation_hint = "OCA, Holy Orders"
+notes = "Official OCA catechetical page describing bishops, priests, deacons, apostolic continuity, and conciliar episcopal order."

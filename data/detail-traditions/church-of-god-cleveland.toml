@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "church-of-god-cleveland"
+name = "Church of God (Cleveland, Tennessee)"
+short_name = "Church of God"
+parent_tradition_id = "pentecostal"
+start_year = 1886
+kind = "denomination"
+description = "A major Pentecostal holiness denomination with deep revivalist roots, strong camp-meeting heritage, and international reach."
+origin_story = "The Church of God traces its organizational roots to the late nineteenth-century holiness revival and became a leading Pentecostal body after embracing Pentecostal experience in the early twentieth century."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its differences within Pentecostalism are mainly historical and organizational, preserving stronger holiness continuity than some later Pentecostal bodies."
+aliases = ["church of god cleveland", "cog", "church of god tennessee"]
+regions = ["united states", "south", "global"]
+

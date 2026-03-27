@@ -1,0 +1,21 @@
+[position]
+id = "authority-revelation-quaker"
+topic_id = "authority-revelation"
+tradition_id = "quaker"
+authority_profile_id = "quaker"
+status = "common-consensus"
+family_ids = ["scripture-spirit-discernment"]
+basis_source_ids = ["quaker-faith-and-practice"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Quakers look to the living guidance of Christ by the Spirit, tested in Scripture and in the discerning life of the meeting."
+medium_summary = "Friends do not normally speak in the idiom of a fixed confessional authority ladder. Mainstream Quaker teaching stresses that Christ is present to guide his people now, and that such leadings must be tested in Scripture, in worship, and in the corporate discernment of the meeting."
+body_path = "briefs/positions/authority-revelation/quaker.md"
+hot_nuance_ids = ["sola-scriptura-final-rule"]
+
+[[internal_nuances]]
+label = "No single Quaker magisterium"
+summary = "Authority is typically expressed through meeting discernment and books of discipline rather than through a universal doctrinal office."
+
+[[internal_nuances]]
+label = "Branch diversity is real"
+summary = "Evangelical, pastoral, conservative, and liberal Friends often sound different here, even while sharing the language of inward guidance and communal testing."

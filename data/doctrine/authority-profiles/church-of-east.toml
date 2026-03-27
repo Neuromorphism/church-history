@@ -1,0 +1,34 @@
+[profile]
+id = "church-of-east"
+tradition_id = "church-of-east"
+name = "Church of the East Authority Profile"
+summary = "Church of the East doctrine is received from Scripture within East Syriac Holy Tradition as preserved in liturgy, bishops, synodal life, and the inherited memory of the church."
+primary_norm = "Scripture as received in the church's East Syriac liturgical and episcopal tradition, together with synodal and patristic inheritance."
+cross_over_policy = "Biblical citations are welcome, but doctrine is summarized according to the church's East Syriac liturgical and ecclesial reading."
+official_status_ladder = ["holy-synod", "received-liturgy", "patristic-consensus", "catechetical-consensus"]
+primary_source_order = ["scripture", "liturgy", "holy-synod", "father", "received-canon-law"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Scripture is normative, but not treated as detached from the church's received worship and teaching."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "The East Syriac liturgical inheritance is a primary witness to doctrine."
+
+[[source_preferences]]
+type = "holy-synod"
+weight = "secondary"
+notes = "Synodal and patriarchal teaching clarifies public doctrine."
+
+[[source_preferences]]
+type = "father"
+weight = "secondary"
+notes = "Syriac and broader patristic inheritance shapes doctrinal formulation."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for explanation in public discourse, but not a controlling source."

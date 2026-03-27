@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-syriac"
+topic_id = "authority-revelation"
+tradition_id = "syriac"
+authority_profile_id = "syriac"
+status = "confessional"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["syriac-orthodox-patriarchate"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "The Syriac Orthodox Church reads Scripture within Holy Tradition as preserved in liturgy, fathers, bishops, and patriarchal-synodal continuity."
+medium_summary = "In Syriac Orthodox thought, the Bible is normative, but it is not treated as a stand-alone authority against the church's received worship and patristic inheritance. Doctrine is read inside the life of the church."
+body_path = "briefs/positions/authority-revelation/syriac.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Syriac liturgical interpretation"
+summary = "The church's liturgical and poetic inheritance materially shapes how Scripture is heard and taught."

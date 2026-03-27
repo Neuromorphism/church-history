@@ -1,0 +1,14 @@
+[detail_tradition]
+id = "nazarene"
+name = "Church of the Nazarene"
+short_name = "Nazarene"
+parent_tradition_id = "methodist"
+start_year = 1908
+kind = "denomination"
+description = "A large Wesleyan-holiness denomination emphasizing sanctification, mission, and practical discipleship."
+origin_story = "The Church of the Nazarene formed in 1908 from holiness bodies seeking a unified Wesleyan denomination with evangelistic and missionary energy."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "Its distinctions within Methodism center on holiness emphasis and denominational culture rather than a wholly separate doctrine of grace or the church."
+aliases = ["church of the nazarene", "nazarene church"]
+regions = ["united states", "global missions"]
+

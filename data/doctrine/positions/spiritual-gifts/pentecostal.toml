@@ -1,0 +1,18 @@
+[position]
+id = "spiritual-gifts-pentecostal"
+topic_id = "spiritual-gifts"
+tradition_id = "pentecostal"
+authority_profile_id = "pentecostal"
+status = "common-consensus"
+family_ids = ["continuationist-charismatic"]
+basis_source_ids = ["pentecostal-assemblies-of-god-fundamental-truths", "pentecostal-foursquare-beliefs"]
+cross_source_ids = ["scripture-1-corinthians-12", "scripture-1-thessalonians-5"]
+short_summary = "Pentecostal/Charismatic Churches is represented here as a tradition that expects gifts such as prophecy, tongues, healing, and discernment to remain part of normal Christian life and ministry."
+medium_summary = "For Pentecostal/Charismatic Churches, the atlas uses a synthesis that expects gifts such as prophecy, tongues, healing, and discernment to remain part of normal Christian life and ministry. Scripture still norms the discussion, but charismatic experience is welcomed as a continuing work of the Holy Spirit in the church. The atlas tags this chiefly as Continuationist / Charismatic. The church should still expect gifts such as prophecy, tongues, healing, and words of knowledge as part of normal Christian life and ministry."
+body_path = "briefs/positions/spiritual-gifts/pentecostal.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Gifts are ordinary means of ministry"
+summary = "Pentecostal and charismatic traditions commonly treat spiritual manifestations as part of healthy congregational life rather than rare exceptions."

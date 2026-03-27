@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-eastern-orthodox"
+topic_id = "authority-revelation"
+tradition_id = "eastern-orthodox"
+authority_profile_id = "eastern-orthodox"
+status = "common-consensus"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["eastern-orthodox-oca-orthodox-faith"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Eastern Orthodoxy receives Scripture within Holy Tradition as guarded in liturgy, fathers, councils, and the worshipping life of the church."
+medium_summary = "Eastern Orthodox Christians do not separate the Bible from Holy Tradition. Scripture is the church's book, read inside conciliar, liturgical, and patristic continuity rather than by private interpretation detached from that inheritance."
+body_path = "briefs/positions/authority-revelation/eastern-orthodox.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Holy Tradition is the Church's lived inheritance"
+summary = "Orthodox authority language includes Scripture, councils, Fathers, liturgy, and ascetical life as one ecclesial inheritance rather than a loose set of historical helps."

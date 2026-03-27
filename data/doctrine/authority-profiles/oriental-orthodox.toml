@@ -1,0 +1,34 @@
+[profile]
+id = "oriental-orthodox"
+tradition_id = "oriental-orthodox"
+name = "Oriental Orthodox Authority Profile"
+summary = "Oriental Orthodox doctrine is received from Scripture within the living Holy Tradition of the Church as preserved in liturgy, fathers, synods, and episcopal continuity."
+primary_norm = "Scripture as read in and with Holy Tradition, especially through liturgy, fathers, and the synodal life of the church."
+cross_over_policy = "Biblical citations are welcome, but doctrine is summarized according to the church's received liturgical, patristic, and episcopal interpretation."
+official_status_ladder = ["holy-synod", "received-liturgy", "patristic-consensus", "catechetical-consensus"]
+primary_source_order = ["scripture", "liturgy", "holy-synod", "father", "received-canon-law"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Scripture is normative, but never treated as detached from the church's received life."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "The Eucharistic and sacramental life of the church is a primary witness to doctrine."
+
+[[source_preferences]]
+type = "holy-synod"
+weight = "secondary"
+notes = "Synodal and patriarchal teaching clarifies how the tradition is publicly held."
+
+[[source_preferences]]
+type = "father"
+weight = "secondary"
+notes = "Patristic consensus materially shapes doctrinal expression."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for public explanation, but not a controlling source."

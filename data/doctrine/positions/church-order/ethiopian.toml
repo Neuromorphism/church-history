@@ -1,0 +1,17 @@
+[position]
+id = "church-order-ethiopian"
+topic_id = "church-order"
+tradition_id = "ethiopian"
+authority_profile_id = "ethiopian"
+status = "official"
+family_ids = ["synodal-patriarchal"]
+basis_source_ids = ["ethiopian-tewahedo-mahibere-kidusan"]
+cross_source_ids = []
+short_summary = "The Ethiopian Orthodox Tewahedo Church is episcopal, sacramental, and ordered through bishops, synods, clergy, and strong monastic inheritance."
+medium_summary = "Ethiopian church order is not congregational. It is visibly ordered through bishops and clergy inside a sacramental church whose life is also strongly shaped by monasteries, fasting, and inherited discipline."
+body_path = "briefs/positions/church-order/ethiopian.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Strong monastic and national continuity"
+summary = "Ethiopian order is episcopal, but it also carries unusually strong national, monastic, and canonical continuity."

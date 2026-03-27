@@ -1,0 +1,17 @@
+[position]
+id = "authority-revelation-coptic"
+topic_id = "authority-revelation"
+tradition_id = "coptic"
+authority_profile_id = "coptic"
+status = "confessional"
+family_ids = ["scripture-holy-tradition-conciliar"]
+basis_source_ids = ["coptic-orthodox-metropolis"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "The Coptic Orthodox Church receives Scripture within Holy Tradition as embodied in liturgy, fathers, bishops, and monastic inheritance."
+medium_summary = "Coptic doctrine does not oppose Bible and tradition as rival authorities. Scripture is treated as the church's book, read through the sacramental, patristic, and ascetical life of the church."
+body_path = "briefs/positions/authority-revelation/coptic.md"
+hot_nuance_ids = []
+
+[[internal_nuances]]
+label = "Monastic and Alexandrian inheritance"
+summary = "Coptic public theology often sounds patristic and ascetical rather than scholastic or confessional in a Protestant sense."

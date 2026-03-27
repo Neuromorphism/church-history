@@ -1,0 +1,29 @@
+[profile]
+id = "anabaptist"
+tradition_id = "anabaptist"
+name = "Anabaptist Authority Profile"
+summary = "Anabaptist doctrine is normed by Scripture read in obedience to Jesus Christ within the gathered community, with confessions serving as subordinate witnesses rather than ruling authorities."
+primary_norm = "Scripture as the decisive norm, read christocentrically and communally for faithful discipleship."
+cross_over_policy = "Historic creeds and church tradition may clarify the conversation, but Anabaptist summaries are finally tested by Scripture and the call to obey Christ."
+official_status_ladder = ["scriptural-conviction", "confessional-standard", "communal-consensus", "contested"]
+primary_source_order = ["scripture", "statement-of-faith", "confession", "historical"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Read with strong emphasis on the teaching and example of Jesus and on concrete obedience."
+
+[[source_preferences]]
+type = "statement-of-faith"
+weight = "secondary"
+notes = "Useful for current Mennonite and broader Anabaptist summaries of doctrine."
+
+[[source_preferences]]
+type = "historical-confession"
+weight = "secondary"
+notes = "Historic confessions matter, but they remain subordinate to Scripture."
+
+[[source_preferences]]
+type = "historical"
+weight = "informative"
+notes = "Helpful for showing continuity inside the wider Radical Reformation stream."

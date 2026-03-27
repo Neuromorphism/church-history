@@ -1,0 +1,18 @@
+[position]
+id = "canon-and-deuterocanon-ethiopian"
+topic_id = "canon-and-deuterocanon"
+tradition_id = "ethiopian"
+authority_profile_id = "ethiopian"
+status = "official"
+family_ids = ["ethiopian-broader-canon"]
+basis_source_ids = ["ethiopian-tewahedo-mahibere-kidusan"]
+cross_source_ids = ["scripture-2-timothy-3"]
+short_summary = "Ethiopian Orthodox Tewahedo Church is represented here as a tradition that preserves a notably broader canonical inheritance than the standard Western or Byzantine lists."
+medium_summary = "For Ethiopian Orthodox Tewahedo Church, the atlas uses a synthesis that preserves a notably broader canonical inheritance than the standard Western or Byzantine lists. That wider reception is not a curiosity at the edge of the tradition but part of its historic scriptural world. The atlas tags this chiefly as Ethiopian Broader Canon. The Ethiopian canon preserves a still broader scriptural inheritance than the standard Western and Byzantine lists."
+body_path = "briefs/positions/canon-and-deuterocanon/ethiopian.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Broader canon is inherited, not improvised"
+summary = "The Ethiopian biblical tradition carries its own long-received canonical memory and should not be reduced to a Western canon dispute alone."

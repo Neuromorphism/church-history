@@ -1,0 +1,18 @@
+[position]
+id = "ministry-ordination-and-women-in-office-congregationalist"
+topic_id = "ministry-ordination-and-women-in-office"
+tradition_id = "congregationalist"
+authority_profile_id = "congregationalist"
+status = "common-consensus"
+family_ids = ["women-in-equal-office"]
+basis_source_ids = ["congregationalist-savoy-declaration", "congregationalist-cccc-statement"]
+cross_source_ids = ["scripture-ephesians-4", "scripture-1-timothy-2"]
+short_summary = "Congregationalist Churches is represented here as a tradition that ordinarily opens preaching, pastoral, and governing office to women on the same formal footing as men."
+medium_summary = "For Congregationalist Churches, the atlas uses a synthesis that ordinarily opens preaching, pastoral, and governing office to women on the same formal footing as men. The case is usually made through biblical, ecclesial, and spiritual-gifting arguments rather than by relaxing the importance of ministry itself. The atlas tags this chiefly as Women in Equal Office. Women may preach, pastor, preside, and be ordained on the same footing as men."
+body_path = "briefs/positions/ministry-ordination-and-women-in-office/congregationalist.md"
+hot_nuance_ids = []
+
+
+[[internal_nuances]]
+label = "Gift and call are treated as decisive"
+summary = "These traditions commonly argue that office should track recognized calling and gifting rather than sex-based restriction."

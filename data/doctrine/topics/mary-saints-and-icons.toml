@@ -1,0 +1,11 @@
+[topic]
+id = "mary-saints-and-icons"
+title = "Mary, the Saints, and Icons"
+cluster = "worship"
+priority_band = "wave-2"
+state = "active"
+core_question = "How should the communion of saints be honored, what is proper to say about Mary, and what role do icons, images, and saintly intercession play in Christian devotion?"
+why_it_matters = "This topic concentrates major differences in devotion, prayer, authority, and the relation between worship and veneration."
+dominant_viewpoint_family_ids = ["marian-dogmatic-veneration", "saints-icons-liturgical-veneration", "honor-with-restraint", "direct-prayer-without-invocation"]
+heated_near_agreement_ids = []
+brief_path = "briefs/topics/mary-saints-and-icons.md"

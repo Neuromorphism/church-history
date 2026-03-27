@@ -1,0 +1,34 @@
+[profile]
+id = "ethiopian"
+tradition_id = "ethiopian"
+name = "Ethiopian Orthodox Tewahedo Authority Profile"
+summary = "Ethiopian Orthodox doctrine is received from Scripture within Holy Tradition, with strong weight placed on liturgy, monastic inheritance, fathers, and the church's broader canonical memory."
+primary_norm = "Scripture within Holy Tradition as preserved in the liturgy, fathers, episcopal life, and the church's received canonical and devotional inheritance."
+cross_over_policy = "Biblical citations are expected, but doctrinal summaries follow the church's Tewahedo liturgical and ecclesial reading rather than isolated proof-texting."
+official_status_ladder = ["holy-synod", "received-liturgy", "patristic-consensus", "catechetical-consensus"]
+primary_source_order = ["scripture", "liturgy", "holy-synod", "father", "received-canon"]
+
+[[source_preferences]]
+type = "scripture"
+weight = "primary"
+notes = "Normative within the church's liturgical and canonical life."
+
+[[source_preferences]]
+type = "liturgy"
+weight = "primary"
+notes = "The church's worship and sacramental life are a primary doctrinal witness."
+
+[[source_preferences]]
+type = "holy-synod"
+weight = "secondary"
+notes = "Synodal teaching gives public clarity to received doctrine."
+
+[[source_preferences]]
+type = "father"
+weight = "secondary"
+notes = "Patristic and monastic inheritances materially shape Ethiopian Orthodox expression."
+
+[[source_preferences]]
+type = "apologetics"
+weight = "informative"
+notes = "Useful for explanation, but not controlling."

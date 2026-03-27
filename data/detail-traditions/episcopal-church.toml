@@ -1,0 +1,13 @@
+[detail_tradition]
+id = "episcopal-church"
+name = "The Episcopal Church"
+short_name = "Episcopal"
+parent_tradition_id = "anglican"
+start_year = 1789
+kind = "denomination"
+description = "The main U.S. province of the Anglican Communion, shaped by post-Revolution American church life."
+origin_story = "After the American Revolution, Anglicans in the new United States reorganized without allegiance to the English crown and formed The Episcopal Church."
+doctrinal_difference = "minor"
+doctrinal_difference_note = "It remains Anglican in theology and polity, though American provincial history has produced its own liturgical and theological emphases."
+aliases = ["episcopalian", "the episcopal church", "tec"]
+regions = ["united states", "caribbean", "diaspora"]

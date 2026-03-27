@@ -1,0 +1,56 @@
+[context]
+id = "anabaptist-context"
+tradition_id = "anabaptist"
+origin_label = "Radical Reformation discipleship tradition from Swiss, South German, and Low Countries reform movements"
+origin_region_id = "europe"
+origin_note = "Anabaptist identity forms in the Radical Reformation around believer's baptism, disciplined church life, noncoercion, and a christocentric reading of Scripture, then continues through Mennonite, Amish, Hutterite, and related communities."
+continuity_label = "Claims continuity through apostolic discipleship, disciplined church life, and obedience to Christ more than through episcopal succession."
+continuity_strength = 0.46
+institution_type = "Transnational free-church communion of conferences, fellowships, and disciplined local congregations"
+worship_style = "Simple, scripture-centered, and communal, with strong emphasis on discipleship and visible obedience"
+descriptor_tags = ["radical-reformation", "free-church", "discipleship", "peace-church", "believers-baptism"]
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 0.62
+note = "North America is a major center for Mennonite and related Anabaptist life, but not the sole frame."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.28
+note = "Anabaptist missions and conference life are present in Latin America but not the dominant organizing center."
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.84
+note = "Europe matters strongly as the movement's point of origin and continuing historical memory."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.08
+note = "Anabaptist presence in the Middle East is comparatively limited."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.52
+note = "African Mennonite and related Anabaptist fellowships are a major part of the modern movement."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.2
+note = "Anabaptist witness exists in India but is not the dominant regional center in the current atlas."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.12
+note = "Korean Christian life may resonate with some Anabaptist themes, but it is not the main institutional base."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.16
+note = "East Asian Anabaptist communities exist but are not the movement's strongest global signal."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.24
+note = "Oceania has Anabaptist communities, though it is not the dominant demographic center."

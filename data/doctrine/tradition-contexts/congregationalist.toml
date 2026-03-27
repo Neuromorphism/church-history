@@ -1,0 +1,56 @@
+[context]
+id = "congregationalist-context"
+tradition_id = "congregationalist"
+origin_label = "English Independency and New England Congregationalism"
+origin_region_id = "europe"
+origin_note = "Congregationalism arises from English Independent and Puritan streams, then develops strongly in New England and later broader evangelical fellowships."
+continuity_label = "Identifies the gathered local church under Christ as the ordinary visible center of church life and authority."
+continuity_strength = 0.8
+institution_type = "Autonomous local churches cooperating through voluntary councils, conferences, or fellowships"
+worship_style = "Locally shaped worship with strong emphasis on preaching, congregational liberty, and covenantal community"
+descriptor_tags = ["congregational", "local-autonomy", "free-church", "voluntary", "puritan-roots"]
+
+[[geography_weights]]
+region_id = "europe"
+weight = 0.66
+note = "English roots are historically basic, even if the tradition later traveled outward."
+
+[[geography_weights]]
+region_id = "united-states"
+weight = 1.0
+note = "New England and later American congregational bodies are central to the tradition's modern form."
+
+[[geography_weights]]
+region_id = "latin-america"
+weight = 0.08
+note = "No major global center here."
+
+[[geography_weights]]
+region_id = "middle-east"
+weight = 0.04
+note = "Minimal direct congregationalist concentration."
+
+[[geography_weights]]
+region_id = "africa"
+weight = 0.12
+note = "Some missionary influence but not a central identity region."
+
+[[geography_weights]]
+region_id = "india"
+weight = 0.06
+note = "Only limited presence."
+
+[[geography_weights]]
+region_id = "korea"
+weight = 0.08
+note = "Congregationalist identity is overshadowed by Presbyterian and evangelical labels."
+
+[[geography_weights]]
+region_id = "east-asia"
+weight = 0.08
+note = "Only light direct presence."
+
+[[geography_weights]]
+region_id = "oceania"
+weight = 0.14
+note = "Some historical extension but not a main center."
