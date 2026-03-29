@@ -37,6 +37,8 @@ export interface TimelineSegment {
 	id: string;
 	pathId: string;
 	traditions: string[];
+	startYear: number;
+	endYear: number;
 	x1: number;
 	x2: number;
 	y: number;
@@ -48,6 +50,9 @@ export interface TimelineSegment {
 	showLabel: boolean;
 	isFocus: boolean;
 	traditionCount: number;
+	canExpand: boolean;
+	expandX: number | null;
+	expandLabel: string | null;
 }
 
 export interface TimelineSplitMarker {
@@ -372,6 +377,7 @@ export function buildTimelineSemanticModel(
 	splitList: Split[],
 	traditionList: Tradition[],
 	detailTraditionList: DetailTradition[],
+	expandedPaths: Set<string>,
 	showDetailTraditions: boolean,
 	detailKindFilters: Set<DetailTraditionKind>,
 	focusTraditionId: string | null,
@@ -399,11 +405,15 @@ export function buildTimelineSemanticModel(
 	const traditionMap = new Map(traditionList.map((tradition) => [tradition.id, tradition]));
 	const focusTradition = focusTraditionId ? (traditionMap.get(focusTraditionId) ?? null) : null;
 	const splitByYear = new Map<number, Split[]>();
+	const childSplitByParent = new Map<string, Split>();
 
 	for (const split of tree.sortedSplits) {
 		const current = splitByYear.get(split.year) ?? [];
 		current.push(split);
 		splitByYear.set(split.year, current);
+		if (!childSplitByParent.has(split.parent)) {
+			childSplitByParent.set(split.parent, split);
+		}
 	}
 
 	function yearToX(year: number): number {
@@ -452,11 +462,22 @@ export function buildTimelineSemanticModel(
 			const isFocus = focusTraditionId ? segment.traditions.includes(focusTraditionId) : false;
 			const color = getSegmentColor(segment.traditions, isFocus, focusTradition, traditionMap);
 			const label = getSegmentLabel(segment.pathId, segment.traditions, tree.labelMap, traditionMap);
+			const hiddenChildSplit = childSplitByParent.get(segment.pathId);
+			const canExpand =
+				Boolean(hiddenChildSplit) &&
+				!expandedPaths.has(segment.pathId) &&
+				hiddenChildSplit!.year <= rangeEnd &&
+				hiddenChildSplit!.year < segment.endYear;
+			const expandX = hiddenChildSplit
+				? clamp(yearToX(hiddenChildSplit.year), x1 + 18, x2 - 18)
+				: null;
 
 			return {
 				id: `${segment.pathId}-${segment.startYear}-${segment.endYear}`,
 				pathId: segment.pathId,
 				traditions: segment.traditions,
+				startYear: segment.startYear,
+				endYear: segment.endYear,
 				x1,
 				x2,
 				y,
@@ -479,13 +500,19 @@ export function buildTimelineSemanticModel(
 								? 68
 								: 96),
 				isFocus,
-				traditionCount: segment.traditions.length
+				traditionCount: segment.traditions.length,
+				canExpand,
+				expandX: canExpand ? expandX : null,
+				expandLabel: canExpand ? hiddenChildSplit!.paths.map((path) => path.label).join(' / ') : null
 			};
 		})
 		.filter((segment) => segment.x2 > segment.x1 + 1);
 
 	const visibleSplits = tree.sortedSplits.filter(
-		(split) => split.year >= rangeStart && split.year <= rangeEnd
+		(split) =>
+			split.year >= rangeStart &&
+			split.year <= rangeEnd &&
+			(split.parent === 'root' || expandedPaths.has(split.parent))
 	);
 	const labelGap = splitLabelGap(labelDensity, splitEmphasis);
 
@@ -522,9 +549,13 @@ export function buildTimelineSemanticModel(
 		const active = activeSegmentsAtYear(event.year);
 
 		if (event.stream_path) {
-			const exactPath = active.find((segment) => segment.pathId === event.stream_path);
-			if (exactPath) {
-				return pathToY(exactPath.pathId);
+			let pathId: string | undefined = event.stream_path;
+			while (pathId) {
+				const exactPath = active.find((segment) => segment.pathId === pathId);
+				if (exactPath) {
+					return pathToY(exactPath.pathId);
+				}
+				pathId = tree.parentMap.get(pathId);
 			}
 		}
 

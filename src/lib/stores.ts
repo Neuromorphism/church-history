@@ -50,7 +50,8 @@ export const selectedCategories = writable<Set<Category>>(new Set());
 export const perspective = writable<Perspective>('neutral');
 export const searchQuery = writable('');
 export const minImportance = writable(1);
-export const showDetailTraditions = writable(true);
+export const showDetailTraditions = writable(false);
+export const expandedTimelinePaths = writable<Set<string>>(new Set(['root']));
 export const selectedDetailTraditionKinds = writable<Set<DetailTraditionKind>>(new Set());
 export const selectedTradition = writable<string | null>(null); // tradition ID
 export const traditionSearchQuery = writable('');
@@ -104,8 +105,8 @@ export interface StreamGroup {
 }
 
 export const streamTopology = derived(
-	[splits, traditions, selectedTradition],
-	([$splits, $traditions, $selectedTradition]) => {
+	[splits, traditions, selectedTradition, expandedTimelinePaths],
+	([$splits, $traditions, $selectedTradition, $expandedTimelinePaths]) => {
 		if (!$traditions.length || !$splits.length) return [];
 
 		const sortedSplits = [...$splits].sort((a, b) => a.year - b.year);
@@ -130,11 +131,6 @@ export const streamTopology = derived(
 		let prevYear = 30; // start of Christianity
 
 		for (const split of sortedSplits) {
-			// Find which group contains traditions that have choices for this split
-			// The split's parent field tells us which path/group it subdivides
-			const parentGroup = groups.get(split.parent);
-			if (!parentGroup || parentGroup.size === 0) continue;
-
 			// Emit segments for the period before this split
 			for (const [pathId, tradIds] of groups) {
 				if (tradIds.size === 0) continue;
@@ -147,6 +143,16 @@ export const streamTopology = derived(
 					offsetFromMain: 0,
 					splitId: undefined
 				});
+			}
+
+			// Find which group contains traditions that have choices for this split.
+			// If the user has not expanded that branch yet, keep the branch collapsed.
+			const parentGroup = groups.get(split.parent);
+			const shouldExpandPath =
+				split.parent === 'root' || $expandedTimelinePaths.has(split.parent);
+			if (!parentGroup || parentGroup.size === 0 || !shouldExpandPath) {
+				prevYear = split.year;
+				continue;
 			}
 
 			// Now subdivide the parent group based on each tradition's choice
@@ -190,11 +196,31 @@ export const streamTopology = derived(
 			});
 		}
 
+		const mergedSegments: StreamGroup[] = [];
+		for (const segment of segments) {
+			const previous = mergedSegments.at(-1);
+			const sameTraditions =
+				previous?.traditions.length === segment.traditions.length &&
+				previous.traditions.every((traditionId, index) => traditionId === segment.traditions[index]);
+
+			if (
+				previous &&
+				previous.pathId === segment.pathId &&
+				previous.endYear === segment.startYear &&
+				sameTraditions
+			) {
+				previous.endYear = segment.endYear;
+				continue;
+			}
+
+			mergedSegments.push({ ...segment, traditions: [...segment.traditions] });
+		}
+
 		// Assign vertical offsets: main stream = 0, others offset based on split order
 		if ($selectedTradition) {
 			let nextAbove = 1;
 			let nextBelow = -1;
-			for (const seg of segments) {
+			for (const seg of mergedSegments) {
 				if (seg.isMainStream) {
 					seg.offsetFromMain = 0;
 				} else {
@@ -210,6 +236,6 @@ export const streamTopology = derived(
 			}
 		}
 
-		return segments;
+		return mergedSegments;
 	}
 );

@@ -5,6 +5,7 @@
 		developerLabelDensity,
 		developerSplitEmphasis,
 		developerVisualizationStyle,
+		expandedTimelinePaths,
 		filteredEvents,
 		minImportance,
 		selectedDetailTraditionKinds,
@@ -59,6 +60,13 @@
 			$selectedEvent = null;
 			$selectedSplit = null;
 		}
+	}
+
+	function expandBranch(pathId: string) {
+		if ($expandedTimelinePaths.has(pathId)) return;
+		$expandedTimelinePaths = new Set([...$expandedTimelinePaths, pathId]);
+		$selectedEvent = null;
+		$selectedSplit = null;
 	}
 
 	function handleWheel(event: WheelEvent) {
@@ -119,6 +127,7 @@
 			$splits,
 			$traditions,
 			$detailTraditions,
+			$expandedTimelinePaths,
 			$showDetailTraditions,
 			$selectedDetailTraditionKinds,
 			$selectedTradition,
@@ -200,6 +209,22 @@
 		/>
 	{/if}
 
+	<div class="branch-toggle-layer">
+		{#each model.segments as segment}
+			{#if segment.canExpand && segment.expandX !== null && segment.x2 - segment.x1 > 34}
+				<button
+					class="branch-toggle"
+					style={`left:${segment.expandX - 12}px; top:${segment.y - 12}px; --branch-color:${segment.color};`}
+					onclick={() => expandBranch(segment.pathId)}
+					aria-label={`Split ${segment.label} into ${segment.expandLabel}`}
+					title={`Split into ${segment.expandLabel}`}
+				>
+					<span aria-hidden="true">+</span>
+				</button>
+			{/if}
+		{/each}
+	</div>
+
 	<svg class="detail-overlay" viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
 		{#each model.detailTraditionStreams as stream}
 			<path
@@ -276,8 +301,9 @@
 		<span>{styleInfo.note}</span>
 		<span class="hud-sep">·</span>
 		<span>
-			Scroll to zoom · Drag to pan · Use Focus or search to highlight a tradition · Zoom in for
-			jurisdictions and smaller denominations · Use Smaller Traditions and Kinds to tune the micro-streams
+			Scroll to zoom · Drag to pan · Click a branch’s + marker to split out its child branches ·
+			Use Focus or search to highlight a tradition · Turn on Smaller Traditions when you want the
+			micro-streams back
 		</span>
 	</div>
 
@@ -359,9 +385,14 @@
 	}
 
 	.detail-overlay,
-	.detail-hit-layer {
+	.detail-hit-layer,
+	.branch-toggle-layer {
 		position: absolute;
 		inset: 0;
+	}
+
+	.branch-toggle-layer {
+		pointer-events: none;
 	}
 
 	.detail-overlay {
@@ -370,6 +401,42 @@
 
 	.detail-hit-layer {
 		pointer-events: none;
+	}
+
+	.branch-toggle {
+		position: absolute;
+		width: 24px;
+		height: 24px;
+		display: grid;
+		place-items: center;
+		border-radius: 999px;
+		border: 1px solid color-mix(in srgb, var(--branch-color) 52%, white 28%);
+		background: color-mix(in srgb, var(--branch-color) 18%, var(--color-bg-secondary));
+		color: color-mix(in srgb, var(--branch-color) 18%, white 82%);
+		box-shadow:
+			0 0 0 1px color-mix(in srgb, var(--color-bg) 42%, transparent),
+			0 8px 18px color-mix(in srgb, var(--branch-color) 18%, transparent);
+		font-family: var(--font-ui);
+		font-size: 0.92rem;
+		font-weight: 700;
+		cursor: pointer;
+		pointer-events: auto;
+		transition:
+			transform 0.16s ease,
+			box-shadow 0.16s ease,
+			background 0.16s ease;
+	}
+
+	.branch-toggle:hover {
+		transform: scale(1.08);
+		box-shadow:
+			0 0 0 1px color-mix(in srgb, var(--color-bg) 42%, transparent),
+			0 10px 22px color-mix(in srgb, var(--branch-color) 22%, transparent);
+		background: color-mix(in srgb, var(--branch-color) 24%, var(--color-bg-secondary));
+	}
+
+	.branch-toggle span {
+		transform: translateY(-1px);
 	}
 
 	.detail-stem {
